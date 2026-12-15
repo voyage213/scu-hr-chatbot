@@ -129,6 +129,9 @@ mark{background:#d8f6f1;padding:0 1px;border-radius:3px}
 .composer textarea:focus{border-color:var(--teal2)}
 .composer button{border:0;background:var(--crimson);color:#fff;border-radius:14px;padding:0 22px;font-weight:700;font-size:15px}
 .composer button:disabled{opacity:.5}
+.composer .mic{background:#fff;color:var(--crimson);border:2px solid var(--crimson);padding:0 14px;display:flex;align-items:center;justify-content:center}
+.composer .mic.rec{background:var(--crimson);color:#fff;animation:micpulse 1.2s ease-in-out infinite}
+@keyframes micpulse{0%,100%{box-shadow:0 0 0 0 rgba(155,27,48,.5)}50%{box-shadow:0 0 0 8px rgba(155,27,48,0)}}
 .disclaimer{font-size:11.5px;color:var(--muted);padding:2px clamp(14px,3vw,40px) 12px;margin:0;line-height:1.5}
 
 /* laws */

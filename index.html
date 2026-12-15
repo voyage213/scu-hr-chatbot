@@ -52,7 +52,8 @@
     <div class="chat" id="chat" aria-live="polite"></div>
     <div class="chips" id="chips"></div>
     <form class="composer" id="form">
-      <textarea id="q" rows="1" maxlength="400" placeholder="輸入您的問題，例如：專任教師病假一學年可以請幾天？" aria-label="輸入問題"></textarea>
+      <textarea id="q" rows="1" maxlength="400" placeholder="輸入問題，或按麥克風用說的，例如：專任教師病假一學年可以請幾天？" aria-label="輸入問題"></textarea>
+      <button type="button" id="mic" class="mic" aria-label="用說的提問" title="按一下開始說話，再按一下結束" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg></button>
       <button type="submit" id="send" aria-label="送出">送出</button>
     </form>
     <p class="disclaimer">本系統依東吳大學人事室公開法規與常見問答自動回覆，僅供參考；個案適用仍以人事室承辦人認定及最新公告法規為準。資料更新：<span id="built"></span></p>

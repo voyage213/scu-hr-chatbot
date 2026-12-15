@@ -198,6 +198,50 @@
     return j.answer || null;
   }
 
+  /* ---------- 語音輸入 ---------- */
+  (function () {
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    const mic = document.getElementById('mic');
+    if (!SR || !mic) return;
+    mic.hidden = false;
+    let rec = null, finalText = '', base = '';
+    function stopRec() { if (rec) rec.stop(); }
+    mic.addEventListener('click', () => {
+      if (rec) return stopRec();
+      if (busy) return;
+      V.stop();
+      rec = new SR();
+      rec.lang = 'zh-TW'; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
+      base = input.value.trim(); finalText = '';
+      rec.onstart = () => {
+        mic.classList.add('rec'); mic.setAttribute('aria-label', '停止錄音');
+        input.placeholder = '請說出您的問題…';
+        setAya('st_focus'); ayaSays('請說，我在聽！', 4000);
+      };
+      rec.onresult = (e) => {
+        let interim = '';
+        for (let i = e.resultIndex; i < e.results.length; i++) {
+          const t = e.results[i][0].transcript;
+          if (e.results[i].isFinal) finalText += t; else interim += t;
+        }
+        input.value = base + finalText + interim;
+        input.dispatchEvent(new Event('input'));
+      };
+      rec.onerror = (e) => {
+        if (e.error === 'not-allowed' || e.error === 'service-not-allowed') ayaSays('需要允許使用麥克風，才能用說的提問喔。', 5000);
+        else if (e.error === 'no-speech') ayaSays('沒有聽到聲音，請再按一次麥克風試試。', 4000);
+      };
+      rec.onend = () => {
+        mic.classList.remove('rec'); mic.setAttribute('aria-label', '用說的提問');
+        input.placeholder = '輸入問題，或按麥克風用說的，例如：專任教師病假一學年可以請幾天？';
+        rec = null;
+        const q = input.value.trim();
+        if (finalText.trim() && q) ask(q); else if (!busy) idle(2000);
+      };
+      try { rec.start(); } catch (err) { rec = null; }
+    });
+  })();
+
   form.addEventListener('submit', (e) => { e.preventDefault(); ask(input.value); });
   chat.addEventListener('click', (e) => {
     const sp = e.target.closest('.spk');
