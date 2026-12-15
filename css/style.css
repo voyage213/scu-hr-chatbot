@@ -22,8 +22,8 @@ button{font:inherit;cursor:pointer}
 .tab.on{background:#fff;color:var(--crimson);font-weight:700}
 
 /* layout */
-.layout{flex:1;display:grid;grid-template-columns:minmax(340px,38%) 1fr;min-height:0}
-.panel{display:none;flex-direction:column;min-height:0;background:var(--paper)}
+.layout{flex:1;display:grid;grid-template-columns:minmax(340px,38%) minmax(0,1fr);min-height:0}
+.panel{display:none;flex-direction:column;min-height:0;min-width:0;background:var(--paper)}
 .panel.on{display:flex}
 
 /* stage */
@@ -125,11 +125,11 @@ mark{background:#d8f6f1;padding:0 1px;border-radius:3px}
 .chip{flex:0 0 auto;border:1px solid var(--line);background:var(--cream);border-radius:999px;padding:6px 14px;font-size:13.5px;color:var(--navy)}
 .chip:hover{border-color:var(--crimson);color:var(--crimson)}
 .composer{display:flex;gap:10px;padding:10px clamp(14px,3vw,40px) 6px}
-.composer textarea{flex:1;resize:none;border:2px solid var(--line);border-radius:14px;padding:12px 14px;font:inherit;font-size:15.5px;line-height:1.5;max-height:140px;outline:none}
+.composer textarea{flex:1;min-width:0;resize:none;border:2px solid var(--line);border-radius:14px;padding:12px 14px;font:inherit;font-size:15.5px;line-height:1.5;max-height:140px;outline:none}
 .composer textarea:focus{border-color:var(--teal2)}
 .composer button{border:0;background:var(--crimson);color:#fff;border-radius:14px;padding:0 22px;font-weight:700;font-size:15px}
 .composer button:disabled{opacity:.5}
-.composer .mic{background:#fff;color:var(--crimson);border:2px solid var(--crimson);padding:0 14px;display:flex;align-items:center;justify-content:center}
+.composer .mic{flex:0 0 auto;background:#fff;color:var(--crimson);border:2px solid var(--crimson);padding:0 14px;display:flex;align-items:center;justify-content:center}
 .composer .mic.rec{background:var(--crimson);color:#fff;animation:micpulse 1.2s ease-in-out infinite}
 @keyframes micpulse{0%,100%{box-shadow:0 0 0 0 rgba(155,27,48,.5)}50%{box-shadow:0 0 0 8px rgba(155,27,48,0)}}
 .disclaimer{font-size:11.5px;color:var(--muted);padding:2px clamp(14px,3vw,40px) 12px;margin:0;line-height:1.5}
@@ -184,7 +184,7 @@ mark{background:#d8f6f1;padding:0 1px;border-radius:3px}
 
 /* responsive */
 @media (max-width:860px){
-  .layout{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  .layout{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
   .stage{height:210px;padding-top:10px;justify-content:space-around}
   .credit{display:none}
   .aya img{height:200px;width:auto}

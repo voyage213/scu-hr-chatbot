@@ -202,8 +202,11 @@
   (function () {
     const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
     const mic = document.getElementById('mic');
-    if (!SR || !mic) return;
-    mic.hidden = false;
+    if (!mic) return;
+    if (!SR) {
+      mic.addEventListener('click', () => { setAya('st_unease'); ayaSays('這個瀏覽器不支援語音輸入，請改用 Chrome、Edge 或 Safari，或直接打字提問。', 6500); idle(6500); });
+      return;
+    }
     let rec = null, finalText = '', base = '';
     function stopRec() { if (rec) rec.stop(); }
     mic.addEventListener('click', () => {
@@ -233,7 +236,7 @@
       };
       rec.onend = () => {
         mic.classList.remove('rec'); mic.setAttribute('aria-label', '用說的提問');
-        input.placeholder = '輸入問題，或按麥克風用說的，例如：專任教師病假一學年可以請幾天？';
+        input.placeholder = '輸入問題，或按右邊麥克風用說的';
         rec = null;
         const q = input.value.trim();
         if (finalText.trim() && q) ask(q); else if (!busy) idle(2000);
