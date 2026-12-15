@@ -199,3 +199,17 @@ mark{background:#d8f6f1;padding:0 1px;border-radius:3px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 .char .sprite-wrap{cursor:pointer}
+
+/* 提問框置中放大 */
+.composer{width:100%;max-width:880px;margin:0 auto;padding:14px clamp(14px,3vw,32px) 8px;gap:12px;align-items:stretch}
+.composer textarea{font-size:18px;min-height:64px;padding:18px 20px;border-radius:18px;border-width:2.5px;box-shadow:0 4px 18px rgba(13,21,38,.10)}
+.composer button{border-radius:18px;font-size:17px;padding:0 26px;min-height:64px}
+.composer .mic{padding:0 18px}
+.composer .mic svg{width:28px;height:28px}
+.chips{justify-content:safe center}
+.disclaimer{text-align:center}
+@media (max-width:860px){
+  .composer textarea{font-size:16px;min-height:54px;padding:14px 16px}
+  .composer button{min-height:54px;padding:0 18px}
+  .composer .mic{padding:0 12px}
+}

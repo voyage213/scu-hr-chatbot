@@ -69,7 +69,7 @@
   input.addEventListener('focus', () => { if (!busy) { setAya('st_focus'); } });
   input.addEventListener('blur', () => { if (!busy) idle(1500); });
   input.addEventListener('input', () => {
-    input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight, 140) + 'px';
+    input.style.height = 'auto'; input.style.height = Math.min(Math.max(input.scrollHeight, 64), 160) + 'px';
   });
   input.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); form.requestSubmit(); }
