@@ -383,7 +383,7 @@
   $('#chips').addEventListener('click', (e) => { const b = e.target.closest('[data-ask]'); if (b) ask(b.dataset.ask); });
 
   /* ---------- 啟動 ---------- */
-  fetch('data/kb.json').then(r => r.json()).then(kb => {
+  fetch('data/kb.json', { cache: 'no-cache' }).then(r => r.json()).then(kb => {
     KB = kb; ENG = new HREngine.Engine(kb);
     $('#built').textContent = kb.built || '';
     renderLaws(''); renderStaff(); renderFaqCats(); renderFaq();

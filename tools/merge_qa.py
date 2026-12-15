@@ -57,6 +57,25 @@ ids = [x['id'] for x in qa]
 assert len(ids) == len(set(ids)), 'duplicate ids'
 kb = dict(base)
 kb['qa'] = qa
+
+# 機關與法規更名（人事室主任 2026-12-15 指示）：全站一律用新名稱
+RENAME = [
+    (re.compile(r'；?本辦法部分文字仍稱科技部（現為?國科會）。?'), '。'),
+    (re.compile(r'科技部（現為?國科會）'), '國科會'),
+    (re.compile(r'科技部'), '國科會'),
+    (re.compile(r'性別工作平等法'), '性別平等工作法'),
+]
+def rename(v):
+    if isinstance(v, str):
+        for pat, rep in RENAME:
+            v = pat.sub(rep, v)
+        return v
+    if isinstance(v, list):
+        return [rename(i) for i in v]
+    if isinstance(v, dict):
+        return {k: rename(i) for k, i in v.items()}
+    return v
+kb = rename(kb)
 kb['built'] = datetime.date.today().isoformat()
 json.dump(kb, open(os.path.join(ROOT, 'data', 'kb.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 unmatched = sum(1 for x in qa for r in x['refs'] if (r['law'], r['art']) not in arts)
