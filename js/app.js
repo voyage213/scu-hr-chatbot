@@ -237,7 +237,7 @@
       };
       rec.onend = () => {
         mic.classList.remove('rec'); mic.setAttribute('aria-label', '用說的提問');
-        input.placeholder = '輸入問題，或按右邊麥克風用說的';
+        input.placeholder = '請輸入您的問題';
         rec = null;
         const q = input.value.trim();
         if (finalText.trim() && q) ask(q); else if (!busy) idle(2000);
