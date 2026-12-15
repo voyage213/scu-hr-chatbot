@@ -67,7 +67,7 @@
       u.lang = V.speechLang || 'zh-TW'; if (zhVoice) u.voice = zhVoice;
       // 外語版 Aya 用較高、較明亮的女聲
       const zh = !V.speechLang || V.speechLang.startsWith('zh');
-      u.rate = who === 'ori' ? 1.12 : 1.04; u.pitch = who === 'ori' ? 1.5 : (zh ? 1.08 : 1.35);
+      u.rate = who === 'ori' ? (zh ? 1.12 : 1.18) : 1.04; u.pitch = who === 'ori' ? (zh ? 1.5 : 1.95) : (zh ? 1.08 : 1.35);  // 外語版 Ori 用兒童般的高音
       u.onstart = () => V.onStart && V.onStart(who);
       u.onend = u.onerror = () => res();
       V.playing = { stop: () => { speechSynthesis.cancel(); res(); } };
