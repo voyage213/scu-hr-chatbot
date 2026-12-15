@@ -1,5 +1,5 @@
 """Aya 全身立繪：以設計稿全身正面（src/4.webp）為身體，貼上各表情頭像的臉部。
-依兩眼位置對齊縮放，橢圓羽化遮罩只換臉部；去背後水平縮為 0.88 倍成瘦高身形。
+依兩眼位置對齊縮放，橢圓羽化遮罩只換臉部；去背後依 SLIM 調整寬度。
 輸出 assets/img/aya_b_<表情>.webp。"""
 import os
 import numpy as np
@@ -9,7 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'assets', 'src')
 OUT = os.path.join(ROOT, 'assets', 'img')
 BODY_EYES = ((487, 160), (535, 160))
-SLIM = 0.88
+SLIM = 1.0
 
 # 名稱: (檔案, 左眼, 右眼, 遮罩下緣（以眼距為單位）)
 FACES = {
