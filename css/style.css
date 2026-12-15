@@ -303,3 +303,8 @@ mark{background:#d8f3ee;padding:0 1px;border-radius:3px}
 
 /* Aya 再矮一點（Ori 原基準的 1.5 倍）、身形回到原比例 */
 .aya img{height:calc(var(--ori-h) * 1.5)}
+
+/* 左側角色舞台加寬 */
+.layout{grid-template-columns:minmax(380px,40%) minmax(0,1fr)}
+@media (max-width:1100px){.layout{grid-template-columns:minmax(320px,42%) minmax(0,1fr)}}
+@media (max-width:860px){.layout{grid-template-columns:minmax(0,1fr)}}
