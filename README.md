@@ -32,6 +32,18 @@ node tools/ask.js "職員婚假幾天" "系主任選不出來怎麼辦"
 - 回答內容：`js/config.js` 的 `TTS_ENDPOINT` 設為 Worker 網址加 `/tts`，即由 ElevenLabs 即時朗讀；留空則用瀏覽器內建中文語音。
 - 頁首「語音開／關」可切換；每則回答旁有朗讀與停止鍵。瀏覽器規定需先點擊頁面才能播放聲音。
 
+## 多語版（中文、English、日本語、한국어）
+
+頁首右上可切換語言（或網址加 `?lang=en`、`ja`、`ko`），選擇會記在瀏覽器。頁首與分頁一律中外對照（中文版對照英文）。
+
+- 介面文字：`js/i18n.js`。
+- 問答譯文：`data/i18n/<lang>/A.json … F.json`；法規名稱與承辦人業務：`data/i18n/<lang>/meta.json`。翻譯原則見 `data/i18n/BRIEF.md`。
+- 組合：`python3 tools/build_i18n.py` 產生 `data/i18n/kb_<lang>.json`。中文問答改版後，該題譯文會列為過期（stale），補譯後再執行。
+- 檢查：`node tools/eval_i18n.js`，同一問題的四種語言問法應找到相同或同主題的問答。
+- 條文全文維持中文；外語版的法規名稱為參考譯名。
+
+完整重建：`python3 tools/build_kb.py && python3 tools/merge_qa.py && python3 tools/build_i18n.py`
+
 ## 背景音樂
 
 `assets/music/bgm.mp3`：ElevenLabs Music（eleven_music_v2_5）產生的 90 秒輕柔鋼琴純音樂，循環播放。頁首「音樂開／關」切換，預設關閉；Aya、Ori 說話時音量自動調低。換曲只要以同檔名覆蓋。

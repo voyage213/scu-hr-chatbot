@@ -1,0 +1,253 @@
+{
+ "laws": {
+  "L1": "Faculty Evaluation Regulations",
+  "L2": "Regulations for Appointing Professional and Technical Personnel to Teach",
+  "L3": "Regulations for Faculty Applying for Leave to Lecture, Conduct Research, or Study",
+  "L4": "Regulations on Leave Without Pay for Faculty and Staff",
+  "L5": "Faculty Sabbatical Regulations",
+  "L6": "Regulations for Faculty Holding Public Office",
+  "L7": "Dean Selection Regulations",
+  "L8": "Department Chair Selection Regulations",
+  "L9": "Guidelines for Faculty Promotion Review",
+  "L10": "Visiting Professor Appointment Regulations",
+  "L11": "Guidelines for Visiting Scholars",
+  "L12": "Staff Appointment Regulations",
+  "L13": "Full-time Faculty Employment Contract",
+  "L14": "Regulations on Retirement, Pensions, and Severance for Faculty and Staff",
+  "L15": "Staff Employment Contract",
+  "L16": "Teaching Assistant Employment Contract",
+  "L17": "Faculty and Staff Salary Placement Regulations",
+  "L18": "Regulations on Teaching Hours and Hourly Teaching Pay Calculation for Faculty",
+  "L19": "Staff In-service Training Regulations",
+  "L20": "Faculty and Staff Welfare Regulations",
+  "L21": "Full-time Faculty Leave Regulations",
+  "L22": "Staff Leave Regulations",
+  "L23": "Rules for Overseas Business Trips of Faculty and Staff",
+  "L24": "Standards for Business Trip, Overtime, and Duty Allowances for Faculty and Staff",
+  "L25": "Regulations on Performance Appraisal of Staff and Workers",
+  "L26": "Staff Reward and Discipline Regulations",
+  "L27": "Funeral Subsidy Regulations for Faculty and Staff",
+  "L28": "Distinguished Alumni Selection Regulations",
+  "L29": "Faculty Teaching Award Regulations",
+  "L30": "Regulations on Awards for Faculty and Staff and Their Children Studying at the University",
+  "L31": "Administrative Duty Handover Regulations",
+  "L32": "Work Rules for Workers",
+  "L33": "Teaching Assistant Appointment Regulations",
+  "L34": "Faculty Performance Evaluation Regulations",
+  "L35": "Guidelines for Teaching Evaluation",
+  "L36": "Regulations for Establishing the Common Courses Faculty Re-evaluation Committee",
+  "L37": "Regulations on Awards for Outstanding Service of Staff and Workers",
+  "L38": "Regulations for Establishing the Labor Retirement Reserve Fund Supervisory Committee",
+  "L39": "Year-end Bonus Regulations for Faculty and Staff",
+  "L40": "Regulations on Awards for Outstanding Teaching and Special Talent",
+  "L41": "Guidelines for Staff Transfers",
+  "L42": "Emeritus Professor Appointment Regulations",
+  "L43": "Project-based Faculty Appointment Regulations",
+  "L44": "Regulations for Handling Faculty Violations of Qualification Review Rules",
+  "L45": "Project Staff Contract Employment Regulations",
+  "L46": "Guidelines for Managing the Employment of Student Workers and Student Assistants",
+  "L47": "Work Rules for Contract Staff",
+  "L48": "Guidelines for Protecting the Learning and Labor Rights of Student Part-time Assistants",
+  "L49": "Regulations on Additional Contributions to the Retirement, Pension, Severance, and Resignation Fund for Faculty and Staff",
+  "L50": "Administrative Staff Education and Training Regulations",
+  "L51": "Adjunct Faculty Leave Regulations",
+  "L52": "Regulations on Flexible Salary for High-performing Faculty",
+  "L53": "Distinguished Professor Establishment Regulations",
+  "L54": "Adjunct Faculty Employment Contract",
+  "L55": "Guidelines for Rewards and Subsidies to Improve Administrative Staff Foreign Language Ability",
+  "L56": "Artist and Writer in Residence Appointment Regulations",
+  "L57": "Staffing Standards for Full-time Faculty and Staff",
+  "L58": "Principles for Leave and Proxy Arrangements of Meeting Representatives and Committee Members",
+  "L59": "Table of Supervisory Allowance Standards",
+  "HB": "2026 Faculty Handbook (ROC 115 Academic Year)",
+  "P_faq_1322": "FAQ: Faculty Leave, Sabbatical, and Evaluation",
+  "P_faq_1323": "FAQ: Appointment of Faculty and Staff and Personnel Records",
+  "P_faq_1324": "FAQ: Staff Attendance",
+  "P_faq_1325": "FAQ: Committee Nomination, Meeting Attendance, and Resolutions",
+  "P_faq_1328": "FAQ: Faculty Leave, Retirement, Group Insurance, Salary, and Hourly Teaching Pay",
+  "P_faq_1329": "FAQ: Public Insurance, Labor Insurance, and National Health Insurance",
+  "P_faq_1330": "FAQ: Project Staff",
+  "P_web_page_10955": "Physical Examination Items and Explanations",
+  "P_web_page_11127": "Personnel Notes for Newly Hired Full-time Teaching Assistants",
+  "P_web_page_11132": "Personnel Notes for Newly Hired Project Staff",
+  "P_web_page_1310": "Welfare Items",
+  "P_web_page_1313": "Group Insurance Matters",
+  "P_web_page_13391": "Labor Pension Section",
+  "P_web_page_1343": "Personnel Notes for Newly Hired Full-time Faculty",
+  "P_web_page_1344": "Personnel Notes for Newly Hired Adjunct Faculty",
+  "P_web_page_1355": "Notes on Faculty Appointment",
+  "P_web_page_1356": "Notes on Urgent Appointment of Adjunct Faculty",
+  "P_web_page_1359": "Notes on Applying for a Teacher Certificate",
+  "P_web_page_1360": "Notes on Applying for an Employment Permit",
+  "P_web_page_1361": "Notes on Applying for Faculty Sabbatical",
+  "P_web_page_1362": "Notes on Applying for Faculty Promotion",
+  "P_web_page_1363": "Department Application for Extended Service of Professors",
+  "P_web_page_7471": "Retirement and Pension Fund Section",
+  "N1": "Teachers' Act",
+  "N2": "Guidelines for Preventing Campus Bullying",
+  "N3": "Occupational Safety and Health Act",
+  "N4": "Occupational Safety and Health Facilities Regulations",
+  "N5": "Gender Equality in Employment Act",
+  "N6": "Guidelines on Measures for Preventing Sexual Harassment in the Workplace",
+  "N7": "Sexual Harassment Prevention Act",
+  "N8": "Gender Equity Education Act",
+  "N9": "Guidelines for Preventing and Handling Campus Gender Incidents",
+  "N10": "Regulations Governing the Qualification Review of Faculty at Colleges and Universities",
+  "N11": "Labor Standards Act",
+  "N12": "Organization and Adjudication Guidelines for Teacher Grievance Review Committees",
+  "N13": "Act for the Settlement of Labor Disputes",
+  "N14": "Organizational Charter",
+  "N15": "Regulations for Establishing the Faculty Evaluation Committee",
+  "N16": "Guidelines on the Organization and Adjudication of the Faculty Grievance Review Committee",
+  "N17": "Regulations for Establishing and Adjudicating the Staff Grievance Review Committee",
+  "N18": "Regulations for Establishing the Staff Evaluation Committee",
+  "N19": "Regulations on Sexual Harassment Prevention Measures and Complaint Handling",
+  "N20": "Regulations for Establishing the Campus Bullying Prevention Committee",
+  "N21": "Plan for Preventing Unlawful Infringement in the Performance of Duties",
+  "N22": "Guidelines on Measures for Preventing Bullying in the Workplace"
+ },
+ "staff": [
+  {
+   "title": "Section Chief, Section 1",
+   "duties": [
+    "Oversee all work of the section",
+    "Faculty promotion",
+    "Faculty suspension, dismissal, and non-renewal",
+    "Organizational regulations of the section",
+    "Staffing quotas",
+    "Appointment of the President and Vice Presidents",
+    "Amendment of regulations of the University Faculty Evaluation Committee",
+    "Other assigned matters"
+   ]
+  },
+  {
+   "title": "Officer",
+   "duties": [
+    "Faculty appointment (including degree verification and employment permits for foreign nationals), salary placement, leave without pay, personnel records, and service certificates for the College of Humanities, College of Foreign Languages, College of Science, Physical Education Office, and General Education Center",
+    "Appointment of faculty holding concurrent teaching and administrative supervisory posts",
+    "Faculty sabbaticals",
+    "Faculty evaluation",
+    "Extended service for faculty (including extensions approved by the Board of Directors)",
+    "Contact point for faculty and staff statistics (including reporting to the University database, headcount statistics, total quantity control, faculty improvement, employment of foreign nationals, leave without pay, and salary increments)",
+    "Faculty salary increments, year-end bonus calculation, and contact point for reviewing the University's salary placement cases",
+    "Other duties: Ministry of Education awards and subsidies, surveys on adjunct faculty with a primary job, and similar matters",
+    "Other assigned matters"
+   ]
+  },
+  {
+   "title": "Specialist",
+   "duties": [
+    "Faculty appointment (including degree verification and employment permits for foreign nationals), salary placement, leave without pay, personnel records, and service certificates for the College of Law, College of Business, and College of Data Science",
+    "Appointment of Distinguished Professors",
+    "Faculty Evaluation Committee and Chair Professor Review Committee",
+    "Ministry of Education awards for senior and outstanding teachers, and faculty flexible salary",
+    "Faculty qualification review",
+    "Directory of faculty and staff",
+    "Contact point for various visit materials, the University development plan, the Higher Education Sprout Project, internal control, hierarchical responsibility, annual reports, gender equality reports, and similar matters",
+    "Other duties: Ministry of Education Yushan Project, chair professors, project-based faculty, Chinese and English employment contracts for full-time and adjunct faculty, handover ceremonies, and serving as Office of Personnel representative in the secretary groups of first-level units",
+    "Other assigned matters"
+   ]
+  },
+  {
+   "title": "Specialist",
+   "duties": [
+    "Staff and worker appointment, salary placement, leave without pay, personnel records, service certificates, and labor-management disputes",
+    "Staff transfers and promotion",
+    "Staff and worker attendance management",
+    "Performance appraisal of staff and workers",
+    "Rewards and subsidies for staff who pass foreign language proficiency tests",
+    "Making seals for faculty and staff",
+    "Labor-management meetings",
+    "Other duties: confirming staff members' teaching at the University, English names of units and job titles, job description statements, serving as property custodian for Section 1, managing the Office of Personnel mailbox, and similar matters",
+    "Other assigned matters"
+   ]
+  },
+  {
+   "title": "Specialist",
+   "duties": [
+    "Full-time project staff appointment, salary placement, personnel records, service certificates, and service ID cards",
+    "Teaching assistant appointment, salary placement, leave without pay, personnel records, service certificates, and service ID cards",
+    "Control of overtime, travel, and duty allowances for faculty and staff",
+    "Soliciting and approving faculty teaching of additional courses",
+    "Tuition reductions for faculty, staff, and their children",
+    "Administrative competence tests for staff (including official document writing)",
+    "Staff and Worker Evaluation Committee",
+    "Office of Personnel newsletter (including announcements of personnel changes)",
+    "Faculty Handbook and the handbook for newly hired faculty and staff",
+    "Other duties: coordinating inquiries on sexual assault criminal records and unsuitability for employment, compiling University history for Section 1, personal data protection, service ID cards for faculty and staff, maintaining the Office of Personnel webpage, lactation rooms, Taiwan High Speed Rail corporate membership, and similar matters",
+    "Other assigned matters"
+   ]
+  },
+  {
+   "title": "Section Chief, Section 2",
+   "duties": [
+    "Oversee all work of the section",
+    "Rewards and discipline of administrative staff",
+    "Reporting the number of employees with disabilities and Indigenous employees",
+    "Nomination of outstanding staff and workers",
+    "Management of office expenses",
+    "Other assigned matters"
+   ]
+  },
+  {
+   "title": "Specialist",
+   "duties": [
+    "Hourly teaching pay, large-class pay, and grading pay for faculty",
+    "Hourly pay for adjunct counselors, coaches, and Chinese Language Center teachers",
+    "Labor Insurance, National Health Insurance, and Labor Pension for personnel outside the regular establishment",
+    "Leave of full-time and adjunct faculty",
+    "Labor Pension for adjunct faculty without a primary job, subsidized by the Ministry of Education",
+    "Other assigned matters"
+   ]
+  },
+  {
+   "title": "Specialist",
+   "duties": [
+    "Retirement fund contributions for established faculty and staff, and applications for separation benefits",
+    "National Health Insurance supplementary premium",
+    "Affairs of various committees (including elections of faculty and staff representatives and letters of appointment)",
+    "Occupational safety and health matters for faculty and staff (including health examinations and subsidies)",
+    "Contact point for unlawful infringement in the workplace",
+    "Outside part-time jobs of faculty",
+    "Other assigned matters"
+   ]
+  },
+  {
+   "title": "Specialist",
+   "duties": [
+    "Salaries of faculty and staff",
+    "Contract employment of adjunct project personnel and project personnel expenses",
+    "Public Service Insurance and National Health Insurance for established faculty and staff",
+    "Ministry of Education group insurance for learning-type adjunct assistants",
+    "Contact point for project closing",
+    "Management of student workers of the Office of Personnel",
+    "Other assigned matters"
+   ]
+  },
+  {
+   "title": "Officer",
+   "duties": [
+    "Salaries of student workers",
+    "Labor Insurance and Labor Pension for student workers and student assistants",
+    "Insurance enrollment of teaching assistants subsidized by the Ministry of Education",
+    "Education and training for faculty and staff (including the Knowledge and Action Forum)",
+    "Contact point for gender equality in the workplace",
+    "Grievance Review Committee for staff, workers, and military instructors",
+    "Management of public supplies and equipment",
+    "Other assigned matters"
+   ]
+  },
+  {
+   "title": "Officer",
+   "duties": [
+    "Retirement, pension, and severance of faculty, staff, and workers (including faculty service medals)",
+    "Group insurance for full-time faculty and staff",
+    "Faculty and Staff Welfare Committee",
+    "Reserve fund under the old labor system",
+    "President's holiday consolation payments for the three major festivals*",
+    "Handling miscellaneous matters at the first-level registration desk (including recommendation letters) and assisting with mailing",
+    "Other assigned matters"
+   ]
+  }
+ ]
+}

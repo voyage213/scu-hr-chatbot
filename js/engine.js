@@ -8,7 +8,7 @@
     '育嬰假': '育嬰留職停薪', '育嬰': '育嬰留職停薪', '陪產': '陪產檢及陪產假', '薪水': '薪資 薪給', '月薪': '薪資',
     '加薪': '晉薪 晉級', '調薪': '晉薪 敘薪', '起薪': '敘薪 起敘', '年終': '年終工作獎金', '年終獎金': '年終工作獎金',
     '主管加給': '主管職務加給', '鐘點': '鐘點費 授課鐘點', '超鐘點': '超支鐘點 鐘點費', '代課': '請人代課',
-    '退休金': '退休 退撫儲金', '退撫': '退撫儲金 退休撫卹', '勞退': '勞工退休金', '資遣費': '資遣', '離職': '離職 資遣 離校',
+    '退休金': '退休 退撫儲金', '退休何時': '退休生效日', '何時退休': '退休生效日', '退撫': '退撫儲金 退休撫卹', '勞退': '勞工退休金', '資遣費': '資遣', '離職': '離職 資遣 離校',
     '辭職': '離職 辭職', '留停': '留職停薪', '停薪': '留職停薪', '進修': '在職進修 留職進修', '出國': '國外出差 留職講學',
     '出差費': '出差 支給標準', '差旅': '出差', '加班費': '加班', '補休': '加班 補休', '颱風': '颱風 天然災害 停止上班',
     '打卡': '簽到 出勤', '忘記打卡': '出勤異常 簽到', '遲到': '出勤 簽到', '升副教授': '升等 副教授', '升教授': '升等 教授',
@@ -33,7 +33,8 @@
     '性騷擾': '性騷擾 性別平等', '哺乳': '哺乳 哺集乳', '家庭照顧': '家庭照顧假', '身心調適': '身心調適假'
   };
 
-  const isCJK = (c) => /[㐀-鿿豈-﫿]/.test(c);
+  // 漢字、日文假名、韓文：皆以二字詞切分（英文以單字切分）
+  const isCJK = (c) => /[\u3400-\u9fff\uf900-\ufaff\u3040-\u30ff\uac00-\ud7af]/.test(c);
 
   function norm(s) {
     return String(s || '').toLowerCase()
@@ -57,13 +58,31 @@
     }
     if (run) flushCJK(run);
     if (buf) out.push(buf);
-    return out.filter(t => t && !STOP.has(t));
+    return out.map(stem).filter(t => t && !STOP.has(t));
+  }
+  // 英文簡易詞幹：leaves→leave、policies→policy
+  function stem(t) {
+    if (!/^[a-z]{4,}$/.test(t)) return t;
+    const R = [[/ibilit(y|ies)$/, 'ib'], [/ible$/, 'ib'], [/abilit(y|ies)$/, 'ab'], [/able$/, 'ab'], [/ies$/, 'y'],
+      [/ments?$/, ''], [/ations?$/, 'at'], [/ing$/, ''], [/ed$/, ''], [/(?<!s)s$/, '']];
+    for (const [re, rep] of R) { if (re.test(t)) { const u = t.replace(re, rep); if (u.length >= 3) return u; } }
+    return t;
   }
   const STOP = new Set(['請問', '問一', '一下', '我想', '想問', '如果', '是否', '可以', '要怎', '怎麼', '麼辦', '如何', '什麼', '甚麼',
     '哪些', '多少', '麼算', '麼樣', '麼做', '幾天', '的話', '嗎', '呢', '的', '了', '我', '是', '有', '在', '要', '請', '問', '本校', '東吳', '吳大', '大學', '學校',
-    '老師', '同仁', '一個', '這個', '那個', '需要', '應該', '規定']);
+    '老師', '同仁', '一個', '這個', '那個', '需要', '應該', '規定',
+    // English
+    'what', 'how', 'many', 'much', 'the', 'a', 'an', 'is', 'are', 'am', 'do', 'doe', 'does', 'can', 'could', 'i', 'my', 'me', 'of', 'for', 'to',
+    'in', 'on', 'at', 'be', 'when', 'should', 'will', 'would', 'get', 'about', 'please', 'there', 'any', 'and', 'or', 'if', 'it', 'this', 'that',
+    'with', 'which', 'who', 'where', 'have', 'has', 'need', 'want', 'know', 'long', 'often', 'take', 'soochow', 'university', 'rule', 'regulation',
+    // 日本語
+    'です', 'ます', 'すか', 'くだ', 'ださ', 'さい', 'につ', 'つい', 'いて', 'どう', 'すれ', 'れば', 'でき', 'きま', 'たい', 'には', 'のは', 'ので',
+    'でし', 'しょ', 'ょう', 'うか', 'とは', 'ませ', 'せん', 'なり', 'りま', 'あり', 'ある', 'いま', 'する', 'れま', 'よう',
+    // 한국어
+    '어떻', '떻게', '습니', '니다', '나요', '까요', '인가', '은가', '하나', '해야', '어요', '아요', '있나', '있습', '수있', '무엇', '얼마', '알려', '려주', '주세', '세요']);
 
-  function expand(q) {
+  function expand(q, lang) {
+    if (lang && lang !== 'zh') return q;
     let extra = '';
     const nq = norm(q);
     for (const k in SYN) if (nq.includes(k)) extra += ' ' + SYN[k];
@@ -98,11 +117,11 @@
     }
   }
 
-  function Engine(kb) {
-    this.kb = kb;
+  function Engine(kb, lang) {
+    this.kb = kb; this.lang = lang || 'zh';
     this.lawById = Object.fromEntries(kb.laws.map(l => [l.id, l]));
     this.qaIdx = new BM25(kb.qa.map((x, i) => ({
-      id: i, fields: [[x.q, 4], [(x.alts || []).join(' '), 3.2], [(x.keywords || []).join(' '), 3], [x.a, 0.6]]
+      id: i, fields: [[x.q, 4], [(x.alts || []).join(' '), 3.2], [(x.keywords || []).join(' '), 3], [x.a, 0.6], [x.zq || '', 2]]
     })));
     this.artIdx = new BM25(kb.articles.map((x, i) => ({
       id: i, fields: [[(this.lawById[x.law] || {}).name || '', 1.2], [x.q || x.art, 2], [x.text, 1]]
@@ -117,7 +136,7 @@
   }
 
   Engine.prototype.ask = function (question) {
-    const q = expand(question);
+    const q = expand(question, this.lang);
     const qset = new Set(tokens(q));
     const qa = this.qaIdx.search(q, 12).map(r => {
       const it = this.kb.qa[r.id];

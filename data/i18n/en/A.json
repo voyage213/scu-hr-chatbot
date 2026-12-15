@@ -1,0 +1,1391 @@
+{
+ "A01": {
+  "q": "What qualifications are required to be initially appointed as a lecturer, assistant professor, associate professor or professor?",
+  "alts": [
+   "How is the rank of a newly hired teacher decided?",
+   "Can someone without a teacher certificate be appointed associate professor?",
+   "Can a new PhD graduate be hired directly as an assistant professor?",
+   "Standards for determining rank at initial appointment"
+  ],
+  "keywords": [
+   "initial appointment",
+   "rank",
+   "teacher qualifications",
+   "lecturer",
+   "assistant professor",
+   "associate professor",
+   "professor",
+   "teacher certificate",
+   "doctoral degree"
+  ],
+  "a": "The rank at initial appointment follows the level on the Ministry of Education teacher certificate if the person holds one; otherwise it is determined by education, years of experience and publications.\n1. Master's degree (or equivalent) with good grades: may be appointed lecturer.\n2. Doctoral degree with good grades and specialized publications: may be appointed assistant professor.\n3. Doctoral degree, 4 or more years of relevant research, professional practice or duties, and specialized publications: may be appointed associate professor.\n4. Doctoral degree, 8 or more years of relevant experience, and creative works or inventions, important contributions or important specialized publications: may be appointed professor.\n5. Persons with outstanding academic contributions: the rank is determined by the Faculty Evaluation Committee and the person is appointed after approval by the Ministry of Education's Academic Review Council.\nDomestic and foreign universities referred to above are limited to those recognized by the Ministry of Education.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Article 2.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A02": {
+  "q": "What are the procedure and required documents when a department wants to hire new full-time or adjunct faculty?",
+  "alts": [
+   "Which levels of Faculty Evaluation Committee must review an initial appointment?",
+   "What documents must be sent to the department Faculty Evaluation Committee for a new hire?",
+   "How do we hire teachers for a newly established department that has no Faculty Evaluation Committee yet?",
+   "Initial appointment process"
+  ],
+  "keywords": [
+   "initial appointment",
+   "three-level Faculty Evaluation Committees",
+   "department committee",
+   "college committee",
+   "university committee",
+   "initial appointment roster",
+   "certified true copy",
+   "new department",
+   "review panel"
+  ],
+  "a": "An initial appointment must be approved by the Faculty Evaluation Committees at the department, college and university levels, and the Office of Personnel then submits it to the President for approval before the appointment is made.\n1. The department chair completes the initial appointment roster stating the courses to be taught, attaches copies of the diploma or proof of education, ID card or passport, teacher certificate (if qualified), other qualification documents and the résumé, and submits them to the department Faculty Evaluation Committee for preliminary review.\n2. After approval by the department committee, the case is submitted through the college dean to the college committee for second review; after approval by the college committee, it is submitted through the Academic Vice President to the university committee for final review.\n3. Copies must be checked against the originals, marked \"certified true to the original\" (核與正本相符), and signed or sealed.\n4. For a newly established department, college or degree program, before its Faculty Evaluation Committee is formally formed, the head or head of the preparatory office invites scholars and experts from inside and outside the university to form a five-member review panel to conduct the preliminary or second review in its place.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Articles 4, 5 and 28.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A03": {
+  "q": "An initially appointed full-time teacher has no Ministry of Education teacher certificate of the same rank. How are the certificate application and external review of publications handled?",
+  "alts": [
+   "What if a new hire has no teacher certificate?",
+   "Does an initial appointment require external review?",
+   "How is a degree thesis reviewed when it is used for submission?",
+   "Must a foreign degree be verified first?"
+  ],
+  "keywords": [
+   "teacher certificate",
+   "external review",
+   "degree thesis",
+   "foreign degree verification",
+   "submission by degree",
+   "initial appointment",
+   "reviewer of lower rank"
+  ],
+  "a": "A newly appointed full-time teacher who does not hold a teacher certificate of the same rank must apply for the certificate as follows.\n1. Holders of foreign degrees: the department must first send the degree to the Office of Personnel for foreign degree verification before the department Faculty Evaluation Committee holds its preliminary review.\n2. Appointment as lecturer or assistant professor: the department committee recommends 5 to 9 reviewers, the convener selects 3 of them to review the degree thesis, and the thesis passes if 2 reviewers recommend it.\n3. Appointment as associate professor or above: the college committee sends the specialized publications to scholars and experts outside the university for review, following the rules for reviewing promotion publications.\n4. External reviewers may not hold a lower rank than the rank under review, and may not be full-time faculty of this university or adjunct faculty who have served in the same department for 3 years or more.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Article 6.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A04": {
+  "q": "Can adjunct faculty apply for a teacher certificate through the university? What are the conditions?",
+  "alts": [
+   "How can adjunct teachers obtain a teacher certificate?",
+   "Adjunct faculty submission by degree",
+   "How long must adjunct faculty serve before submitting for a teacher certificate?",
+   "Adjunct teacher qualification application"
+  ],
+  "keywords": [
+   "adjunct faculty",
+   "teacher certificate",
+   "submission by degree",
+   "four semesters",
+   "poor teaching",
+   "teacher qualification review"
+  ],
+  "a": "Yes. Newly appointed adjunct faculty who hold foreign degrees must first have the degree verified. Those who meet either of the following conditions may apply for a teacher certificate:\n1. Outstanding teaching performance, approved by the President.\n2. Service of 4 semesters with no record of poor teaching.\nThe department handles the application under the procedure for lecturers, assistant professors (degree thesis reviewed by external reviewers at the department level) or associate professors and above (external review at the college level). Please download the \"Application Form for Teacher Certificate by Adjunct Faculty Submitting by Degree\" from the Office of Personnel webpage \"Instructions and Forms for Applying for a Teacher Certificate\"; for degrees from outside Taiwan, also attach a summary table of study.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Article 6, Paragraph 5; Office of Personnel webpage on teacher certificate applications.\nContact: Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049).",
+  "contact": "Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049)"
+ },
+ "A05": {
+  "q": "Can industry professionals without a doctorate be appointed adjunct assistant professor or adjunct lecturer?",
+  "alts": [
+   "What rank can an industry professional teaching part-time hold?",
+   "Can someone with a master's degree be an adjunct assistant professor?",
+   "Qualifications for a physician as adjunct assistant professor",
+   "Qualification requirements for adjunct faculty"
+  ],
+  "keywords": [
+   "adjunct faculty",
+   "adjunct lecturer",
+   "adjunct assistant professor",
+   "industry",
+   "academic cooperation",
+   "specialized publications",
+   "physician"
+  ],
+  "a": "Yes. Based on the need for academic cooperation with outside institutions, the university may appoint adjunct faculty under the following conditions:\n1. Bachelor's degree, 6 or more years of relevant research, professional practice or duties, good performance and specialized publications: adjunct lecturer.\n2. Master's degree, 4 or more years of relevant experience, good performance and specialized publications: adjunct assistant professor.\n3. Graduate of a department of medicine, Chinese medicine or dentistry, with 9 or more years of clinical work, including at least 4 years as an attending physician at a medical center, good performance and specialized publications: adjunct assistant professor.\nWhere practical achievements are the main basis, appointment under the regulations for professional and technical personnel may also be considered.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Article 3.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A06": {
+  "q": "How is reappointment of teachers reviewed? If an adjunct teacher's appointment is interrupted and the person returns, is it a reappointment or an initial appointment?",
+  "alts": [
+   "Reappointment procedure",
+   "Must an adjunct teacher who skipped one semester be submitted as a new initial appointment?",
+   "What items are considered for reappointment?",
+   "Reappointment roster"
+  ],
+  "keywords": [
+   "reappointment",
+   "reappointment roster",
+   "three-level Faculty Evaluation Committees",
+   "adjunct faculty",
+   "interruption",
+   "two years",
+   "course feedback questionnaire"
+  ],
+  "a": "For both full-time and adjunct faculty, the department chair completes a reappointment roster, which is reviewed by the department, college and university Faculty Evaluation Committees, and the Office of Personnel then submits it to the President for approval.\n1. Full-time faculty: the department committee conducts the preliminary review on teaching, research, service and student guidance.\n2. Adjunct faculty: the preliminary review refers to teaching results, results of the students' course feedback questionnaire, and leave, make-up class and substitute teaching records.\n3. If an adjunct teacher's appointment is interrupted for no more than 2 years (inclusive) and the person is appointed again in the same category and rank, it may be treated as a reappointment; if the interruption exceeds 2 years, the initial appointment rules apply.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Article 7; Adjunct Faculty Contract (東吳大學兼任教師聘約), Article 10.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A07": {
+  "q": "How long is the appointment term for full-time faculty? When do teachers start receiving two-year contracts?",
+  "alts": [
+   "How many years does one appointment letter cover?",
+   "Term of initial appointment",
+   "When does the university switch to two-year appointment letters?",
+   "From what date does the first-semester term run?",
+   "Does the term change if the evaluation is not passed?"
+  ],
+  "keywords": [
+   "term of appointment",
+   "appointment letter",
+   "one-year initial appointment",
+   "two-year reappointment",
+   "August 1",
+   "February 1",
+   "failed evaluation"
+  ],
+  "a": "For full-time faculty, the initial appointment is 1 year, the first reappointment is 1 year, and after that each reappointment, with the agreement of the Faculty Evaluation Committee, is 2 years.\n1. Term dates: first semester, August 1 to January 31 of the following year; second semester, February 1 to July 31 (except in special circumstances).\n2. Teachers who are required to be evaluated but fail the evaluation receive appointment letters for only 1 year at each reappointment during the improvement period.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Articles 9 and 10; Full-time Faculty Contract (東吳大學專任教師聘約), Article 3.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A08": {
+  "q": "What is the procedure when a department wants to jointly appoint a teacher with another unit or an outside institution?",
+  "alts": [
+   "How is a joint appointment handled?",
+   "Process for joint appointment within the university",
+   "Joint appointment with Academia Sinica",
+   "Where do promotions of jointly appointed teachers go?"
+  ],
+  "keywords": [
+   "joint appointment",
+   "internal joint appointment",
+   "external joint appointment",
+   "academic cooperation agreement",
+   "home unit",
+   "primary appointment"
+  ],
+  "a": "Yes. The procedures for joint appointments within the university and with outside institutions differ. As a rule, each term is one academic year.\n1. Joint appointment within the university: after preliminary review by the Faculty Evaluation Committee of the joint unit, an application is made to the home unit; once the home unit's committee agrees, the case goes to the college committee of the joint unit for second review and the university committee for final review, and is submitted to the President for approval.\n2. Joint appointment with an outside institution: an academic cooperation agreement is first signed with the outside academic institution; after review by the university's three levels of Faculty Evaluation Committees and approval by the President, both parties issue joint appointment letters. A teacher who draws a full-time salary from this university has this university as the primary appointer.\n3. Promotion, evaluation, sabbatical and leave of jointly appointed teachers are handled under the rules of the university and the home unit.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Article 8.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A09": {
+  "q": "How is a change of appointment handled when a teacher obtains a higher degree or a higher-rank teacher certificate, or when a full-time teacher becomes adjunct after retirement?",
+  "alts": [
+   "Can I be reappointed as assistant professor after getting a doctorate?",
+   "Change to adjunct status after retirement",
+   "If I was promoted at another school, can my appointment be changed?",
+   "Procedure for changing from adjunct to full-time"
+  ],
+  "keywords": [
+   "change of appointment",
+   "newly obtained degree",
+   "higher rank",
+   "teacher certificate",
+   "adjunct after retirement",
+   "adjunct to full-time"
+  ],
+  "a": "When a teacher who has not been promoted by this university applies for a change of appointment, the case is handled as follows:\n1. Full-time teacher becoming adjunct because of retirement or resignation: the department chair submits the case through the college dean to the President for approval.\n2. Adjunct becoming full-time: handled under the initial appointment rules.\n3. Application for a higher rank because of a newly obtained degree: handled under the initial appointment or promotion rules; please send the new degree or certificate to the department to be submitted to the three levels of Faculty Evaluation Committees.\n4. Adjunct teacher who has newly obtained a higher-rank teacher certificate at another school: handled under the initial appointment rules; the start date may match the effective date of the certificate and is backdated to the start of the semester in which the university Faculty Evaluation Committee made its decision.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Article 13; Office of Personnel FAQ.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A10": {
+  "q": "In which cases is a teacher dismissed and permanently barred from being appointed as a teacher?",
+  "alts": [
+   "In what situations is a teacher dismissed permanently?",
+   "Grounds for a lifetime ban on appointment",
+   "Must a sexual assault case go through the Faculty Evaluation Committee?",
+   "Attendance threshold of the committee for dismissal"
+  ],
+  "keywords": [
+   "dismissal",
+   "lifetime ban on appointment",
+   "Teachers' Act",
+   "sexual assault",
+   "sexual harassment",
+   "corporal punishment",
+   "bullying",
+   "Faculty Evaluation Committee"
+  ],
+  "a": "Under Article 14 of the Faculty Evaluation Regulations, a teacher who falls under any of 11 situations (for example, a final conviction for insurrection or treason or for corruption, a final conviction for sexual assault, sexual assault confirmed by the Gender Equity Committee's investigation, or corporal punishment or bullying of students causing serious physical or mental harm) must be dismissed and is barred for life from being appointed as a teacher.\n1. Items 1 to 3: no review by the Faculty Evaluation Committee and no approval of the competent authority is required.\n2. Items 4 to 6: no review by the Faculty Evaluation Committee is required; the university directly reports to the competent authority and dismisses the teacher after approval.\n3. Items 7 and 10: at least two thirds of committee members must attend and at least one half of the attending members must approve, and the case is reported to the competent authority for approval.\n4. Items 8, 9 and 11: at least two thirds must attend and at least two thirds of the attending members must approve, and the case is reported to the competent authority for approval.\nThis article follows the Teachers' Act; in individual cases the current text of the Teachers' Act prevails.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Article 14.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A11": {
+  "q": "Can the university decline to renew a teacher for poor teaching or breach of the contract? What is the procedure?",
+  "alts": [
+   "Can a teacher be non-renewed for poor teaching?",
+   "How is a serious breach of the contract handled?",
+   "Handling of unqualified teachers",
+   "Voting threshold for dismissal or non-renewal"
+  ],
+  "keywords": [
+   "non-renewal",
+   "dismissal",
+   "poor teaching",
+   "unable to perform duties",
+   "breach of contract",
+   "two thirds",
+   "severance"
+  ],
+  "a": "Yes. If, after appointment, there are specific facts showing that a teacher teaches poorly or cannot perform the work, or has seriously breached the contract, the teacher may be dismissed or not renewed after the case is approved by the Faculty Evaluation Committee and approved by the competent authority.\n1. Voting threshold: at least two thirds of committee members must attend, and at least two thirds of the attending members must approve.\n2. Where the circumstances are better handled by severance, the severance rules apply.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Article 16; Full-time Faculty Contract (東吳大學專任教師聘約), Article 17.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A12": {
+  "q": "Is a teacher paid during suspension? What measures can the Faculty Evaluation Committee take when the conduct does not reach the level of dismissal?",
+  "alts": [
+   "Pay during suspension",
+   "Can a suspended teacher receive half pay?",
+   "How long is a final suspension?",
+   "Can the committee decide that a salary increase is not allowed?"
+  ],
+  "keywords": [
+   "suspension",
+   "final suspension",
+   "temporary suspension",
+   "pay",
+   "half of base salary",
+   "year-end work bonus",
+   "no salary increase"
+  ],
+  "a": "Whether pay is provided during suspension depends on the reason for suspension.\n1. Final suspension (decided for 6 months to 3 years) and suspension because of deprivation of civil rights or imprisonment being served: no pay is provided during suspension, and during a final suspension the teacher may not apply for retirement or severance or teach at the university.\n2. Suspension because of a wanted notice, detention, or Article 19, Paragraph 1: no pay is provided; when the cause ends and the teacher has not been dismissed or given a final suspension and is reinstated, the full base salary (seniority salary) and academic research allowance are paid retroactively.\n3. Suspension under Article 19, Paragraph 2: half is paid, and if no sanction results from the investigation, the other half is paid retroactively.\n4. Where the conduct is unlawful but does not reach the level of dismissal, non-renewal or suspension, the Faculty Evaluation Committee may decide that for a set period the teacher may not hold outside concurrent posts or teach elsewhere, may not take a sabbatical or leave of absence with pay, may not receive a salary increase, or that the year-end work bonus is reduced or withheld.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Articles 17 to 21-1.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A13": {
+  "q": "Under what circumstances may the university terminate a teacher with severance? What about those who are eligible to retire?",
+  "alts": [
+   "Will teachers be terminated if a department is closed?",
+   "Conditions for teacher severance",
+   "Can I apply to retire after being given severance?",
+   "Severance when classes are reduced"
+  ],
+  "keywords": [
+   "severance",
+   "reduction of classes",
+   "closure",
+   "physical frailty",
+   "guardianship declaration",
+   "retirement",
+   "Faculty Evaluation Committee"
+  ],
+  "a": "A teacher may be terminated with severance after the case is approved by the Faculty Evaluation Committee and by the competent authority, if any of the following applies:\n1. Because of adjustment of departments or courses, or the university's reduction of classes, closure or dissolution, the teacher's current post no longer exists and there is no other suitable post to transfer the teacher to.\n2. The teacher is unsuited to the current work and there is no other post to transfer to, or a hospital accredited by evaluation certifies that the teacher is physically frail and unable to perform the duties.\n3. The teacher is under a guardianship or assistance declaration that has not been revoked.\nA teacher who is eligible to retire and whose severance is approved may apply for retirement within 1 month from the date the severance is finalized, and the effective date of the original severance is the effective date of retirement. Severance and retirement benefits are currently handled under the Act on Retirement, Pensions, Departure and Severance of Staff of School Juridical Persons and Their Private Schools (學校法人及其所屬私立學校教職員退休撫卹離職資遣條例); please refer to the current provisions of that act.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Article 22.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A14": {
+  "q": "Can a professor continue to serve after reaching age 65? What conditions must be met?",
+  "alts": [
+   "Conditions for extended service of professors",
+   "Can I keep teaching after 65?",
+   "Up to what age can service be extended?",
+   "Publication requirement under Item 6 of extended service"
+  ],
+  "keywords": [
+   "extended service",
+   "delayed retirement",
+   "age 65",
+   "age 70",
+   "professor",
+   "mandatory retirement age",
+   "publications"
+  ],
+  "a": "A full-time professor who has reached age 65 may have service extended by the department if the department needs the person for teaching and the person is willing. Each extension is 1 year, up to the semester in which the professor turns 70. One of the following conditions must be met:\n1. Academician of Academia Sinica; former National Chair or former host of a university chair in Taiwan or abroad; recipient of the National Industry-Academia Master Award, the Ministry of Education Academic Award, the National Outstanding General Education Teacher Award or the Teacher Award (師鐸獎); or recipient of the NSTC Outstanding Research Award 2 or more times.\n2. Within the 5 years before the month of reaching the age limit or before the end of each extension, at least 1 personal book or 3 important academic papers.\n3. In arts and skills subjects, at least 3 creative works, exhibitions, performances or technical guidance activities within 5 years; a successor for the course is hard to find; or industry-academia cooperation with good results.\nA teacher has no right to request extended service.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Article 25; Regulations on Extended Service of Presidents, Professors and Associate Professors of Public Colleges and Universities (公立專科以上學校校長教授副教授延長服務辦法).\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047)"
+ },
+ "A15": {
+  "q": "What are the process and deadlines for a department to extend a professor's service? How does a department reply if it will not extend?",
+  "alts": [
+   "When must an extension be sent to the university Faculty Evaluation Committee?",
+   "Where can I download the extended service review form?",
+   "What should the department do if it will not extend service?",
+   "External review for extended service"
+  ],
+  "keywords": [
+   "extended service",
+   "extended service review form",
+   "reply form on handling status",
+   "end of March",
+   "end of September",
+   "university Faculty Evaluation Committee",
+   "publication checklist"
+  ],
+  "a": "One year before a teacher reaches age 65, the Office of Personnel notifies the department. The department chair completes the Extended Service Review Form, which is reviewed by the three levels of Faculty Evaluation Committees.\n1. Deadline for submission to the university committee: by the end of March for teachers reaching the age limit in the first semester, and by the end of September for those reaching it in the second semester.\n2. For applications under Item 6 (publications), the publications must meet the recognition rules of the Regulations for Faculty Academic Research Awards and Subsidies, and a publication checklist must be attached; for applications under Items 7 to 9, the department committee sends the case to 3 scholars and experts outside the university for determination.\n3. If any level of committee does not approve, it must notify the Office of Personnel within 20 days after the review.\n4. If the department has no teaching need and will not handle an extension, it must fill in the \"Reply Form on Handling of Professor Extended Service\" and send it to the Office of Personnel before the deadlines above; the Office of Personnel then reports to the President and notifies the teacher to proceed with retirement.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Articles 26 and 27; Office of Personnel webpage on department applications for professor extended service.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047)"
+ },
+ "A16": {
+  "q": "How do I apply for the senior outstanding teacher award and service medal? What counts as a record that is not outstanding?",
+  "alts": [
+   "Senior outstanding teacher award",
+   "Teacher service medal",
+   "Can I apply if I did not pass the evaluation?",
+   "What situations do not count as outstanding performance?"
+  ],
+  "keywords": [
+   "senior outstanding teacher",
+   "service medal",
+   "outstanding performance",
+   "university Faculty Evaluation Committee",
+   "Ministry of Education",
+   "academic ethics",
+   "failed evaluation"
+  ],
+  "a": "For full-time teachers with outstanding service records, after approval by the university Faculty Evaluation Committee, the Office of Personnel applies to the Ministry of Education for the senior outstanding teacher award and the service medal.\nIf any of the following occurs during the years of service claimed, both the academic year in which the decision was made and the academic years of the improvement or disciplinary period do not count as outstanding:\n1. A violation of academic ethics that has been verified.\n2. Failure of the teacher evaluation.\n3. Suspension imposed in connection with a case.\n4. A violation of relevant rules for which no suspension was imposed but an investigation found the case established.\n5. Discipline decided by the Faculty Evaluation Committee.\nBasis: Faculty Evaluation Regulations (東吳大學教師評審辦法), Articles 27-1 and 27-2.\nContact: Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049); Section 2, Office of Personnel: Officer 王上綿 (ext. 5043, teacher service medal).",
+  "contact": "Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049); Section 2, Office of Personnel: Officer 王上綿 (ext. 5043, teacher service medal)"
+ },
+ "A17": {
+  "q": "How many years must a full-time teacher teach before applying for promotion?",
+  "alts": [
+   "How many years of service are needed for promotion?",
+   "How long before an assistant professor can be promoted to associate professor?",
+   "How many years from associate professor to professor?",
+   "How are lecturers from before 1997 promoted?"
+  ],
+  "keywords": [
+   "promotion",
+   "years of service",
+   "three years",
+   "specialized publications",
+   "important specialized publications",
+   "lecturer",
+   "assistant professor",
+   "associate professor"
+  ],
+  "a": "Each rank requires 3 years of teaching and publications before a teacher may apply for promotion.\n1. Lecturer with 3 years and specialized publications: may be promoted to assistant professor.\n2. Assistant professor with 3 years and specialized publications: may be promoted to associate professor.\n3. Associate professor with 3 years and important specialized publications: may be promoted to professor.\n4. A lecturer who already held a Ministry of Education lecturer certificate before March 21, 1997 (ROC 86) and has taught without interruption since, and who has obtained a doctorate or has specialized publications, may apply for promotion to associate professor; an application based on the doctorate is not subject to the service-year requirement or deadlines, and only the research part is reviewed.\nIn addition, a full-time teacher must have taught continuously at this university for at least 2 years.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Articles 3, 4 and 18; Faculty Evaluation Regulations (東吳大學教師評審辦法), Article 11.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A18": {
+  "q": "How are years of teaching service counted for promotion? Do periods of leave without pay or sabbatical count?",
+  "alts": [
+   "Do years on leave without pay count for promotion?",
+   "Until when are promotion years counted?",
+   "Can I apply for promotion while on sabbatical?",
+   "Must I teach in the semester the promotion takes effect?"
+  ],
+  "keywords": [
+   "promotion",
+   "years of teaching",
+   "leave without pay",
+   "sabbatical",
+   "continuous teaching",
+   "effective date of teacher certificate",
+   "one credit of teaching"
+  ],
+  "a": "Years of teaching for promotion are calculated from past appointment letters together with the effective date of the teacher certificate, up to the end of the semester in which the application is submitted.\n1. A full-time teacher must have taught continuously at this university for at least 2 years.\n2. Periods of leave without pay are not counted, but service before and after the leave is treated as continuous.\n3. In the semester the promotion takes effect (that is, the date from which the years on the teacher certificate begin), the teacher must actually teach at least 1 credit at the university; a teacher who applies for promotion while on leave or sabbatical must also return to teach in the effective semester.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Article 4.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A19": {
+  "q": "What is the deadline for submitting a promotion application? What materials are needed?",
+  "alts": [
+   "When do I submit the promotion application?",
+   "Promotion deadline",
+   "June 1 promotion submission",
+   "Do I have to use the Ministry of Education system first?",
+   "When is the promotion briefing?"
+  ],
+  "keywords": [
+   "promotion",
+   "submission deadline",
+   "June 1",
+   "December 1",
+   "College Teacher Review Reporting System",
+   "promotion review résumé",
+   "promotion briefing"
+  ],
+  "a": "The university handles promotions once each semester. Cases for the first semester must reach the Office of Personnel by June 1 and cases for the second semester by December 1; late submissions are postponed to the next semester.\n1. First fill in the Ministry of Education's \"College Teacher Review Reporting System\".\n2. Attach 5 copies of the publications and complete the promotion review résumé, describing teaching, research, guidance and service accomplishments from the time the previous rank's qualification was obtained to the present.\n3. The applicant may submit an external review avoidance list of up to 3 persons, with specific reasons.\n4. If the materials do not comply with the rules, the Office of Personnel gives written notice and the applicant must correct them within 7 days, or the application is returned.\nThe Office of Personnel recommends that applicants submit in person, and it holds promotion briefings at the end of April and the end of October each year.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Article 15; Office of Personnel webpage on promotion applications.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A20": {
+  "q": "Besides specialized publications, what other forms of submission can be used for promotion?",
+  "alts": [
+   "Can I be promoted through teaching practice research?",
+   "Promotion by technical report",
+   "Promotion by artworks for arts teachers",
+   "Promotion by competition results for physical education teachers"
+  ],
+  "keywords": [
+   "promotion type",
+   "diverse promotion",
+   "specialized publications",
+   "technical report",
+   "teaching practice research",
+   "artworks",
+   "proof of achievement",
+   "sports competition"
+  ],
+  "a": "Teachers may apply for promotion with specialized publications, works, proof of achievement or technical reports, according to their specialty.\n1. Academic research: specialized publications.\n2. Technical research and development: technical report.\n3. Teaching practice research: specialized publications or a technical report, together with important and concrete contributions to promotion of teaching practice inside and outside the university.\n4. Literary and artistic creation, exhibition and performance: works and proof of achievement, with a creation or performance report.\n5. Sports competition: proof of achievement showing placings by the applicant or athletes the applicant coached at important domestic or international events, with a report on competition practice.\nWorks, proof of achievement or technical reports that pass the promotion review must be publicly published, except that, where confidentiality or a patent is involved and the department Faculty Evaluation Committee so determines, publication may be withheld or delayed.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Articles 5 and 8.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A21": {
+  "q": "How many works can be submitted for promotion review? What are the limits on the representative work?",
+  "alts": [
+   "How do I choose the representative work and reference works?",
+   "How many papers must be submitted for promotion?",
+   "Does a work in a foreign language need a Chinese abstract?",
+   "Do I have to change the works if the last promotion failed?"
+  ],
+  "keywords": [
+   "representative work",
+   "reference work",
+   "five works",
+   "submitted works",
+   "Chinese abstract",
+   "previous rank",
+   "originality"
+  ],
+  "a": "The applicant selects up to 5 works for review, chooses one of them as the representative work, and lists the rest as reference works.\n1. The works must have been published or presented after the previous rank's teacher qualification was obtained and must be the applicant's own original work; edited works or compilations of others' work may not be submitted.\n2. A series of related studies may be combined as the representative work.\n3. Works written in a foreign language must have a Chinese abstract (for languages other than English, an English abstract may replace it).\n4. An applicant whose previous promotion did not pass must add or replace at least 1 work when applying again.\n5. The representative work must be related to the nature of the courses taught.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Articles 6 and 9.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A22": {
+  "q": "Which works count as specialized publications for promotion? Are books and conference papers acceptable?",
+  "alts": [
+   "Can a book be used for promotion?",
+   "Can conference papers be used as promotion works?",
+   "Are electronic journals acceptable?",
+   "What must be attached to an offprint?"
+  ],
+  "keywords": [
+   "specialized publications",
+   "book",
+   "journal article",
+   "conference paper",
+   "electronic journal",
+   "ISBN",
+   "offprint"
+  ],
+  "a": "For promotion by specialized publications, the work must meet one of the following:\n1. Book: the manuscript passed review under the former NSTC Research Center for Humanities and Social Sciences operating guidelines for reviewing book manuscripts for subsidized journals, or passed external review by a publisher, and has been published or a certificate of forthcoming publication is provided; for a published book, the copyright page must state the author, publisher, issuer, publication date, price, ISBN and cataloging in publication data.\n2. Journal article: published, or with a certificate of regular forthcoming publication, in an academic or professional journal with a formal review process, including electronic journals that have a formal review process and are publicly accessible.\n3. Conference paper: presented at a conference with a formal review process and published in a proceedings volume, or publicly distributed on CD or online.\n4. An offprint must state the name of the publication, volume and issue, and date; if these are not stated, attach copies of the original cover and table of contents.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Article 7.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A23": {
+  "q": "Can I apply for promotion with a journal's certificate of acceptance? What must I supply afterwards?",
+  "alts": [
+   "Can I be promoted with only an acceptance letter if the article is not yet published?",
+   "Deadline for submitting an acceptance certificate",
+   "Promotion with an accepted paper",
+   "What happens if the paper is never published after acceptance?"
+  ],
+  "keywords": [
+   "acceptance certificate",
+   "to be published regularly",
+   "publish within one year",
+   "three years",
+   "within two months",
+   "revocation of teacher qualification",
+   "promotion"
+  ],
+  "a": "Yes, but there are a publication deadline and an obligation to supply documents afterwards.\n1. The work must be published within 1 year from the date the journal issued the certificate of acceptance; if the delay is due to reasons not attributable to the applicant, within 3 years at most.\n2. Within 2 months of publication, the work must be sent to the Office of Personnel for checking and filing.\n3. Once the work has been approved, it may not be used as a submitted work in a later review.\n4. If non-publication is attributable to the applicant, or the work is not published within 3 years, the promotion application is rejected; if a teacher certificate has already been issued, the case is reported to the Ministry of Education to revoke the teacher qualification and to recover or cancel the certificate.\nA book for which the publisher has issued a certificate of forthcoming publication is handled in the same way.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Article 12.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A24": {
+  "q": "Can a doctoral dissertation, or follow-up research to a dissertation, be used as the representative work for promotion?",
+  "alts": [
+   "Can a doctoral dissertation be used for promotion?",
+   "Can a journal article rewritten from a dissertation be the representative work?",
+   "What if the representative work is part of the dissertation?"
+  ],
+  "keywords": [
+   "degree thesis",
+   "doctoral dissertation",
+   "representative work",
+   "follow-up research",
+   "innovation",
+   "promotion"
+  ],
+  "a": "In principle, the representative work may not be part of a degree thesis. However, this does not apply if the thesis was never submitted for review or if the work is follow-up research to the thesis, the applicant raises it and explains it voluntarily, and professional review finds the representative work to have a considerable degree of innovation.\nWhen applying for promotion on this basis, the applicant must also attach 5 copies of the highest-degree thesis, to be sent with the submitted works to external reviewers for review and determination.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Article 9 and Article 15, Paragraph 2.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A25": {
+  "q": "If the representative work is co-authored, must proof from co-authors be attached for promotion?",
+  "alts": [
+   "Can a co-authored paper be the representative work?",
+   "Co-author signature certification",
+   "What if foreign co-authors cannot sign?",
+   "Does a first author need proof from co-authors?"
+  ],
+  "keywords": [
+   "co-authored",
+   "co-author certification",
+   "representative work",
+   "first author",
+   "corresponding author",
+   "part contributed",
+   "signature"
+  ],
+  "a": "When the representative work is co-authored by several people, only one of them may submit it as the representative work, and the other co-authors must waive the right to use it as a representative work (it may still be used as a reference work). The applicant must describe in writing, in specific terms, the part the applicant contributed, and the co-authors must sign or seal to certify it. The exceptions are:\n1. The applicant is an academician of Academia Sinica: no co-author certification is needed.\n2. The applicant is the first author or corresponding author: certification from foreign co-authors who are not first or corresponding authors is not needed.\n3. If a co-author cannot sign for some reason, a written explanation of the part contributed and the reason, with the consent of the university Faculty Evaluation Committee, may replace the certification.\nIf the representative work is similar in title or content to a representative work that previously passed review, a comparison of similarities and differences must be attached.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Articles 10 and 11.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A26": {
+  "q": "What are the scoring method and weights used by the department Faculty Evaluation Committee for promotion review? What score passes?",
+  "alts": [
+   "How does the department committee score a promotion?",
+   "Proportions for teaching, research, service and guidance",
+   "12 points for promotion",
+   "Reference point scoring method",
+   "What must department review regulations specify?"
+  ],
+  "keywords": [
+   "department Faculty Evaluation Committee",
+   "preliminary review",
+   "scoring weights",
+   "reference point",
+   "12 points",
+   "quantitative review standard",
+   "teaching",
+   "research",
+   "service",
+   "guidance"
+  ],
+  "a": "The department Faculty Evaluation Committee reviews four items: teaching, research, service and guidance. The applicant chooses the weights: 40%, 30%, 15% and 15%, or 30%, 40%, 15% and 15%.\n1. The applicant must first pass the quantitative review standards set in the department's review regulations (teaching practice research has separate applicable standards).\n2. Qualitative scoring then uses reference points: members score from 0 to 20 points using 18 points for the best in the department, 12 for the middle and 6 for the weakest as reference points.\n3. After each item is averaged, scores that are 3 or more points above or below the average are removed and the average is recalculated; if the number of members removed exceeds one third of the members, the scoring must be discussed again.\n4. A weighted total of 12 points or more passes, and the case goes on to the college Faculty Evaluation Committee.\nEach department and college must set review regulations under the Faculty Evaluation Regulations; a department's regulations, after passing the department affairs meeting, are submitted through the college committee to the university committee for record.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Article 15; Faculty Evaluation Regulations (東吳大學教師評審辦法), Articles 12 and 29.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A27": {
+  "q": "How many external reviewers are used for promotion works? How many recommendations are needed to pass?",
+  "alts": [
+   "How many people review a promotion externally?",
+   "How many non-recommendations means failure?",
+   "Who chooses the external reviewers?",
+   "Can I name people who should not review my work?"
+  ],
+  "keywords": [
+   "external review",
+   "reviewers",
+   "five",
+   "four recommendations",
+   "two non-recommendations",
+   "avoidance list",
+   "lower-rank reviewer",
+   "college Faculty Evaluation Committee"
+  ],
+  "a": "The college Faculty Evaluation Committee sends promotion works to 5 scholars and experts outside the university. Four \"recommend\" votes pass the external review; 2 \"do not recommend\" votes mean the promotion fails.\n1. After excluding the avoidance list proposed by the applicant (up to 3 people), the department committee recommends 7 to 10 reviewers, and the convener of the college committee selects 5 of them.\n2. External reviewers may not hold a lower rank than the rank under review, and may not be full-time faculty of this university or adjunct faculty who have served in the same department for 3 years or more.\n3. The review process, the reviewers and their comments are confidential; the comments of reviewers who gave a \"do not recommend\" rating may be provided to the applicant.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Articles 15 and 19.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A28": {
+  "q": "What are the review deadlines at the department, college and university levels for a promotion? When is the teacher certificate received?",
+  "alts": [
+   "How long does promotion take?",
+   "When must the college committee finish its review?",
+   "Timing of reporting to the Ministry",
+   "Can the university committee overturn the department and college decisions?"
+  ],
+  "keywords": [
+   "promotion timeline",
+   "department committee",
+   "college committee",
+   "university committee",
+   "July 1",
+   "September 20",
+   "October 31",
+   "teacher certificate"
+  ],
+  "a": "The review deadlines at each level, by semester (first-semester cases / second-semester cases), are:\n1. Submission to the Office of Personnel: by June 1 / by December 1.\n2. Department committee completes preliminary review: by July 1 / by January 1.\n3. College committee completes second review (including external review): by September 20 / by March 20.\n4. After final approval by the university committee, the case is submitted to the President for approval and reported to the Ministry of Education to issue the teacher certificate by October 31 / by April 30.\nUnless it can present concrete evidence sufficient to overturn the department's and college's review results, the university committee must respect the decisions of the department and college committees.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Article 15; Faculty Evaluation Regulations (東吳大學教師評審辦法), Article 12.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A29": {
+  "q": "What does the college Faculty Evaluation Committee do if it has doubts about external review comments? Can it remove external review comments?",
+  "alts": [
+   "What if an external reviewer's comments contradict the score?",
+   "Can external review comments be removed?",
+   "Professional review panel",
+   "An external reviewer miscalculated the score"
+  ],
+  "keywords": [
+   "doubts about external review",
+   "remove external review",
+   "professional review panel",
+   "college Faculty Evaluation Committee",
+   "obvious error",
+   "additional review"
+  ],
+  "a": "When the college Faculty Evaluation Committee has doubts about external review comments, it handles them as follows:\n1. Obvious errors such as miswriting or miscalculation: sent to the original reviewer for clarification, and then determined by the college committee.\n2. Doubts that could undermine credibility, such as scores that contradict comments or issues of research method and content: a professional review panel of 3 to 5 members (convened by the convener of the college committee) reviews the matter, it is sent to the original reviewer for clarification, and the panel and the college committee then make the determination.\n3. If it is determined that there is indeed an error, or that there is a genuine professional academic basis that undermines credibility, the college committee must remove the comments citing specific reasons and send the work out for additional review to make up the number of removed reviews.\n4. For the same promotion case, external review comments may be removed under item 2 only once.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Article 16.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A30": {
+  "q": "If a promotion is not approved, how long before I can apply again? Can I appeal or withdraw?",
+  "alts": [
+   "How long after a failed promotion can I resubmit?",
+   "What remedies are there if the promotion fails?",
+   "Can a promotion application be withdrawn?",
+   "Can I see the external review comments?"
+  ],
+  "keywords": [
+   "promotion failed",
+   "within one year",
+   "reapply",
+   "appeal",
+   "withdraw",
+   "non-recommendation comments",
+   "remedy"
+  ],
+  "a": "A teacher whose promotion is not approved may not file another promotion application within 1 year of the original application date, and the application must be made afresh.\n1. Remedies: decisions of the Faculty Evaluation Committee must state reasons and be notified in writing, and for a failed case the notice must state the available remedies; the comments of reviewers who gave a \"do not recommend\" rating may be provided to the applicant.\n2. If a promotion case has not been fully reviewed, or an appeal has been filed and has not yet been decided, the teacher may reapply only after the review or decision is completed.\n3. Withdrawal: an application may be withdrawn at any time while the Office of Personnel is checking the basic documents; after it has been sent to the department Faculty Evaluation Committee, the teacher must apply in writing to the committee handling it, and may withdraw only if that committee approves. A case in which a violation of the submission rules has been pointed out may not be withdrawn.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Articles 19 to 23; Article 3 of the Regulations on Teachers Violating Rules for Submission for Teacher Qualification Review (東吳大學教師違反送審教師資格規定處理辦法).\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A31": {
+  "q": "From when does a promotion take effect after approval? Will the salary difference be paid retroactively?",
+  "alts": [
+   "Effective date of promotion",
+   "When is salary adjusted after promotion?",
+   "Back pay of the hourly teaching pay difference after promotion",
+   "Must promotion works be deposited in the library?"
+  ],
+  "keywords": [
+   "promotion effective",
+   "salary start date",
+   "back pay",
+   "salary difference",
+   "hourly pay difference",
+   "library"
+  ],
+  "a": "A promotion takes effect on the salary start date approved by the Ministry of Education, and the salary and hourly teaching pay differences that comply with the rules are paid retroactively from that date.\nSpecialized publications, degree theses, works, technical reports or proofs of achievement that passed the promotion review must be made public and kept in the university library, except where the department Faculty Evaluation Committee has determined that they are not to be made public.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Articles 25 and 26.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A32": {
+  "q": "Can adjunct faculty apply for promotion at this university? How is their length of service counted?",
+  "alts": [
+   "Promotion of adjunct teachers",
+   "Years of service for adjunct promotion",
+   "Can adjunct professional and technical personnel be promoted?",
+   "Does teaching every other semester count as continuous?"
+  ],
+  "keywords": [
+   "adjunct promotion",
+   "doubled years",
+   "six semesters",
+   "continuous teaching",
+   "professional and technical personnel",
+   "no full-time employer school"
+  ],
+  "a": "Adjunct faculty who do not have a full-time employer school may choose to be promoted through this university.\n1. The required years of teaching are twice those for full-time faculty.\n2. The teacher must have taught continuously at this university for at least 6 semesters; teaching in alternate years or alternate semesters is treated as continuous.\n3. The review procedure is the same as for full-time faculty, and the quantitative standards are the standards for adjunct faculty in each department's review regulations.\n4. Applications for promotion by adjunct professional and technical personnel are not accepted; those with new concrete achievements may apply for a change of appointment to a higher rank under the professional and technical personnel regulations.\nBasis: Faculty Promotion Review Guidelines (東吳大學教師升等審查作業要點), Articles 4 and 24; Regulations on Appointing Professional and Technical Personnel for Teaching (東吳大學聘任專業技術人員擔任教學辦法), Articles 11 and 12.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A33": {
+  "q": "Which acts count as violating the rules for submission for teacher qualification review?",
+  "alts": [
+   "How is plagiarism in a promotion determined?",
+   "What is meant by violating the submission rules?",
+   "Is duplicate publication punished?",
+   "Lobbying reviewers"
+  ],
+  "keywords": [
+   "violation of submission rules",
+   "plagiarism",
+   "falsification",
+   "alteration",
+   "cheating",
+   "duplicate publication",
+   "improper citation",
+   "academic ethics",
+   "lobbying"
+  ],
+  "a": "Violations of the rules for submission for teacher qualification review fall into four categories:\n1. Untrue entries in the résumé or in co-author certification, failure to correctly state a representative work as co-authored, improper citation, duplicate publication without notice, failure to state that part of the content is previously published results, and other violations of academic ethics.\n2. Plagiarism, fabrication, alteration or cheating.\n3. Forging or altering education or experience documents, proof of achievement, certificates of acceptance or co-author certification, or using unlawful or improper means to influence the review of the work.\n4. Serious cases in which the applicant, personally or through others, solicits favors from, lobbies, entices, threatens or otherwise interferes with reviewers or the review procedure.\nBasis: Article 2 of the Regulations on Teachers Violating Rules for Submission for Teacher Qualification Review (東吳大學教師違反送審教師資格規定處理辦法) (based on Article 44 of the Regulations Governing the Teacher Qualification Review of Colleges and Universities (專科以上學校教師資格審定辦法)).\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A34": {
+  "q": "How do I report that a teacher's submitted work violates the rules? How long does the university take to handle it?",
+  "alts": [
+   "Process for reporting plagiarism in a promotion",
+   "Are anonymous reports accepted?",
+   "Time limit for handling reports of submission violations",
+   "What must be attached to a report?"
+  ],
+  "keywords": [
+   "report",
+   "report form",
+   "similarity comparison table",
+   "named",
+   "four months",
+   "task force",
+   "recusal"
+  ],
+  "a": "A report must be submitted to the Office of Personnel under the reporter's name, as a report form that specifically describes the work and circumstances involved and attaches evidence such as a similarity comparison table in the prescribed format.\n1. If the forms are incomplete, the reporter is notified to correct them within 2 weeks, and the report is not handled if not corrected by the deadline; a report without a name but with complete forms and sufficient evidence may be handled as an anonymous report.\n2. Within 15 days of receiving it, the Office of Personnel submits the report to the university Faculty Evaluation Committee to decide whether to accept it and to designate the reviewing unit; the convener of the reviewing unit holds a Faculty Evaluation Committee meeting within 15 days and forms a task force of 3 to 5 members.\n3. The reviewing unit must reach a conclusion within 4 months of receiving the report, and may extend by 2 months if necessary.\n4. Within 10 days after the university committee's deliberation, the reporter and the applicant are notified in writing.\n5. An applicant who is named as involved may not withdraw the qualification review case.\nBasis: Regulations on Teachers Violating Rules for Submission for Teacher Qualification Review (東吳大學教師違反送審教師資格規定處理辦法), Articles 3 to 7.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A35": {
+  "q": "What sanctions apply when a teacher is found to have violated the submission rules?",
+  "alts": [
+   "What happens if plagiarism is established?",
+   "Consequences of violating submission rules",
+   "Revocation of teacher qualification",
+   "For how many years are submissions not accepted?"
+  ],
+  "keywords": [
+   "violation of submission rules",
+   "revocation of teacher qualification",
+   "non-acceptance period",
+   "no salary increase",
+   "dismissal",
+   "reply",
+   "Ministry of Education record"
+  ],
+  "a": "If a violation is confirmed after review, the qualification review is not passed; if it has already been passed, the teacher qualification from that rank onward is revoked, and applications for teacher qualification review are not accepted for the period decided.\n1. The applicant may submit a written reply within 10 days.\n2. If interference with the review is confirmed, the review is stopped and no application is accepted for 2 years from the date of notice.\n3. Depending on the circumstances, the university Faculty Evaluation Committee may also decide that for a set period the teacher may not hold outside concurrent posts or teach elsewhere, may not take a sabbatical or leave of absence with pay, may not receive a salary increase, or that the year-end bonus is reduced or withheld, or may dismiss, not renew or suspend the teacher under the Teachers' Act.\n4. The result is reported to the Ministry of Education for the record; where the non-acceptance period is 5 years or more, other colleges and universities are notified by letter, and enforcement is not stayed by an appeal or administrative litigation.\nBasis: Regulations on Teachers Violating Rules for Submission for Teacher Qualification Review (東吳大學教師違反送審教師資格規定處理辦法), Articles 8 to 11.\nContact: Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048).",
+  "contact": "Section 1, Office of Personnel: Section Chief 林泓君 (ext. 5048)"
+ },
+ "A36": {
+  "q": "How often must full-time teachers undergo teacher evaluation? What does it cover and how many years of data are needed?",
+  "alts": [
+   "Teacher evaluation cycle",
+   "How is the five-year evaluation counted?",
+   "Which five years of data are meant?",
+   "Do project-based teachers need evaluation?"
+  ],
+  "keywords": [
+   "teacher evaluation",
+   "five academic years",
+   "teaching",
+   "research",
+   "service",
+   "guidance",
+   "past five years",
+   "evaluation materials"
+  ],
+  "a": "Full-time teachers on the university's regular establishment must undergo teacher evaluation every 5 academic years, covering four items: teaching, research, service and guidance.\n1. The 5 academic years do not include periods of sabbatical, leave without pay, or approved postponement of evaluation.\n2. The teacher being evaluated provides data for the 5 academic years before the academic year of evaluation; for example, a teacher evaluated in academic year 100 provides data for academic years 95 to 99.\n3. The specific evaluation standards follow the teacher evaluation measures of the teacher's department.\nBasis: Faculty Evaluation Measures (東吳大學教師評鑑辦法), Articles 2 and 5; Office of Personnel FAQ.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047)"
+ },
+ "A37": {
+  "q": "Which full-time teachers are exempt from teacher evaluation? How do I apply?",
+  "alts": [
+   "Conditions for exemption from evaluation",
+   "How many years after promotion is evaluation waived?",
+   "Do I still need evaluation if I am about to retire?",
+   "How many teaching excellence awards give an exemption?",
+   "Application form for exemption from teacher evaluation"
+  ],
+  "keywords": [
+   "exemption from evaluation",
+   "Academician of Academia Sinica",
+   "NSTC Outstanding Research Award",
+   "principal investigator 12 times",
+   "teaching excellence 5 times",
+   "age 63",
+   "five years after promotion"
+  ],
+  "a": "A teacher who meets any of the following may be exempt from evaluation:\n1. Academician of Academia Sinica; former President of this university; recipient of the Ministry of Education Academic Award or a National Chair; recipient of an NSTC Outstanding Research Award.\n2. Principal investigator of NSTC research projects or Ministry of Education teaching practice research projects a total of 12 or more times.\n3. Recipient of the university's Teaching Excellence Award 5 or more times.\n4. The 3 years before mandatory retirement age (from the academic year in which the teacher turns 63).\nTo apply, fill in the \"Application for Full-time Faculty Exemption from Teacher Evaluation\" and submit it to the department; after approval by the three levels of Faculty Evaluation Committees, it is submitted to the President for approval. For former Presidents and for teachers in the 3 years before the retirement age, the Office of Personnel checks directly. In addition, a teacher whose promotion has passed is exempt from evaluation for 5 years from the semester the promotion takes effect.\nBasis: Faculty Evaluation Measures (東吳大學教師評鑑辦法), Article 3; Office of Personnel FAQ.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047)"
+ },
+ "A38": {
+  "q": "If I am pregnant or giving birth, or my family has a major crisis, can teacher evaluation be postponed?",
+  "alts": [
+   "Can evaluation be postponed?",
+   "Postponing evaluation when taking maternity leave",
+   "How is evaluation counted after transferring departments?",
+   "Do I need evaluation while on sabbatical?"
+  ],
+  "keywords": [
+   "postponed evaluation",
+   "pregnancy",
+   "childbirth",
+   "major crisis",
+   "sabbatical",
+   "leave without pay",
+   "transfer to another department"
+  ],
+  "a": "Yes. Evaluation may be postponed in any of the following cases:\n1. The teacher or the teacher's spouse is pregnant or giving birth: on application approved by the department and college heads, evaluation is postponed by 1 year.\n2. A major crisis: with the agreement of the department Faculty Evaluation Committee, which sets the length of the postponement, 1 year as a rule and 2 years at most.\n3. Absence from the university because of sabbatical or leave without pay: the teacher is evaluated in the academic year in which the teacher returns after the sabbatical or resumes duty.\n4. Transfer to another department: evaluated again 5 years after the date of transfer.\nTo apply, please fill in the \"Application for Full-time Faculty Postponement of Teacher Evaluation\".\nBasis: Faculty Evaluation Measures (東吳大學教師評鑑辦法), Article 4; Office of Personnel FAQ.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047)"
+ },
+ "A39": {
+  "q": "What is the annual timetable and submission deadline for teacher evaluation?",
+  "alts": [
+   "When must evaluation materials be handed in?",
+   "Evaluation November 1",
+   "Deadline for the department committee's initial evaluation",
+   "Who notifies me that I am to be evaluated?"
+  ],
+  "keywords": [
+   "teacher evaluation",
+   "timetable",
+   "November 1",
+   "December 1",
+   "January 1",
+   "initial evaluation",
+   "second evaluation",
+   "final evaluation"
+  ],
+  "a": "Teacher evaluation is held once each academic year, roughly from November of the first semester to January of the following year, in three stages: initial evaluation, second evaluation and final evaluation.\n1. Before the end of each academic year, the Office of Personnel notifies the teachers to be evaluated in the next academic year, and their departments and colleges.\n2. The evaluated teacher prepares the materials and submits them to the department Faculty Evaluation Committee for initial evaluation by November 1.\n3. The department committee sends the case to the college committee for second evaluation by December 1.\n4. The college committee sends the case to the university committee for final evaluation by January 1 of the following year; after completion, the Office of Personnel compiles the results and submits them to the President for approval.\nA teacher who does not submit materials by the deadline is regarded as having failed the evaluation.\nBasis: Faculty Evaluation Measures (東吳大學教師評鑑辦法), Articles 6 and 7; Office of Personnel FAQ.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047)"
+ },
+ "A40": {
+  "q": "What are the possible teacher evaluation results? What does \"conditional pass\" mean?",
+  "alts": [
+   "What must I do after a conditional pass?",
+   "Types of evaluation results",
+   "Is there another review the next year after a conditional pass?",
+   "Who handles evaluation of Physical Education Office teachers?"
+  ],
+  "keywords": [
+   "evaluation result",
+   "pass",
+   "conditional pass",
+   "fail",
+   "conditions to meet",
+   "next academic year"
+  ],
+  "a": "Each level of Faculty Evaluation Committee decides the evaluation result as \"pass\", \"conditional pass\" or \"fail\"; for a conditional pass or a fail, specific reasons must be stated and the case is sent on to the next level of committee for review.\n1. For a conditional pass, the committee must specify the conditions to be met, and in the next academic year it is checked under the evaluation procedure whether they have been met.\n2. A teacher who fails to meet the conditions within the time limit fails the evaluation.\n3. For teachers of the Physical Education Office, the Teacher Education Center, the Language Teaching Center and degree programs, the three-stage evaluation is handled by the corresponding levels of Faculty Evaluation Committees to which they belong.\nBasis: Faculty Evaluation Measures (東吳大學教師評鑑辦法), Articles 7, 8 and 10.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047)"
+ },
+ "A41": {
+  "q": "What are the consequences of failing teacher evaluation? How is re-evaluation done? Can I appeal?",
+  "alts": [
+   "Will I be dismissed if I fail the evaluation?",
+   "Can I teach elsewhere after failing the evaluation?",
+   "Self-improvement plan",
+   "Failing the re-evaluation",
+   "Appeal of the evaluation"
+  ],
+  "keywords": [
+   "failed evaluation",
+   "self-improvement plan",
+   "re-evaluation",
+   "three years",
+   "no salary increase",
+   "no outside posts or teaching",
+   "non-renewal",
+   "appeal"
+  ],
+  "a": "A teacher who fails the evaluation must submit an improvement plan and is evaluated again after 3 years; the teacher's rights are restricted during the improvement period, and a teacher who still fails the re-evaluation is not renewed.\n1. Within 3 months of receiving the written notice, the teacher submits a specific self-improvement plan to the department chair.\n2. Re-evaluation takes place when 3 years have passed from the academic year of the evaluation.\n3. During the improvement period, each reappointment is for 1 year, no salary increase is given, and the teacher may not hold outside posts or teach elsewhere; a violation is treated as failing the re-evaluation.\n4. If the teacher still fails the re-evaluation, the teacher is not renewed after the term ends, in accordance with the Teachers' Act.\n5. A teacher who disagrees with the evaluation result may file an appeal with the university's Teacher Appeal Review Committee under the guidelines on the organization and review procedures of the Teacher Appeal Review Committee.\nBasis: Faculty Evaluation Measures (東吳大學教師評鑑辦法), Articles 9 and 11; Full-time Faculty Contract (東吳大學專任教師聘約), Article 11; Faculty Evaluation Regulations (東吳大學教師評審辦法), Articles 9 and 21.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047)"
+ },
+ "A42": {
+  "q": "What is a project teacher? Must newly hired full-time teachers on the regular establishment first be appointed as project teachers?",
+  "alts": [
+   "What is a project teacher?",
+   "Why are new teachers project teachers?",
+   "What is the difference between project teachers and full-time teachers?",
+   "Probationary assessment"
+  ],
+  "keywords": [
+   "project teacher",
+   "outside the establishment",
+   "contract appointment",
+   "probationary assessment",
+   "open recruitment",
+   "full-time teacher on the establishment"
+  ],
+  "a": "A project teacher is a full-time teacher outside the regular establishment who is employed on a contract basis, in four ranks: project professor, associate professor, assistant professor and lecturer, with qualifications under Article 2 of the Faculty Evaluation Regulations and Articles 4 to 7 of the regulations on professional and technical personnel.\n1. When a department adds or fills a full-time teacher position on the regular establishment, it must recruit openly and the case must be reviewed by the three levels of Faculty Evaluation Committees.\n2. Full-time teachers on the regular establishment who are initially appointed are first employed temporarily on contract as project teachers for a probationary assessment; this does not apply to those with outstanding academic achievements who have been approved by the three levels of committees.\n3. When a department recruits openly, applicants must be fully informed of the probationary assessment rules.\n4. Full-time professional and technical personnel who are initially appointed are likewise first employed as project teachers.\nBasis: Project Teacher Appointment Measures (東吳大學專案教師聘任辦法), Articles 2, 3 and 15.\nContact: Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049).",
+  "contact": "Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049)"
+ },
+ "A43": {
+  "q": "How long is a project teacher's contract term? What is the longest a person can serve as a project teacher?",
+  "alts": [
+   "Term of project teachers",
+   "What is the maximum number of years for project teachers?",
+   "Can the term be extended if a project teacher is pregnant?",
+   "What happens if a project teacher is unsuitable?"
+  ],
+  "keywords": [
+   "project teacher",
+   "one-year contract",
+   "three years",
+   "one-year extension",
+   "pregnancy",
+   "assessment",
+   "non-renewal"
+  ],
+  "a": "A project teacher's contract term is 1 year each time, and the total may not exceed 3 years.\n1. If during the contract period the teacher is pregnant, gives birth or suffers a major crisis, the term may be extended by 1 year after approval by the three levels of Faculty Evaluation Committees.\n2. Before each contract term ends, the department must assess the teacher's teaching, research, service and guidance abilities; a teacher found unsuitable is not renewed after that year's term ends.\n3. The department's project teacher assessment measures are passed by the department affairs meeting, reviewed by the college Faculty Evaluation Committee, and submitted to the university committee for record.\n4. During the contract period, a teacher may apply for a reduced teaching load under the measures for reducing teaching hours to enhance academic research.\nBasis: Project Teacher Appointment Measures (東吳大學專案教師聘任辦法), Articles 4 and 5.\nContact: Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049).",
+  "contact": "Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049)"
+ },
+ "A44": {
+  "q": "What conditions must a project teacher meet to be converted to a full-time teacher on the regular establishment?",
+  "alts": [
+   "Conditions for a project teacher to be converted",
+   "How does a project teacher become full-time?",
+   "Can getting an NSTC project lead to conversion?",
+   "Does one TSSCI paper qualify?"
+  ],
+  "keywords": [
+   "project teacher",
+   "return to the establishment",
+   "conversion",
+   "NSTC project",
+   "teaching practice research project",
+   "SSCI",
+   "TSSCI",
+   "next semester"
+  ],
+  "a": "A project teacher who has met the department's project teacher assessment standards and meets one of the following may, on the department chair's request and approval by the three levels of Faculty Evaluation Committees, return to being a full-time teacher on the regular establishment from the next semester:\n1. Obtained an NSTC research project as principal investigator (subject to the Regulations on Awards for Outstanding Academic Research Talent).\n2. Obtained a Ministry of Education teaching practice research project or a University Social Responsibility (USR) project as principal investigator.\n3. Published at least 1 research paper in a journal indexed in AHCI, SSCI, SCI, EI, TSSCI or THCI, or on the university's award list of journals for foreign languages; the paper must be formally published or formally posted on the journal's website (with a formal review process and publicly accessible).\n4. Carried out a Ministry of Culture or National Culture and Arts Foundation individual performance or work presentation grant, or been approved to hold an individual performance or work presentation at the National Performing Arts Center.\nBasis: Project Teacher Appointment Measures (東吳大學專案教師聘任辦法), Articles 6 and 7.\nContact: Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049).",
+  "contact": "Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049)"
+ },
+ "A45": {
+  "q": "How are a project teacher's salary, promotion, insurance and retirement handled? Is there compensation if the contract is not renewed?",
+  "alts": [
+   "Can project teachers be promoted?",
+   "Project teacher pension",
+   "Project teacher consolation payment",
+   "Can project teachers serve on Faculty Evaluation Committees?"
+  ],
+  "keywords": [
+   "project teacher",
+   "salary",
+   "promotion",
+   "Labor Insurance",
+   "consolation payment",
+   "Labor Pension Act",
+   "committee member"
+  ],
+  "a": "A project teacher's salary, promotion, teaching hours, leave, outside teaching and posts, teaching evaluation, service and student guidance follow those of full-time teachers on the regular establishment; retirement, pensions and insurance follow those of the university's contract staff.\n1. If the term expires and the contract is not renewed, and there is no ground for termination or suspension of the contract, a consolation payment is made following Article 12 of the Labor Pension Act: half a month's average salary for each full year of service, prorated for periods under 1 year, up to a maximum of 6 months.\n2. Project teachers may not serve as members of any level of Faculty Evaluation Committee; their other obligations follow those of full-time teachers.\n3. For a project teacher with good performance who held the same rank at this university, after conversion each full academic year of that service may be credited with a 1-step salary advance.\nBasis: Project Teacher Appointment Measures (東吳大學專案教師聘任辦法), Article 9; Faculty Handbook for academic year 2026 (ROC 115).\nContact: Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049).",
+  "contact": "Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049)"
+ },
+ "A46": {
+  "q": "In what situations is a project teacher's contract terminated or suspended? How can a teacher seek a remedy if they disagree with the university's action?",
+  "alts": [
+   "Termination of a project teacher's contract",
+   "Suspension of a project teacher's contract",
+   "Can project teachers appeal to the Teacher Appeal Review Committee?",
+   "Labor dispute of a project teacher"
+  ],
+  "keywords": [
+   "project teacher",
+   "contract termination",
+   "contract suspension",
+   "labor dispute",
+   "remedy",
+   "Faculty Evaluation Committee"
+  ],
+  "a": "A project teacher's contract must be terminated if any of 13 situations applies, including grounds similar to dismissal under the Teachers' Act (such as confirmed sexual assault or sexual harassment, corporal punishment or bullying, or serious unlawful conduct), poor teaching or a serious breach of the contract.\n1. Items 1 to 6 do not need Faculty Evaluation Committee review; Items 7 and 10 require attendance of at least two thirds of the committee and approval of at least one half of those attending; Items 8, 9 and 11 to 13 require attendance of two thirds and approval of two thirds.\n2. While a case is under investigation, the university Faculty Evaluation Committee may resolve to temporarily suspend performance of the contract, for a period not exceeding the validity of the contract; pay is withheld or paid at half depending on the circumstances, and is paid retroactively if the contract is not terminated.\n3. A teacher who considers the university's action unlawful or improper may, depending on its nature, file a labor dispute or bring a related lawsuit according to law.\nBasis: Project Teacher Appointment Measures (東吳大學專案教師聘任辦法), Articles 10 to 14.\nContact: Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049).",
+  "contact": "Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049)"
+ },
+ "A47": {
+  "q": "How many basic teaching hours per week must a full-time teacher have? How many days a week must teachers be on campus?",
+  "alts": [
+   "How many hours must a professor teach per week?",
+   "Basic teaching hours",
+   "How many days a week must teachers be on campus?",
+   "How many office hours are required?"
+  ],
+  "keywords": [
+   "basic teaching hours",
+   "basic hourly load",
+   "eight hours",
+   "nine hours",
+   "ten hours",
+   "four days on campus",
+   "academic counseling",
+   "office hours"
+  ],
+  "a": "Basic weekly teaching hours for full-time teachers: professors 8 hours; associate professors and assistant professors 9 hours; lecturers 10 hours. Those who hold administrative posts have their loads reduced as provided and receive the supervisory allowance; standards for laboratory (practicum) courses and common courses are set separately.\n1. During class periods, teachers must be scheduled on campus at least 4 working days a week, with teaching times arranged by the university.\n2. Academic counseling time is at least 4 hours a week, arranged by the teacher.\n3. In special circumstances, these may be changed with the President's approval.\nBasis: Full-time Faculty Contract (東吳大學專任教師聘約), Articles 1 and 4.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education); Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management); for hourly teaching pay, Section 2, Office of Personnel: Specialist 李芳如 (ext. 5046).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education); Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management); for hourly teaching pay, Section 2, Office of Personnel: Specialist 李芳如 (ext. 5046)"
+ },
+ "A48": {
+  "q": "Within how many days must the acceptance form be returned after receiving an appointment letter? How early must a resignation be submitted during the term?",
+  "alts": [
+   "When must the acceptance form be returned?",
+   "How far in advance must a teacher resign?",
+   "What if I do not wish to accept the appointment?",
+   "Departure procedures"
+  ],
+  "keywords": [
+   "acceptance form",
+   "within ten days",
+   "resignation",
+   "one month",
+   "departure procedures",
+   "return of appointment letter"
+  ],
+  "a": "Full-time and adjunct teachers who receive an appointment letter must sign the acceptance form and mail it to the Office of Personnel within 10 days; a teacher who does not accept must return the appointment letter before the term begins.\nA full-time teacher who resigns during the term must submit the request to the President for approval 1 month before leaving, and must complete the university departure procedures within the week before leaving; if a certificate of employment is needed, please fill in the application for a certificate of service.\nBasis: Full-time Faculty Contract (東吳大學專任教師聘約), Articles 15 and 16; Adjunct Faculty Contract (東吳大學兼任教師聘約), Article 12; Office of Personnel FAQ.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A49": {
+  "q": "Can full-time teachers hold outside posts or teach at other schools? What are the restrictions?",
+  "alts": [
+   "Can teachers teach outside the university?",
+   "Do I need to apply for an outside post?",
+   "Maximum outside teaching hours for full-time teachers",
+   "Can I serve as a company director?"
+  ],
+  "keywords": [
+   "outside post",
+   "outside teaching",
+   "four hours",
+   "written approval",
+   "evaluation",
+   "paid administrative work"
+  ],
+  "a": "Yes, but prior approval is required and the following restrictions apply:\n1. Except under an academic cooperation agreement or while on leave without pay, a teacher may not hold a full-time post outside the university or take paid administrative work.\n2. An outside post must not affect the main job; the teacher must have met the university's basic work requirements in evaluation and must report in writing and obtain the university's approval in advance; a new application is required to continue after the term ends or when the duties change.\n3. Teaching at another school or agency is limited to 4 hours, and prior consent must be obtained either through an official letter from the other party to this university or by the teacher's own reported approval (the Faculty Handbook states 4 hours per semester).\n4. During the improvement period after failing the evaluation, a teacher may not hold outside posts or teach elsewhere.\nBasis: Full-time Faculty Contract (東吳大學專任教師聘約), Articles 12 and 11.\nContact: Section 1, Office of Personnel: Specialist 游艷麗 (ext. 5045, teaching at other institutions); Section 2, Office of Personnel: Specialist 謝明秀 (ext. 5052, outside posts).",
+  "contact": "Section 1, Office of Personnel: Specialist 游艷麗 (ext. 5045, teaching at other institutions); Section 2, Office of Personnel: Specialist 謝明秀 (ext. 5052, outside posts)"
+ },
+ "A50": {
+  "q": "What are the main obligations of teachers under the full-time faculty contract?",
+  "alts": [
+   "What must teachers do besides teaching?",
+   "Teacher duties in the contract",
+   "Must teachers attend department affairs meetings?",
+   "Rules on teacher-student relationships"
+  ],
+  "keywords": [
+   "contract",
+   "teacher obligations",
+   "course syllabus",
+   "guidance",
+   "committees",
+   "gender equality",
+   "campus bullying"
+  ],
+  "a": "Under the full-time faculty contract, the main obligations of teachers are as follows:\n1. Teach according to the school calendar and timetable; if unable to come to the university, apply for leave, make-up classes or substitute teaching under the leave regulations.\n2. Prepare and follow the course syllabus; be responsible for grading assignments, guiding research, proctoring and grading exams, and submit grades on time.\n3. Be responsible for guiding students' psychological well-being, character, daily life, words and conduct.\n4. Be obliged to take part in committees and meetings to which they are elected or assigned, to serve as class advisers or student club advisers, and to take part in department meetings and activities.\n5. Comply with the Gender Equity Education Act and other laws, not develop teacher-student relationships contrary to professional ethics, and be aware of preventing campus bullying.\nFor a serious breach of the contract, a teacher may be suspended, dismissed or not renewed after review by the Faculty Evaluation Committee and approval by the Ministry of Education.\nBasis: Full-time Faculty Contract (東吳大學專任教師聘約), Articles 5 to 10, 13 and 17.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A51": {
+  "q": "What are the rules on adjunct faculty term of appointment, hourly pay and termination of the contract?",
+  "alts": [
+   "How long is an adjunct teacher's term?",
+   "Will an adjunct teacher be dismissed if the course is not opened?",
+   "Can an adjunct teacher who is full-time at another school teach here?",
+   "Can adjunct faculty file appeals?"
+  ],
+  "keywords": [
+   "adjunct faculty",
+   "term",
+   "hourly teaching pay",
+   "termination of contract",
+   "course opening threshold",
+   "full-time at another school",
+   "appeal"
+  ],
+  "a": "Adjunct teachers are appointed for 1 semester or 1 academic year depending on the courses taught: first semester from August 1 to January 31 of the following year, second semester from February 1 to July 31.\n1. Hourly teaching pay is paid monthly during the teaching period.\n2. If a course does not reach the enrollment threshold and there is no longer a need for the appointment, the university may terminate the contract before the term ends (with written notice).\n3. A teacher who holds a full-time post at another school may teach here only after this university has sent an official letter to that school and obtained its consent.\n4. A teacher who disagrees with decisions on teacher qualification review, termination or suspension of the contract, pay, leave or pension may use the appeal procedure of the Teachers' Act by analogy.\n5. Labor Insurance, National Health Insurance and pension contributions are handled according to the relevant laws.\nBasis: Adjunct Faculty Contract (東吳大學兼任教師聘約), Articles 2, 3, 9, 11, 13 and 14.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A52": {
+  "q": "The semester is about to start and an adjunct teacher has not yet gone through the three levels of Faculty Evaluation Committees. How is an urgent appointment handled?",
+  "alts": [
+   "Process for urgent appointment of adjunct teachers",
+   "An adjunct teacher cannot be sent to the committee in time",
+   "Application form for urgent appointment of adjunct teachers",
+   "An adjunct teacher cannot come to class at the last minute"
+  ],
+  "keywords": [
+   "urgent appointment",
+   "adjunct faculty",
+   "urgent appointment application form",
+   "department Faculty Evaluation Committee",
+   "Labor Insurance",
+   "term change form",
+   "start date"
+  ],
+  "a": "As a rule, adjunct teachers should complete review by the three levels of Faculty Evaluation Committees before the semester begins; if there is not enough time, an urgent appointment must first be reported.\n1. The case is first approved by the department Faculty Evaluation Committee.\n2. Fill in the \"Application Form for Urgent Appointment of Adjunct Faculty\", attach the appointment roster and the department committee's minutes, submit them to the convener of the college Faculty Evaluation Committee, circulate them to the Office of Personnel and the Office of Academic Affairs, and then submit them to the convener of the university committee.\n3. The start date depends on when the application form reaches the Office of Personnel: if it arrives before the semester begins, the appointment starts from August 1 or February 1; if it arrives after the semester begins but before the first day of classes, it starts from the first day of classes; if it arrives after the first day of classes, it starts from the next working day, with insurance enrolled from that day (Labor Insurance cannot be backdated).\n4. If the college or university committee later does not approve, the teacher must stop teaching immediately, and hourly teaching pay is paid according to the hours actually taught.\n5. If an adjunct teacher who has already been appointed cannot accept, please fill in the \"Adjunct Faculty Term Change Form\" and return it with the appointment letter; Labor Insurance premiums for wrongful enrollment caused by failure to give timely notice are borne by the teaching unit.\nBasis: Office of Personnel webpage on urgent appointment of adjunct faculty (Dong Ren Shi Zi Nos. 1052200374 and 1062200691 official letters).\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A53": {
+  "q": "What points are departments often reminded of when handling teacher appointments?",
+  "alts": [
+   "Maximum teaching hours for adjunct teachers",
+   "Notes on appointment work",
+   "Must documents be stamped as certified true copies?",
+   "Can required courses be taught by adjunct teachers?",
+   "Faculty Evaluation Committee proposal checklist"
+  ],
+  "keywords": [
+   "appointment notes",
+   "adjunct teaching hours",
+   "2 to 12 hours",
+   "required courses",
+   "certified true copy",
+   "teacher appointment system",
+   "student-teacher ratio"
+  ],
+  "a": "The Office of Personnel issues notes on teacher appointment work each year. Common reminders for departments are:\n1. Adjunct teachers' weekly teaching hours should as a rule be 2 to 12 hours; less than 2 hours requires a submitted memo.\n2. Required courses should be taught by full-time teachers rather than being assigned directly to adjunct teachers.\n3. To maintain the day-division student-teacher ratio, avoid scheduling full-time teachers to teach only continuing education (including in-service master's program) courses.\n4. For the list of works or the statement of expertise and achievements for an initial appointment, a summary of no more than 2 pages is advisable.\n5. The teacher uploads scans of the ID card, degree and teacher certificate, but the department must still check the originals and stamp \"certified true to the original\" (核與正本相符) with the office seal; for newly hired full-time teachers, checking must be done before the case goes to the department committee, and for newly hired adjunct teachers, at the latest when they come to teach at the start of the semester. The résumé does not need a handwritten signature.\nFor details, the notes for the current academic year and the proposal checklists of each level of Faculty Evaluation Committee prevail.\nBasis: Office of Personnel webpage on teacher appointments (Teacher Appointment Notes for academic year 2026 (ROC 115)).\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A54": {
+  "q": "What personnel documents must a newly hired full-time teacher submit after reporting for duty, and by when?",
+  "alts": [
+   "What must a new teacher hand in on reporting for duty?",
+   "Application form for counting outside service years",
+   "Medical examination for new teachers",
+   "Photo for the new teacher's service card",
+   "How many copies of the project teacher contract?"
+  ],
+  "keywords": [
+   "newly hired full-time teacher",
+   "reporting for duty",
+   "within ten days",
+   "counting outside service years",
+   "medical examination",
+   "occupational safety training",
+   "service card",
+   "acceptance form"
+  ],
+  "a": "Newly hired full-time teachers must submit the following within the deadlines:\n1. Within 10 days after starting work, to the Office of Personnel: an electronic ID photo file (to make the service card, at least 300 dpi and no more than 800 KB), the \"Application for Full-time Faculty to Count Service Years Outside the University\" (handwritten signature), and the appointment documents (acceptance form for full-time teachers; for project teachers, the contract in triplicate, each copy signed and sealed).\n2. On the start date, hand the medical examination confirmation form and examination form to the Health and Counseling Center, Room C111.\n3. Within 14 days after starting work, complete the online occupational safety training, email the certificate to the Environmental Safety, Health and General Affairs Section, and complete in-person registration.\n4. Optional: for foreign teachers, a copy of the residence permit; for men, proof of military service; proof of disability; household registration transcript for indigenous persons.\nIn the month of starting work, pay is first set at the lowest salary step and the difference is paid retroactively after a higher step is approved. Full-time teachers' salaries are paid on the 5th of each month.\nBasis: Office of Personnel webpage on personnel notes for newly hired full-time teachers (April 2026 (ROC 115) edition); Faculty Handbook for academic year 2026 (ROC 115).\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A55": {
+  "q": "What personnel matters should newly hired adjunct teachers know about? When is hourly teaching pay deposited?",
+  "alts": [
+   "What must adjunct teachers hand in on reporting for duty?",
+   "Date adjunct hourly pay is deposited",
+   "Can adjunct teachers enroll in health insurance at Soochow?",
+   "Labor Insurance for adjunct teachers over 65"
+  ],
+  "keywords": [
+   "newly hired adjunct teacher",
+   "hourly teaching pay",
+   "deposit date",
+   "National Health Insurance",
+   "occupational accident insurance",
+   "medical examination",
+   "occupational safety training"
+  ],
+  "a": "Newly hired adjunct teachers should note the following:\n1. Hourly teaching pay for 18 weeks is paid each semester. For the first semester it is deposited on 10/31, 11/5, 12/5, 1/5 and 2/1; for the second semester, on 3/31, 4/5, 5/5, 6/5 and 7/1.\n2. A teacher who has no full-time job and whose hourly teaching pay at this university is higher than at other part-time employers may enroll in National Health Insurance through this university.\n3. For teachers over 65 who already receive retirement-related benefits from Civil Servants' Insurance, Military Insurance, Farmers' Insurance or the National Pension, the university enrolls them only in occupational accident insurance; those who disagree should notify the university in writing.\n4. On the start date, hand the medical examination documents to the Health and Counseling Center; complete occupational safety training within 14 days after starting work.\n5. Foreign teachers submit a copy of the residence permit and other documents; those with a disability or indigenous status also attach proof.\nBasis: Office of Personnel webpage on personnel notes for newly hired adjunct teachers (April 2026 (ROC 115) edition).\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management); for hourly teaching pay, Section 2, Office of Personnel: Specialist 李芳如 (ext. 5046).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management); for hourly teaching pay, Section 2, Office of Personnel: Specialist 李芳如 (ext. 5046)"
+ },
+ "A56": {
+  "q": "How do I apply for an employment permit for a foreign teacher?",
+  "alts": [
+   "Work permit for foreign teachers",
+   "What must be prepared for a foreign teacher's employment permit?",
+   "Do foreign adjunct teachers also need to apply?",
+   "Employment permit for reappointing a foreign teacher"
+  ],
+  "keywords": [
+   "foreign teacher",
+   "employment permit",
+   "work permit",
+   "Ministry of Education",
+   "new appointment",
+   "reappointment",
+   "passport"
+  ],
+  "a": "Foreign teachers, whether full-time or adjunct, must obtain an employment permit; since February 2018 (ROC 107), applications are submitted through official letters to the Ministry of Education.\n1. If the term does not continue from a previous one, apply as a \"new appointment\"; if the term continues, apply as a \"reappointment\".\n2. The department fills in the application and the roster of foreign teachers in the \"Online System for Schools to Apply for Employment Permits for Foreign Teachers\", and uploads the planned course schedule (with syllabi), proof of highest degree and a copy of the passport (for a renewed passport, attach the new passport and note it).\n3. The Office of Personnel uploads a copy of the appointment letter and the university Faculty Evaluation Committee minutes (for reappointments, also the previous permit letter) and sends one consolidated letter to the Ministry of Education.\n4. After the employment permit is issued, the Office of Personnel hands the appointment letter and permit to the department together.\nForeign professionals who are artists may apply directly to the Ministry of Labor under the Act for the Recruitment and Employment of Foreign Professionals.\nBasis: Office of Personnel webpage on applying for employment permits (updated March 12, 2025 (ROC 114)).\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A57": {
+  "q": "How many years of practical experience are required at each level for professional and technical personnel appointed to teach?",
+  "alts": [
+   "Qualifications of professional and technical personnel",
+   "How many years does an industry expert need for a professional professor?",
+   "Can an international award reduce the required years?",
+   "How are adjunct years counted?"
+  ],
+  "keywords": [
+   "professional and technical personnel",
+   "professor level",
+   "associate professor level",
+   "assistant professor level",
+   "lecturer level",
+   "international award",
+   "years of practice"
+  ],
+  "a": "Professional and technical personnel have four levels, similar to teacher ranks, with the following qualifications:\n1. Professor level: served as associate professor level professional and technical personnel for 3 or more years with good performance, or 15 or more years of relevant professional work with special accomplishments (an international-level award may reduce this by up to 5 years).\n2. Associate professor level: served as assistant professor level for 3 or more years, or 12 or more years of professional work (an international-level award may reduce this by up to 3 years).\n3. Assistant professor level: served as lecturer level for 3 or more years, or 9 or more years of professional work (reduced by up to 3 years).\n4. Lecturer level: 6 or more years of professional work (reduced by up to 3 years).\nYears refer to full-time years; adjunct years are counted at half. For specific accomplishments, the department Faculty Evaluation Committee recommends 5 to 9 reviewers and selects 3 to review, and the case passes if 2 recommend.\nBasis: Regulations on Appointing Professional and Technical Personnel for Teaching (東吳大學聘任專業技術人員擔任教學辦法), Articles 3 to 9.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A58": {
+  "q": "How many full-time professional and technical personnel can a department appoint? How are their pay and rights determined?",
+  "alts": [
+   "Quota for full-time professional and technical personnel",
+   "Can professional and technical personnel be full-time?",
+   "Hourly pay for professional and technical personnel",
+   "Must professional and technical personnel be announced online?"
+  ],
+  "keywords": [
+   "professional and technical personnel",
+   "adjunct as a rule",
+   "two persons",
+   "20 percent",
+   "pay",
+   "hourly teaching pay",
+   "web announcement"
+  ],
+  "a": "Professional and technical personnel are appointed as adjunct as a rule, and may be appointed full-time if necessary, but each department may have no more than 2 full-time professional and technical personnel or 20% of its total full-time teacher headcount.\n1. Appointment, promotion, sabbatical and extended service of full-time professional and technical personnel follow those of full-time teachers and are reviewed by the three levels of Faculty Evaluation Committees; pay, benefits, retirement and pensions follow those of full-time teachers. Newly appointed full-time professional and technical personnel must first be employed on contract as project teachers.\n2. Adjunct personnel follow adjunct teachers and are paid at the hourly teaching pay of the same rank, but their promotion applications are not accepted.\n3. A person who already holds an appointment as professional and technical personnel at another school may be appointed as adjunct professional and technical personnel of the same level with the committee's agreement, without further external review.\n4. When a department appoints or reappoints professional and technical personnel, please fill in the Office of Personnel's Google form so that the information can be posted on the website as the Ministry of Education requires.\nIf you are unsure how \"2 persons or no more than 20%\" applies, please check with the staff member in charge.\nBasis: Regulations on Appointing Professional and Technical Personnel for Teaching (東吳大學聘任專業技術人員擔任教學辦法), Articles 9 to 15; Project Teacher Appointment Measures (東吳大學專案教師聘任辦法), Article 15; Office of Personnel FAQ.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A59": {
+  "q": "How are college deans selected? What is the term of office?",
+  "alts": [
+   "How is a dean selection committee formed?",
+   "How many years does a dean serve?",
+   "Can a dean be reappointed?",
+   "How are dean candidates recommended?"
+  ],
+  "keywords": [
+   "dean selection",
+   "selection committee",
+   "three-year term",
+   "one reappointment",
+   "recommendation",
+   "President's selection"
+  ],
+  "a": "A dean is selected by a selection committee, which chooses 2 to 3 professors from inside or outside the university and submits them to the President, who selects 1 to serve concurrently as dean for a term of 3 years; at the end of the term, with the agreement of the college affairs meeting and the President's appointment, the dean may be reappointed once.\n1. Committee members: teachers elected by each department's affairs meeting (1 per department for 5 or more departments, 2 per department for 4 or fewer departments, 5 for a college with a single department or no departments), plus 1 to 3 professors from inside or outside the university, from outside the college, nominated by the college affairs meeting.\n2. Ways of recommending: self-recommendation; 10 or more full-time teachers of the college; 10 or more professors, associate professors or researchers or associate researchers in Taiwan or abroad; 2 or more selection committee members (for the last three, the written consent of the person recommended is required).\n3. Suggested candidates are decided by secret ballot, with at least three quarters of the members attending and the agreement of more than half of those attending.\n4. A dean who does not wish to continue must submit the request to the President for approval 3 months before the term ends.\nBasis: Dean Selection Measures (東吳大學院長遴選辦法), Articles 2 to 4, 7 and 11.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047)"
+ },
+ "A60": {
+  "q": "How are department chairs selected? How many members are on the selection committee?",
+  "alts": [
+   "Department chair selection procedure",
+   "Term of a department chair",
+   "Number of department chair selection committee members",
+   "Who acts when the chair post is vacant?"
+  ],
+  "keywords": [
+   "department chair selection",
+   "selection committee",
+   "associate professor or above",
+   "three-year term",
+   "one reappointment",
+   "acting chair"
+  ],
+  "a": "A department chair is selected by a selection committee, which chooses 1 to 3 associate professors or above from inside or outside the university and sends them through the dean to the President, who selects 1 to serve concurrently as chair for a term of 3 years; at the end of the term, with the agreement of the department affairs meeting and the President's appointment, the chair may be reappointed once.\n1. Committee members: teachers of the department nominated by the department affairs meeting, with the number set at one half of the department's full-time teachers rounded to the nearest whole number, counted as 5 if fewer than 5 (full-time teachers include full-time visiting and project teachers); plus 2 professors from inside or outside the university, from outside the department.\n2. Recommendation: self-recommendation; 3 or more full-time teachers of the department; 5 or more professors, associate professors or researchers in Taiwan or abroad; 2 or more selection committee members.\n3. Suggested candidates are decided by secret ballot, with at least three quarters of the members attending and the agreement of more than half of those attending.\n4. If the post becomes vacant, the President designates 1 full-time associate professor or above of the department to act as chair. For a college with a single department, with the agreement of the department and college affairs meetings, the dean may serve concurrently as chair.\nBasis: Department Chair Selection Measures (東吳大學學系主任遴選辦法), Articles 2 to 4, 7, 11, 15 and 17.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047)"
+ },
+ "A61": {
+  "q": "What qualifications and procedures apply to appointing a visiting professor?",
+  "alts": [
+   "Qualifications for visiting professors",
+   "Pay of full-time visiting professors",
+   "Up to what age can a visiting professor be appointed?",
+   "Term of visiting professors"
+  ],
+  "keywords": [
+   "visiting professor",
+   "full-time visiting",
+   "adjunct visiting",
+   "three levels of Faculty Evaluation Committees",
+   "age 75",
+   "self-raised funds"
+  ],
+  "a": "A visiting professor must have made important contributions to academic research or teaching and hold one of the following or an equivalent achievement: Academician of Academia Sinica, National Chair, Ministry of Education Academic Award, or National Industry-Academia Master Award. After approval by the three levels of Faculty Evaluation Committees, the Office of Personnel submits the case to the President for approval of the appointment.\n1. There are full-time and adjunct visiting professors: the pay of full-time visiting professors follows that of full-time teachers, and those who are reappointed receive the year-end bonus on the same basis; adjunct visiting professors are paid hourly teaching pay like adjunct teachers.\n2. The term is 1 academic year as a rule and may be renewed; a full-time visiting professor appointed with university funds may be renewed at most until the academic year in which the person turns 75.\n3. When a department appoints with self-raised funds (excluding outside subsidies or commissioned project funds), pay, term and age are not restricted.\n4. A full-time visiting professor must complete the basic teaching hours; in special cases a reduction of 2 to 4 hours may be approved by the President, and a person with a reduction may not draw overtime teaching pay.\nBasis: Visiting Professor Appointment Measures (東吳大學客座教授聘任辦法), Articles 2 to 10.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A62": {
+  "q": "How does a department invite a foreign scholar to visit the university for a short term?",
+  "alts": [
+   "How do I invite a visiting scholar?",
+   "Visiting scholar procedure",
+   "How long can a visiting scholar stay?",
+   "Who pays a visiting scholar's costs?"
+  ],
+  "keywords": [
+   "visiting scholar",
+   "Office of International Affairs",
+   "invitation letter",
+   "one year",
+   "assistant professor or above",
+   "short-term lecturing"
+  ],
+  "a": "When a college or department invites a visiting scholar, the invitation must first be approved by the college affairs meeting or department affairs meeting, and then submitted to the President for approval, after which an invitation letter is issued.\n1. A visiting scholar must be a scholar of an academic institution at a rank equivalent to assistant professor or above.\n2. A visit lasts at most 1 year, and an extension may be requested in special cases; during the visit the scholar gives special-topic lectures or talks, exhibitions or performances, or takes part in research discussions.\n3. Costs are raised by the inviting unit, covered by applying for subsidies or awards inside or outside the university, or borne by the scholar.\n4. When an outside scholar applies on their own initiative, the Office of International and Cross-Strait Academic Exchange handles the application.\nThe unit in charge of these guidelines is the Office of International and Cross-Strait Academic Exchange, not the Office of Personnel; the teacher appointment procedure applies only if the scholar is also to be appointed as a visiting or adjunct teacher to teach courses.\nBasis: Visiting Scholar Guidelines (東吳大學訪問學者來訪作業要點), Articles 2 to 6.\nContact: Office of International and Cross-Strait Academic Exchange.",
+  "contact": "Office of International and Cross-Strait Academic Exchange (the unit in charge of these guidelines)"
+ },
+ "A63": {
+  "q": "What conditions must a retired professor meet to be appointed professor emeritus?",
+  "alts": [
+   "Qualifications for professor emeritus",
+   "How is a professor emeritus recommended?",
+   "Does a professor emeritus receive a salary?",
+   "Can a professor emeritus teach?"
+  ],
+  "keywords": [
+   "professor emeritus",
+   "honor",
+   "retirement",
+   "ten years",
+   "twenty years",
+   "unpaid post",
+   "Faculty Evaluation Committee"
+  ],
+  "a": "Professor emeritus is a lifelong honorary, unpaid title conferred on retired professors. One of the following conditions must be met:\n1. Special academic contributions and international reputation, plus service as a full-time professor at this university for 10 or more years.\n2. Outstanding teaching or research results, plus service as a full-time professor at this university for 20 or more years.\nAppointment procedure: the department recommends the person and the case is approved by the department, college and university Faculty Evaluation Committees, or the Academic Vice President recommends the person and the university committee approves, and the case is submitted to the President for approval.\nA professor emeritus has no teaching obligation and may receive related benefits; if a department invites the person to teach or supervise theses, hourly teaching pay or supervision fees are paid on the same basis as for professors.\nBasis: Professor Emeritus Appointment Measures (東吳大學名譽教授聘任辦法), Articles 2 to 4.\nContact: Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049).",
+  "contact": "Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049)"
+ },
+ "A64": {
+  "q": "What is the procedure when a department or administrative unit wants to appoint an artist in residence or writer in residence?",
+  "alts": [
+   "How is a writer in residence appointed?",
+   "Can an artist in residence teach courses?",
+   "Term of an artist in residence",
+   "Can an administrative unit appoint an artist in residence?"
+  ],
+  "keywords": [
+   "artist in residence",
+   "writer in residence",
+   "proposal",
+   "college affairs meeting",
+   "department affairs meeting",
+   "adjunct teacher",
+   "one academic year"
+  ],
+  "a": "Colleges, departments and first-level administrative units may appoint artists or writers in residence to help offer arts and culture courses, hold exhibitions and performances, and promote activities.\n1. Colleges or departments: attach a proposal stating the budget and its source, and after approval by the college or department affairs meeting, submit it to the President for approval.\n2. First-level administrative units: attach a proposal stating the budget and submit it to the President for approval.\n3. A person who teaches credit courses must first be appointed as an adjunct teacher under the regulations for professional and technical personnel or the Faculty Evaluation Regulations.\n4. The term is 1 academic year each time as a rule, and may be renewed under the procedure after it ends; the President issues the appointment letter.\nBasis: Artist and Writer in Residence Appointment Measures (東吳大學駐校藝術家及作家聘任辦法), Articles 3 to 7.\nContact: Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management).",
+  "contact": "Section 1, Office of Personnel: Officer 陳語婕 (ext. 5047; College of Humanities and Social Sciences, College of Foreign Languages, College of Science, Physical Education Office, Center for General Education) or Specialist 錢承楨 (ext. 5049; College of Law, College of Business, School of Big Data Management)"
+ },
+ "A65": {
+  "q": "What conditions apply to the outstanding performance supplement? How much is each point worth and how long is it paid?",
+  "alts": [
+   "Points for the outstanding performance supplement",
+   "Can outstanding teaching earn the supplement?",
+   "Application deadline for the supplement",
+   "Must I submit a report for the second year?"
+  ],
+  "keywords": [
+   "outstanding performance supplement",
+   "teaching and special outstanding talent",
+   "points",
+   "NT$10,000",
+   "two years",
+   "performance report",
+   "April 1"
+  ],
+  "a": "Full-time teachers on the regular establishment who have specific excellent academic results may be recommended by the department chair, and if approved by the three levels of Faculty Evaluation Committees receive an outstanding performance supplement of NT$10,000 per point, for 2 years, paid monthly starting in the academic year after approval.\n1. Standards: Academician 12 points; National Chair 10 points; Ministry of Education Academic Award 8 points; NSTC Outstanding Research Award 4 points; the university's Outstanding Teaching Award and principal investigator of an outstanding teaching practice research project, 3 times in total, 3 points; Outstanding Teaching and Excellent Teaching awards, 3 times in total, 1 point; principal investigator of Ministry of Education competitive teaching projects, 5 times in total, 1 point; special outstanding teaching achievements, 1 point.\n2. Timetable: the department chair submits to the department committee by April 1, to the college by April 20 and to the university by May 20, and the university committee completes its review by June 20.\n3. Within the last 3 months before the first year ends, an implementation performance report must be submitted (fulfilling 2 or more obligations), and payment for the second year continues only if the three levels of committees approve; those who do not submit will not have later recommendations accepted.\n4. Payment stops during leave without pay, resignation or retirement; after reinstatement it continues until the end of the period.\nBasis: Teaching and Special Outstanding Talent Award Measures (東吳大學教學及特殊優秀人才獎勵辦法), Articles 3 to 7.\nContact: Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049).",
+  "contact": "Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049)"
+ },
+ "A66": {
+  "q": "What categories of flexible pay does the university have for teachers? Can one receive awards of different categories at the same time?",
+  "alts": [
+   "What is flexible pay?",
+   "Flexible pay for newly recruited outstanding talent",
+   "Can research and teaching awards be received together?",
+   "Which unit reviews flexible pay?"
+  ],
+  "keywords": [
+   "flexible pay",
+   "award",
+   "newly recruited outstanding talent",
+   "outstanding research talent",
+   "teaching and special outstanding talent",
+   "Academic Research Committee"
+  ],
+  "a": "Flexible pay is a supplement or subsidy paid monthly or once a year in addition to fixed pay (base salary and academic research allowance). It applies to current and newly hired full-time teachers of the university and has three categories:\n1. Newly recruited outstanding talent: under the Regulations on Awards for Outstanding Academic Research Talent, reviewed by the Academic Research Committee.\n2. Outstanding research talent: under the Regulations on Awards for Outstanding Academic Research Talent or the Regulations on Faculty Academic Research Awards and Subsidies, reviewed by the Academic Research Committee.\n3. Teaching and special outstanding talent: reviewed by the three levels of Faculty Evaluation Committees under the Teaching and Special Outstanding Talent Award Measures, or by the selection committee under the Faculty Teaching Award Measures.\nUnless a given set of measures provides otherwise, awards of the different categories may be received at the same time. Award standards follow each set of measures.\nBasis: Measures for Flexible Pay of Outstanding Teachers (東吳大學績優教師彈性薪資實施辦法), Articles 2 to 8.\nContact: Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049).",
+  "contact": "Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049)"
+ },
+ "A67": {
+  "q": "What are the qualifications and procedure for appointing a Distinguished Professor? Is there a supplement?",
+  "alts": [
+   "How can I become a Distinguished Professor?",
+   "How many years is a Distinguished Professor's term?",
+   "Is there a supplement for Distinguished Professors?",
+   "How many NSTC projects qualify for Distinguished Professor?"
+  ],
+  "keywords": [
+   "Distinguished Professor",
+   "outstanding research award",
+   "research excellence award",
+   "teaching excellence",
+   "20 NSTC projects",
+   "honorary post",
+   "five-year term"
+  ],
+  "a": "A full-time professor on the university's regular establishment who meets one of the following may be appointed Distinguished Professor: Academician; National Chair; Ministry of Education Academic Award; NSTC Outstanding Research Award within the last 10 years; the university's Research Excellence Award 5 times or Teaching Excellence Award 3 times, or 4 times in total of the two; principal investigator of NSTC research projects 20 times; a major national or international award in music, sports or applied technology within the last 10 years; or other equivalent achievements.\n1. Procedure: the department chair attaches proof and submits it to the department committee by April 1, to the college by April 20 and to the university by May 20; the university committee completes its review by June 20, and after the President's approval the appointment starts from the next academic year.\n2. The term is 5 years (for those already over 60, until the semester in which the person turns 65, and extended to match any extended service); for those qualifying as Academicians, until retirement; a person who continues to meet the standard during the term and is appointed again holds the title until retirement.\n3. Distinguished Professor is an honorary post with no supplement, and the President presents the appointment letter at a universitywide event.\nBasis: Distinguished Professor Establishment Measures (東吳大學特聘教授設置辦法), Articles 2 to 7.\nContact: Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049).",
+  "contact": "Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049)"
+ },
+ "A68": {
+  "q": "What are the qualifications, term and work rules for teaching assistants appointed by departments?",
+  "alts": [
+   "What degree does a teaching assistant need?",
+   "How long is a teaching assistant's term?",
+   "Which leave rules apply to teaching assistants?",
+   "How far in advance must a teaching assistant resign?",
+   "Within how many days must a teaching assistant return the acceptance form?"
+  ],
+  "keywords": [
+   "teaching assistant",
+   "bachelor's degree",
+   "one-year term",
+   "reappointment",
+   "staff leave measures",
+   "acceptance form within one week",
+   "resignation one month"
+  ],
+  "a": "A newly appointed teaching assistant must hold at least a bachelor's degree from a university in Taiwan or abroad with good grades, and is appointed by the President after open recruitment and selection by the department.\n1. The term is 1 year, based on the academic year; for an initial appointment, the term runs from the actual start date to the end of that academic year, and when it ends the department may, as needed, ask the President to reappoint.\n2. Newly appointed teaching assistants must attend the Office of Personnel's training for new staff; attendance is managed by the department.\n3. Leave, performance appraisal, rewards and discipline, and appeals follow the rules for staff.\n4. The acceptance form must be returned to the Office of Personnel within 1 week of receiving the appointment letter; a teaching assistant who resigns during the term must submit the request to the President for approval 1 month before leaving, and complete handover and departure sign-offs within the week before leaving.\n5. For serious breach of the contract, the person may be dismissed by the President after approval by the department affairs meeting.\nBasis: Teaching Assistant Appointment Measures (東吳大學助教聘任辦法), Articles 3 to 7; Teaching Assistant Contract (東吳大學助教聘約), Articles 4 to 9.\nContact: Section 1, Office of Personnel: Specialist 游艷麗 (ext. 5045).",
+  "contact": "Section 1, Office of Personnel: Specialist 游艷麗 (ext. 5045)"
+ },
+ "A69": {
+  "q": "Which committee handles second review of promotion and appointment cases for teachers of the Physical Education Office and the Center for General Education?",
+  "alts": [
+   "Second review committee for common course teachers",
+   "Which college-level committee reviews Physical Education Office promotions?",
+   "Second review of Center for General Education teachers",
+   "Composition of the common course second review committee"
+  ],
+  "keywords": [
+   "Common Course Teachers Second Review Committee",
+   "Physical Education Office",
+   "Center for General Education",
+   "second review",
+   "college-level committee",
+   "reviewer of lower rank"
+  ],
+  "a": "Matters submitted by the initial review committees for teachers of the Physical Education Office and the Center for General Education are handled in second review by the Common Course Teachers Second Review Committee (equivalent to the college level).\n1. The committee has 7 members: 3 full-time teachers with professor qualification from outside the Physical Education Office recommended by the President, 3 assistant professors or above chosen by the Physical Education Office, and 1 full-time professor from outside the Physical Education Office designated by the President as convener; associate professors or above must be at least two thirds and professors at least one third, and the term is 1 year.\n2. Review follows the Faculty Evaluation Regulations and the Faculty Promotion Review Guidelines.\n3. A promotion case may not be reviewed by someone of lower rank; if there are not enough members after recusal, the convener, with the approval of the Academic Vice President, invites teachers of the appropriate rank from inside or outside the university to fill in.\n4. A meeting requires attendance of at least one half of the members who should attend, and votes are by secret ballot, passing with the agreement of at least one half of those attending.\nBasis: Common Course Teachers Second Review Committee Establishment Measures (東吳大學共通課程教師複審委員會設置辦法), Articles 2 to 10.\nContact: Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049).",
+  "contact": "Section 1, Office of Personnel: Specialist 錢承楨 (ext. 5049)"
+ }
+}

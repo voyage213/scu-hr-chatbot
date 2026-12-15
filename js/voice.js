@@ -18,21 +18,23 @@
 
   function speakable(text) {
     return String(text)
-      .replace(/^依據：.*$/gm, '')
+      .replace(/^(依據|Basis|根拠|근거)[:：].*$/gm, '')
       .replace(/https?:\/\/\S+/g, '')
       .replace(/（分機\s*(\d+)[^）]*）/g, '，分機$1。')
       .replace(/[（）()「」『』]/g, '，')
       .replace(/\n+/g, '。')
       .replace(/[。，]{2,}/g, '。')
-      .slice(0, 900);
+      .slice(0, 1400);
   }
 
+  // 依介面語言挑選瀏覽器語音（優先女聲）
   let zhVoice = null;
   function pickVoice() {
     const vs = window.speechSynthesis ? speechSynthesis.getVoices() : [];
-    const tw = vs.filter(v => /zh[-_]TW/i.test(v.lang));
-    const fem = /Mei-?Jia|美佳|Flo|Sandy|Shelley|Hsiao|曉|Yating|Hanhan|Female/i;
-    zhVoice = tw.find(v => fem.test(v.name)) || tw[0] || vs.find(v => /zh/i.test(v.lang)) || null;
+    const L = V.speechLang || 'zh-TW', base = L.slice(0, 2);
+    const same = vs.filter(v => v.lang.replace('_', '-').toLowerCase() === L.toLowerCase());
+    const fem = /Mei-?Jia|美佳|Flo|Sandy|Shelley|Hsiao|曉|Yating|Hanhan|Samantha|Ava|Allison|Susan|Kyoko|O-?ren|Nanami|Yuna|Sora|Female/i;
+    zhVoice = same.find(v => fem.test(v.name)) || same[0] || vs.find(v => v.lang.toLowerCase().startsWith(base)) || null;
   }
   if (window.speechSynthesis) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
 
@@ -61,7 +63,8 @@
     return new Promise(res => {
       if (!window.speechSynthesis) return res();
       const u = new SpeechSynthesisUtterance(text);
-      u.lang = 'zh-TW'; if (zhVoice) u.voice = zhVoice;
+      if (!zhVoice || !zhVoice.lang.toLowerCase().startsWith((V.speechLang || 'zh').slice(0, 2))) pickVoice();
+      u.lang = V.speechLang || 'zh-TW'; if (zhVoice) u.voice = zhVoice;
       u.rate = who === 'ori' ? 1.12 : 1.04; u.pitch = who === 'ori' ? 1.5 : 1.08;
       u.onstart = () => V.onStart && V.onStart(who);
       u.onend = u.onerror = () => res();
