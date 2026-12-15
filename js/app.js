@@ -126,6 +126,7 @@
     question = question.trim();
     if (!question || busy) return;
     busy = true; sendBtn.disabled = true;
+    document.getElementById('view-chat').classList.remove('landing');
     addMsg('user', esc(question));
     input.value = ''; input.style.height = 'auto';
 

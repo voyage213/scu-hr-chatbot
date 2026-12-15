@@ -213,3 +213,12 @@ mark{background:#d8f6f1;padding:0 1px;border-radius:3px}
   .composer button{min-height:54px;padding:0 18px}
   .composer .mic{padding:0 12px}
 }
+
+/* 首頁：提問框在畫面正中間，第一次提問後移到底部 */
+#view-chat.landing{justify-content:center}
+#view-chat.landing .chat{flex:0 1 auto;overflow-y:auto}
+#view-chat.landing .composer{order:2;max-width:820px}
+#view-chat.landing .chips{order:3;flex-wrap:wrap;justify-content:center;overflow:visible}
+#view-chat.landing .disclaimer{order:4}
+#view-chat.landing .composer textarea{min-height:76px;font-size:19px;box-shadow:0 8px 30px rgba(13,21,38,.16)}
+#view-chat.landing .composer button{min-height:76px}
