@@ -28,13 +28,17 @@
   }
 
   // 依介面語言挑選瀏覽器語音（優先女聲）
-  let zhVoice = null;
+  let zhVoice = null, oriVoice = null;
   function pickVoice() {
     const vs = window.speechSynthesis ? speechSynthesis.getVoices() : [];
     const L = V.speechLang || 'zh-TW', base = L.slice(0, 2);
     const same = vs.filter(v => v.lang.replace('_', '-').toLowerCase() === L.toLowerCase());
     const fem = /Mei-?Jia|美佳|Flo|Sandy|Shelley|Hsiao|曉|Yating|Hanhan|Samantha|Ava|Allison|Susan|Kyoko|O-?ren|Nanami|Yuna|Sora|Female/i;
     zhVoice = same.find(v => fem.test(v.name)) || same[0] || vs.find(v => v.lang.toLowerCase().startsWith(base)) || null;
+    // 外語版 Ori：同語言的成年男聲，和 Aya 區隔；找不到就沿用同一個聲音、音調調低
+    const male = /Daniel|Alex|Fred|Tom|Aaron|Arthur|Oliver|Gordon|Reed|Eddy|Rocko|Ralph|Otoya|Hattori|Ichiro|Keita|Thomas|Nicolas|Paul|Henri|Jacques|Minsu|InJoon|Hyunsu|Male/i;
+    const pool = same.length ? same : vs.filter(v => v.lang.toLowerCase().startsWith(base));
+    oriVoice = pool.find(v => male.test(v.name) && v !== zhVoice) || null;
   }
   if (window.speechSynthesis) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
 
@@ -65,9 +69,12 @@
       const u = new SpeechSynthesisUtterance(text);
       if (!zhVoice || !zhVoice.lang.toLowerCase().startsWith((V.speechLang || 'zh').slice(0, 2))) pickVoice();
       u.lang = V.speechLang || 'zh-TW'; if (zhVoice) u.voice = zhVoice;
+      const zh0 = !V.speechLang || V.speechLang.startsWith('zh');
+      if (!zh0 && who === 'ori' && oriVoice) u.voice = oriVoice;
       // 外語版 Aya 用較高、較明亮的女聲
       const zh = !V.speechLang || V.speechLang.startsWith('zh');
-      u.rate = who === 'ori' ? (zh ? 1.12 : 1.18) : 1.04; u.pitch = who === 'ori' ? (zh ? 1.5 : 1.95) : (zh ? 1.08 : 1.35);  // 外語版 Ori 用兒童般的高音
+      // 外語版 Ori 用一般成年人的聲音（有男聲用男聲，否則音調調低），和 Aya 的高音女聲區隔
+      u.rate = who === 'ori' ? (zh ? 1.12 : 1.0) : 1.04; u.pitch = who === 'ori' ? (zh ? 1.5 : (oriVoice ? 1.0 : 0.8)) : (zh ? 1.08 : 1.35);
       u.onstart = () => V.onStart && V.onStart(who);
       u.onend = u.onerror = () => res();
       V.playing = { stop: () => { speechSynthesis.cancel(); res(); } };

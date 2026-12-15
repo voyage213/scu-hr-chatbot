@@ -46,9 +46,9 @@ node tools/ask.js "職員婚假幾天" "系主任選不出來怎麼辦"
 
 ## 外語版語音
 
-外語版 Aya、Ori 的固定台詞（打招呼、說明、找到了等 10 句）放在 `assets/voice/<lang>/<id>.mp3`，以 ElevenLabs（eleven_v4）錄製。外語版 Aya 用較高、明亮的年輕女聲（英 Delilah、日 AOI、韓 Bee、法 Marion F.），Ori 用兒童聲音 Teddy Twinkle（四種語言共用，中文版仍為 Lulu）；聲音編號與台詞見 `tools/voice_clips.py`。
+外語版 Aya、Ori 的固定台詞（打招呼、說明、找到了等 10 句）放在 `assets/voice/<lang>/<id>.mp3`，以 ElevenLabs（eleven_v4）錄製。外語版 Aya 用較高、明亮的年輕女聲（英 Delilah、日 AOI、韓 Bee、法 Marion F.），Ori 用清楚的成年男聲（英 Danny、日 Benny、韓 Kwan、法 Victor Doré；中文版仍為 Lulu）；聲音編號與台詞見 `tools/voice_clips.py`。
 
-錄好後執行 `python3 tools/voice_clips.py` 更新 `assets/voice/clips.json`。同一語言中某角色的 10 句（Aya 6 句、Ori 4 句）全部到齊才會啟用錄音，否則該角色改用瀏覽器語音（Aya 音調調高，Ori 用兒童般的高音）。回答內容一律用瀏覽器語音朗讀。
+錄好後執行 `python3 tools/voice_clips.py` 更新 `assets/voice/clips.json`。同一語言中某角色的 10 句（Aya 6 句、Ori 4 句）全部到齊才會啟用錄音，否則該角色改用瀏覽器語音（Aya 用高音女聲，Ori 優先用該語言的男聲，沒有男聲時音調調低）。回答內容一律用瀏覽器語音朗讀。
 
 ## 背景音樂
 

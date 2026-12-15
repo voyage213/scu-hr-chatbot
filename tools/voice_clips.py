@@ -1,7 +1,7 @@
 """列出各語言已有的 ElevenLabs 固定台詞錄音，寫入 assets/voice/clips.json，並列出尚缺的台詞。
 錄音檔放在 assets/voice/<lang>/<id>.mp3，模型 eleven_v4。
 中文版 Aya＝Heidi（VxvaAVYtYEzvFuQlcvAc）。外語版 Aya 改用較高、明亮的年輕女聲（2026-12-15 決定），見 AYA_VOICE。
-中文版 Ori＝Lulu（BT0SH7Hb8NRPpT5xbCgg）。外語版 Ori 改用兒童聲音（2026-12-15 決定）：Teddy Twinkle 卡通男童（XjGYkUkzth8BPs29fmcV），eleven_v4 多語模型四種語言共用；日、韓、法語庫內無合適的兒童聲音。
+中文版 Ori＝Lulu（BT0SH7Hb8NRPpT5xbCgg）。外語版 Ori 用清楚的一般成年男聲，和 Aya 的女聲區隔（2026-12-15 決定，兒童聲音不清楚而不用），見 ORI_VOICE。
 """
 AYA_VOICE = {
     'en': '7r0CYbZh4LPOmUL2MCq3',  # Delilah - Friendly and Articulate（年輕、明亮）
@@ -9,7 +9,12 @@ AYA_VOICE = {
     'ko': 'FhznnhFhq61uh1kbvfw1',  # Bee - Bright & Friendly
     'fr': 'Pipj99NMS7t8dQEzyxgB',  # Marion F.（年輕、自然親切）
 }
-ORI_VOICE = 'XjGYkUkzth8BPs29fmcV'  # Teddy Twinkle - Cute Cartoon Boy
+ORI_VOICE = {
+    'en': 'W93ubvztnBbrUnasPBDG',  # Danny - Calm, Clear & Helpful
+    'ja': 'NAxeyUWAqw6FpqcuJJzW',  # Benny - Natural, Clear & Friendly
+    'ko': 'jLnGWk1PQRsS7IvBnz8E',  # Kwan - Clear, Friendly Korean Narrator
+    'fr': 'hWyyG713a4fPgzZWdbu5',  # Victor Doré - Support Agent & Narrator
+}
 import json, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -49,7 +54,7 @@ for lang, lines in LINES.items():
     miss = [k for k in lines if k not in have[lang]]
     print(lang, 'have', len(have[lang]), 'missing', len(miss))
     for k in miss:
-        print('   ', k, AYA_VOICE[lang] if k[0] == 'a' else ORI_VOICE, lines[k])
+        print('   ', k, AYA_VOICE[lang] if k[0] == 'a' else ORI_VOICE[lang], lines[k])
     # 同一語言中，角色的台詞要全部錄好才啟用，避免同一角色一下錄音、一下瀏覽器語音
     have[lang] = [k for k in have[lang] if all(x in have[lang] for x in lines if x[0] == k[0])]
 json.dump(have,open(os.path.join(VOICE, 'clips.json'), 'w'), ensure_ascii=False, indent=1)
