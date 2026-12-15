@@ -1,4 +1,7 @@
-/* 選用：Cloudflare Worker，讓聊天機器人以 Claude 依檢索到的條文撰寫回答。
+/* 選用：Cloudflare Worker。
+ *  POST /       由 Claude 依檢索到的條文撰寫回答（需 ANTHROPIC_API_KEY）
+ *  POST /tts    由 ElevenLabs 朗讀回答，Aya＝Heidi、Ori＝Lulu（需 ELEVENLABS_API_KEY）
+ * 原說明：讓聊天機器人以 Claude 依檢索到的條文撰寫回答。
  * 部署：在 Cloudflare 建立 Worker 貼上本檔；Settings → Variables 新增 Secret ANTHROPIC_API_KEY；
  *       ALLOWED_ORIGIN 設為 https://voyage213.github.io。再把 Worker 網址填入 js/config.js 的 LLM_ENDPOINT。 */
 const SYSTEM = `你是東吳大學人事室的資深專員 Aya，以專業、親切、精確的臺灣公務用語回答教職員工的人事問題。
@@ -17,6 +20,18 @@ export default {
     if (req.method !== 'POST') return new Response('POST only', { status: 405, headers: cors });
     let body;
     try { body = await req.json(); } catch { return new Response('bad json', { status: 400, headers: cors }); }
+    if (new URL(req.url).pathname.endsWith('/tts')) {
+      const VOICES = { aya: 'VxvaAVYtYEzvFuQlcvAc', ori: 'BT0SH7Hb8NRPpT5xbCgg' };
+      const text = String(body.text || '').slice(0, 900);
+      const vid = VOICES[body.voice] || VOICES.aya;
+      const t = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${vid}?output_format=mp3_44100_64`, {
+        method: 'POST',
+        headers: { 'xi-api-key': env.ELEVENLABS_API_KEY, 'content-type': 'application/json', accept: 'audio/mpeg' },
+        body: JSON.stringify({ text, model_id: env.TTS_MODEL || 'eleven_flash_v2_5' })
+      });
+      if (!t.ok) return new Response('tts upstream', { status: 502, headers: cors });
+      return new Response(t.body, { headers: { ...cors, 'content-type': 'audio/mpeg' } });
+    }
     const q = String(body.question || '').slice(0, 400);
     const qa = (body.qa || []).slice(0, 4).map((x, i) => `【參考問答${i + 1}】${x.q}\n${x.a}\n承辦：${x.contact || ''}`).join('\n\n');
     const arts = (body.articles || []).slice(0, 5).map((a, i) => `【參考條文${i + 1}】${a.law} ${a.art}\n${String(a.text).slice(0, 1500)}`).join('\n\n');

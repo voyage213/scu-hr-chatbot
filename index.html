@@ -18,6 +18,7 @@
     </div>
   </div>
   <nav class="tabs" role="tablist">
+    <button class="voice" id="voiceBtn" type="button" aria-label="語音開關">🔊 語音開</button>
     <button class="tab on" data-view="chat" role="tab">線上諮詢</button>
     <button class="tab" data-view="faq" role="tab">常見問題 FAQ</button>
     <button class="tab" data-view="laws" role="tab">法規總覽</button>
@@ -28,10 +29,11 @@
 <main class="layout">
   <!-- 角色舞台 -->
   <section class="stage" id="stage" aria-label="Aya 與 Ori">
+    <div class="stage-photos" aria-hidden="true"><div style="background-image:url(assets/bg/P08.jpg)"></div><div style="background-image:url(assets/bg/P02.jpg)"></div><div style="background-image:url(assets/bg/P07.jpg)"></div><div style="background-image:url(assets/bg/P01.jpg)"></div><div style="background-image:url(assets/bg/P13.jpg)"></div><div style="background-image:url(assets/bg/P09.jpg)"></div></div>
     <div class="stage-bg"><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <div class="char aya" id="aya">
       <div class="nameplate">Aya<small>人事室專員</small></div>
-      <div class="sprite-wrap">
+      <div class="sprite-wrap"><span class="wave"><i></i><i></i><i></i></span>
         <img id="ayaImg" src="assets/img/aya_think.webp" alt="Aya">
         <div class="hud"><span></span></div>
       </div>
@@ -39,9 +41,10 @@
     </div>
     <div class="char ori" id="ori">
       <div class="say ori-say" id="oriSay">我是 Ori，負責幫您翻出法規條文！</div>
-      <div class="sprite-wrap"><img id="oriImg" src="assets/img/ori_full.webp" alt="Ori"></div>
+      <div class="sprite-wrap"><span class="wave"><i></i><i></i><i></i></span><img id="oriImg" src="assets/img/ori_full.webp" alt="Ori"></div>
       <div class="nameplate">Ori<small>法規助理</small></div>
     </div>
+    <button class="credit" id="creditBtn" type="button">校園照片來源</button>
   </section>
 
   <!-- 對話 -->
@@ -91,6 +94,7 @@
 
 <script src="js/config.js"></script>
 <script src="js/engine.js"></script>
+<script src="js/voice.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

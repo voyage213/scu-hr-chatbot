@@ -26,6 +26,16 @@ python3 tools/build_kb.py && python3 tools/merge_qa.py
 node tools/ask.js "職員婚假幾天" "系主任選不出來怎麼辦"
 ```
 
+## 語音（ElevenLabs）
+
+- 固定台詞為 ElevenLabs 預錄檔（`assets/voice/`）：Aya＝Heidi（溫暖台灣華語），Ori＝Lulu（活潑動畫聲線），模型 eleven_v4。
+- 回答內容：`js/config.js` 的 `TTS_ENDPOINT` 設為 Worker 網址加 `/tts`，即由 ElevenLabs 即時朗讀；留空則用瀏覽器內建中文語音。
+- 頁首「語音開／關」可切換；每則回答旁有朗讀與停止鍵。瀏覽器規定需先點擊頁面才能播放聲音。
+
+## 校園背景照片
+
+`assets/bg/` 取自 Wikimedia Commons（作者與授權見 `assets/bg/credits.json`，網頁左下「校園照片來源」可查看）。
+
 ## 選用：Claude 即時撰寫回答
 
 預設為純靜態模式。若要讓沒有預先整理的問題也能由 AI 依條文撰寫回答，部署 `worker/worker.js` 為 Cloudflare Worker（API 金鑰存在 Worker 的 Secret，不會出現在網頁），再把網址填入 `js/config.js` 的 `LLM_ENDPOINT`。

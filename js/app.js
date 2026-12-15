@@ -24,6 +24,23 @@
   function oriSays(t, ms = 4200) { oriSay.textContent = t; oriSay.classList.add('show'); clearTimeout(sayT2); sayT2 = setTimeout(() => oriSay.classList.remove('show'), ms); }
   function hop() { ori.classList.remove('hop'); void ori.offsetWidth; ori.classList.add('hop'); }
 
+  /* ---------- 語音 ---------- */
+  const V = window.HRVoice;
+  const vBtn = document.getElementById('voiceBtn');
+  function vLabel() { vBtn.textContent = V.on ? '🔊 語音開' : '🔇 語音關'; vBtn.classList.toggle('off', !V.on); }
+  V.onStart = (who) => { (who === 'ori' ? ori : aya).classList.add('speaking'); };
+  V.onEnd = (who) => { (who === 'ori' ? ori : aya).classList.remove('speaking'); };
+  vBtn.addEventListener('click', (e) => { e.stopPropagation(); V.unlocked = true; vLabel(V.toggle()); if (V.on) V.say(['a_greet'], true); });
+  vLabel();
+  let greeted = false;
+  function unlock() {
+    if (V.unlocked && greeted) return;
+    V.unlocked = true;
+    if (!greeted) { greeted = true; V.say(['a_greet', 'o_intro']); }
+  }
+  document.addEventListener('pointerdown', unlock, { once: true, capture: true });
+  document.addEventListener('keydown', unlock, { once: true, capture: true });
+
   let idleT;
   function idle(delay = 7000) {
     clearTimeout(idleT);
@@ -52,7 +69,8 @@
     const m = document.createElement('div');
     m.className = 'msg ' + kind;
     const av = kind === 'user' ? '<div class="av">您</div>' : '<div class="av"></div>';
-    m.innerHTML = av + '<div class="body">' + (who ? '<div class="who">' + who + '</div>' : '') + '<div class="bubble">' + html + '</div></div>';
+    const spk = kind === 'aya-m' ? '<button class="spk" title="朗讀這段">🔊</button><button class="spk stop" title="停止朗讀">⏹</button>' : '';
+    m.innerHTML = av + '<div class="body">' + (who ? '<div class="who">' + who + spk + '</div>' : '') + '<div class="bubble">' + html + '</div></div>';
     chat.appendChild(m);
     chat.scrollTop = chat.scrollHeight;
     return m;
@@ -101,7 +119,7 @@
 
     // 思考中
     stage.classList.add('thinking'); setAya('st_recall'); setOri('ori_think');
-    oriSays('翻法規中…');
+    oriSays('翻法規中…'); unlock(); V.say(['o_search'], true);
     const wait = addMsg('aya-m', '<span class="typing"><i></i><i></i><i></i></span>', 'Aya｜人事室專員');
     const res = ENG.ask(question);
     let llmText = null;
@@ -112,6 +130,7 @@
 
     if (llmText) {
       setAya('st_joy'); ayaSays('我依相關條文整理如下。');
+      V.say([{ who: 'aya', text: llmText }, 'o_found']);
       await typeInto(bubble, llmText);
       const refs = res.context.qa.flatMap(x => x.refs || []).slice(0, 4);
       if (refs.length) await oriCite(refs, '我找到的參考條文：');
@@ -119,13 +138,14 @@
       const it = res.item;
       setAya(/懲|解聘|停聘|不續聘|記過|申誡|違反/.test(it.q) ? 'st_determined' : 'st_joy');
       ayaSays('這題我來說明！');
+      V.say(['a_explain', { who: 'aya', text: it.a }, 'o_found']);
       await typeInto(bubble, it.a);
       const nm = (it.contact || '').match(/[\u4e00-\u9fff]{2,3}(?=(組長|專員|組員))/);
       if (!(nm && it.a.includes(nm[0]))) bubble.insertAdjacentHTML('beforeend', contactHTML(it.contact));
       if (it.refs && it.refs.length) await oriCite(it.refs, '條文在這裡，點一下就能看全文！');
       if (res.related.length) addMsg('aya-m', relatedHTML(res.related), 'Aya｜人事室專員');
     } else if (res.type === 'articles') {
-      setAya('st_focus'); ayaSays('我找到幾條相關規定。');
+      setAya('st_focus'); ayaSays('我找到幾條相關規定。'); V.say(['a_found', 'o_found']);
       const intro = '這個問題我在現行法規中找到以下最相關的條文，請您參考。若涉及個別情形（年資、身分、期間計算等），建議再與承辦同仁確認，以免適用有誤。';
       await typeInto(bubble, intro);
       const ex = res.articles.map(a =>
@@ -135,7 +155,7 @@
       await oriCite(res.articles.map(a => ({ law: a.law, art: a.art })), '完整條文請點這裡：');
       if (res.related.length) addMsg('aya-m', relatedHTML(res.related), 'Aya｜人事室專員');
     } else {
-      setAya('st_unease'); ayaSays('這題我需要請承辦同仁協助…');
+      setAya('st_unease'); ayaSays('這題我需要請承辦同仁協助…'); V.say(['a_none']);
       const t = '不好意思，這個問題在目前收錄的人事法規與常見問答中，我找不到足以作答的明確規定。為避免提供不正確的資訊，建議您換個說法再問一次（例如寫出身分與事項：「職員 婚假 天數」），或直接洽詢人事室：校總機 ' + (CFG.OFFICE_PHONE || '') + '，主任室分機 ' + (CFG.OFFICE_EXT || '5041') + '；各業務承辦人請見上方「承辦窗口」。';
       await typeInto(bubble, t);
       if (res.related.length) bubble.insertAdjacentHTML('beforeend', relatedHTML(res.related));
@@ -168,6 +188,15 @@
 
   form.addEventListener('submit', (e) => { e.preventDefault(); ask(input.value); });
   chat.addEventListener('click', (e) => {
+    const sp = e.target.closest('.spk');
+    if (sp) {
+      V.unlocked = true;
+      if (sp.classList.contains('stop')) return V.stop();
+      if (!V.on) vLabel(V.toggle());
+      const b = sp.closest('.body').querySelector('.bubble');
+      const t = [...b.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join('') || b.innerText;
+      return V.say([{ who: 'aya', text: t }], true);
+    }
     const a = e.target.closest('[data-ask]'); if (a) return ask(a.dataset.ask);
     const r = e.target.closest('.ref'); if (r) openLaw(r.dataset.law, r.dataset.art);
   });
@@ -191,13 +220,32 @@
   modal.addEventListener('click', (e) => { if (e.target === modal) modal.hidden = true; });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') modal.hidden = true; });
 
+  /* ---------- 校園照片輪播 ---------- */
+  (function () {
+    const ph = document.querySelectorAll('.stage-photos div'); let k = 0;
+    if (!ph.length) return;
+    ph[0].classList.add('on');
+    setInterval(() => { ph[k].classList.remove('on'); k = (k + 1) % ph.length; ph[k].classList.add('on'); }, 8000);
+  })();
+
+  /* ---------- 照片來源 ---------- */
+  document.getElementById('creditBtn').addEventListener('click', async () => {
+    const list = await fetch('assets/bg/credits.json').then(r => r.json()).catch(() => []);
+    const NAMES = { P01: '外雙溪校區全景', P02: '外雙溪校區（至善路望去）', P07: '綜合大樓', P08: '外雙溪校區校門', P09: '城中校區校門', P13: '鑄秋大樓' };
+    $('#mTitle').textContent = '校園照片來源';
+    $('#mMeta').textContent = '以下照片取自 Wikimedia Commons，依原授權條款使用（未修改內容，僅縮小尺寸）。';
+    $('#mBody').innerHTML = '<ul class="credits">' + list.map(c => `<li>${esc(NAMES[c.id] || c.id)}：作者 ${esc(c.artist)}，授權 ${esc(c.license)}，<a href="${esc(c.url)}" target="_blank" rel="noopener">原始檔案</a></li>`).join('') + '</ul>';
+    modal.hidden = false;
+  });
+
   /* ---------- 分頁 ---------- */
   document.querySelectorAll('.tab').forEach(b => b.onclick = () => {
     document.querySelectorAll('.tab').forEach(x => x.classList.toggle('on', x === b));
     document.querySelectorAll('.view').forEach(v => v.classList.toggle('on', v.id === 'view-' + b.dataset.view));
-    if (b.dataset.view === 'laws') { setOri('ori_happy'); oriSays('全部法規都在這裡，可以搜尋條文喔！'); }
-    if (b.dataset.view === 'faq') { setAya('st_joy'); ayaSays('大家最常問的問題都整理在這裡！'); idle(4000); }
-    if (b.dataset.view === 'staff') { setAya('st_joy'); ayaSays('依業務找對承辦人，處理最快！'); idle(4000); }
+    unlock();
+    if (b.dataset.view === 'laws') { setOri('ori_happy'); oriSays('全部法規都在這裡，可以搜尋條文喔！'); V.say(['o_laws'], true); }
+    if (b.dataset.view === 'faq') { setAya('st_joy'); ayaSays('大家最常問的問題都整理在這裡！'); idle(4000); V.say(['a_faq'], true); }
+    if (b.dataset.view === 'staff') { setAya('st_joy'); ayaSays('依業務找對承辦人，處理最快！'); idle(4000); V.say(['a_staff'], true); }
     if (b.dataset.view === 'chat') input.focus();
   });
 
