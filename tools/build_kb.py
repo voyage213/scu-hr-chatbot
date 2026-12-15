@@ -76,12 +76,17 @@ PAGE_NAMES = {
     'web_page_7471': '退撫儲金專區', 'web_page_13391': '勞工退休金專區', 'web_page_1359': '申請教師證書相關說明',
 }
 PAGE_URL = {k: 'https://web-ch.scu.edu.tw/personnel/' + k.replace('web_page_', 'web_page/').replace('faq_', 'faq/') for k in PAGE_NAMES}
+CORR = json.load(open(os.path.join(ROOT, 'data', 'corrections.json'), encoding='utf-8'))
 NAV = re.compile(r'\|回到頁首.*', re.S)
 for fn in sorted(os.listdir(os.path.join(RAW, 'pages'))):
     key = re.sub(r'(_p\d+)?\.txt$', '', fn)
     if key not in PAGE_NAMES:
         continue
     t = open(os.path.join(RAW, 'pages', fn), encoding='utf-8').read()
+    for c in CORR:
+        if c['file'] == fn:
+            assert c['old'] in t, ('correction not found', fn, c['old'])
+            t = t.replace(c['old'], c['new'])
     t = NAV.sub('', t).strip()
     lid = 'P_' + key
     if not any(l['id'] == lid for l in laws):
