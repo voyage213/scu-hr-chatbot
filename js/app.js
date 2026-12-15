@@ -10,11 +10,18 @@
 
   /* ---------- 角色 ---------- */
   const IMG = (n) => 'assets/img/' + n + '.webp';
-  const preload = ['st_joy', 'st_focus', 'st_recall', 'st_joy', 'st_unease', 'st_amused', 'st_determined', 'ori_full', 'ori_think', 'ori_happy'];
+  const preload = ['ori_full', 'ori_think', 'ori_happy'];
   preload.forEach(n => { const i = new Image(); i.src = IMG(n); });
 
-  // Aya 以全身微笑立繪呈現，表情不再切換頭像；狀態改由動作與光效表現
-  function setAya(n) { ayaImg.dataset.n = n; aya.dataset.mood = n; }
+  // Aya 全身立繪：五種表情（微笑、專注、回想、不安、堅定），其他狀態以微笑呈現
+  const BODY = { st_joy: 'joy', st_smile: 'joy', st_amused: 'joy', st_focus: 'focus', st_recall: 'recall', st_unease: 'unease', st_determined: 'determined' };
+  ['joy', 'focus', 'recall', 'unease', 'determined'].forEach(b => { const i = new Image(); i.src = IMG('aya_b_' + b); });
+  function setAya(n) {
+    const b = 'aya_b_' + (BODY[n] || 'joy');
+    if (ayaImg.dataset.n === b) return;
+    ayaImg.style.opacity = .35;
+    setTimeout(() => { ayaImg.src = IMG(b); ayaImg.dataset.n = b; ayaImg.style.opacity = 1; }, 110);
+  }
   function setOri(n) { if (oriImg.dataset.n !== n) { oriImg.src = IMG(n); oriImg.dataset.n = n; } }
   let sayT1, sayT2;
   function ayaSays(t, ms = 5200) { ayaSay.textContent = t; ayaSay.classList.add('show'); clearTimeout(sayT1); sayT1 = setTimeout(() => ayaSay.classList.remove('show'), ms); }
