@@ -13,11 +13,8 @@
   const preload = ['st_joy', 'st_focus', 'st_recall', 'st_joy', 'st_unease', 'st_amused', 'st_determined', 'ori_full', 'ori_think', 'ori_happy'];
   preload.forEach(n => { const i = new Image(); i.src = IMG(n); });
 
-  function setAya(n) {
-    if (ayaImg.dataset.n === n) return;
-    ayaImg.style.opacity = .15;
-    setTimeout(() => { ayaImg.src = IMG(n); ayaImg.dataset.n = n; ayaImg.style.opacity = 1; }, 120);
-  }
+  // Aya 以全身微笑立繪呈現，表情不再切換頭像；狀態改由動作與光效表現
+  function setAya(n) { ayaImg.dataset.n = n; aya.dataset.mood = n; }
   function setOri(n) { if (oriImg.dataset.n !== n) { oriImg.src = IMG(n); oriImg.dataset.n = n; } }
   let sayT1, sayT2;
   function ayaSays(t, ms = 5200) { ayaSay.textContent = t; ayaSay.classList.add('show'); clearTimeout(sayT1); sayT1 = setTimeout(() => ayaSay.classList.remove('show'), ms); }
