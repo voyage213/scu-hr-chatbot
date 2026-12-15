@@ -32,6 +32,10 @@ node tools/ask.js "職員婚假幾天" "系主任選不出來怎麼辦"
 - 回答內容：`js/config.js` 的 `TTS_ENDPOINT` 設為 Worker 網址加 `/tts`，即由 ElevenLabs 即時朗讀；留空則用瀏覽器內建中文語音。
 - 頁首「語音開／關」可切換；每則回答旁有朗讀與停止鍵。瀏覽器規定需先點擊頁面才能播放聲音。
 
+## 背景音樂
+
+`assets/music/bgm.mp3`：ElevenLabs Music（eleven_music_v2_5）產生的 90 秒輕柔鋼琴純音樂，循環播放。頁首「音樂開／關」切換，預設關閉；Aya、Ori 說話時音量自動調低。換曲只要以同檔名覆蓋。
+
 ## 校園背景照片
 
 `assets/bg/` 取自 Wikimedia Commons（作者與授權見 `assets/bg/credits.json`，網頁左下「校園照片來源」可查看）。

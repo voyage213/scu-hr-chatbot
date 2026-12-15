@@ -284,6 +284,29 @@
   modal.addEventListener('click', (e) => { if (e.target === modal) modal.hidden = true; });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') modal.hidden = true; });
 
+  /* ---------- 背景音樂（assets/music/bgm.mp3，預設關閉，說話時自動調小） ---------- */
+  (function () {
+    const btn = document.getElementById('musicBtn');
+    const SRC = 'assets/music/bgm.mp3';
+    const VOL = 0.22, DUCK = 0.06;
+    fetch(SRC, { method: 'HEAD', cache: 'no-cache' }).then(r => {
+      if (!r.ok) return;
+      btn.hidden = false;
+      const bgm = new Audio(SRC); bgm.loop = true; bgm.volume = VOL; bgm.preload = 'none';
+      let on = localStorage.getItem('hrMusic') === 'on';
+      const label = () => { btn.textContent = on ? '🎵 音樂開' : '🎵 音樂關'; btn.classList.toggle('off', !on); };
+      const fade = (to) => { const st = bgm.volume, t0 = performance.now(); (function f(t) { const k = Math.min(1, (t - t0) / 600); bgm.volume = st + (to - st) * k; if (k < 1) requestAnimationFrame(f); })(t0); };
+      const play = () => { if (on) bgm.play().catch(() => {}); };
+      label();
+      btn.addEventListener('click', () => { on = !on; localStorage.setItem('hrMusic', on ? 'on' : 'off'); label(); on ? play() : bgm.pause(); });
+      document.addEventListener('pointerdown', play, { once: true });
+      // Aya、Ori 說話時把音樂調小
+      const s0 = V.onStart, e0 = V.onEnd;
+      V.onStart = (w) => { s0 && s0(w); fade(DUCK); };
+      V.onEnd = (w) => { e0 && e0(w); fade(VOL); };
+    }).catch(() => {});
+  })();
+
   /* ---------- 校園照片輪播 ---------- */
   (function () {
     const ph = document.querySelectorAll('.stage-photos div'); let k = 0;
