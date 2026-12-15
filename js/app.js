@@ -10,7 +10,7 @@
 
   /* ---------- 角色 ---------- */
   const IMG = (n) => 'assets/img/' + n + '.webp';
-  const preload = ['st_smile', 'st_focus', 'st_recall', 'st_joy', 'st_unease', 'st_amused', 'st_determined', 'ori_full', 'ori_think', 'ori_happy'];
+  const preload = ['st_joy', 'st_focus', 'st_recall', 'st_joy', 'st_unease', 'st_amused', 'st_determined', 'ori_full', 'ori_think', 'ori_happy'];
   preload.forEach(n => { const i = new Image(); i.src = IMG(n); });
 
   function setAya(n) {
@@ -41,17 +41,29 @@
   document.addEventListener('pointerdown', unlock, { once: true, capture: true });
   document.addEventListener('keydown', unlock, { once: true, capture: true });
 
+  /* 點角色：自我介紹 */
+  function intro(who) {
+    V.unlocked = true; greeted = true;
+    if (!V.on) vLabel(V.toggle());
+    if (who === 'aya') { setAya('st_joy'); ayaSays('您好！我是東吳大學人事室專員 Aya，有任何人事問題都可以問我。'); V.say(['a_greet'], true); }
+    else { setOri('ori_happy'); hop(); oriSays('我是 Ori，負責幫您翻出法規條文！'); V.say(['o_intro'], true); }
+    if (!busy) idle(6000);
+  }
+  aya.querySelector('.sprite-wrap').addEventListener('click', () => intro('aya'));
+  ori.querySelector('.sprite-wrap').addEventListener('click', () => intro('ori'));
+  aya.querySelector('.sprite-wrap').title = '點我聽 Aya 自我介紹';
+  ori.querySelector('.sprite-wrap').title = '點我聽 Ori 自我介紹';
+
   let idleT;
   function idle(delay = 7000) {
     clearTimeout(idleT);
-    idleT = setTimeout(() => { setAya('st_smile'); setOri('ori_full'); aya.classList.remove('talk'); }, delay);
+    idleT = setTimeout(() => { setAya('st_joy'); setOri('ori_full'); aya.classList.remove('talk'); }, delay);
   }
   // 閒置時偶爾換個表情
   setInterval(() => {
     if (busy || document.activeElement === input) return;
     const r = Math.random();
-    if (r < .25) { setAya('st_amused'); setTimeout(() => !busy && setAya('st_smile'), 1600); }
-    else if (r < .45) { setOri('ori_think'); setTimeout(() => !busy && setOri('ori_full'), 2200); }
+    if (r < .2) { setOri('ori_think'); setTimeout(() => !busy && setOri('ori_full'), 2200); }
   }, 9000);
 
   input.addEventListener('focus', () => { if (!busy) { setAya('st_focus'); } });
@@ -323,7 +335,7 @@
     KB = kb; ENG = new HREngine.Engine(kb);
     $('#built').textContent = kb.built || '';
     renderLaws(''); renderStaff(); renderFaqCats(); renderFaq();
-    setAya('st_amused');
+    setAya('st_joy');
     ayaSays('您好！我是人事室專員 Aya，有任何人事問題都可以問我。');
     setTimeout(() => { hop(); oriSays('我是 Ori，負責幫您翻出法規條文！'); }, 1200);
     addMsg('aya-m', esc(`您好，我是東吳大學人事室的 Aya，很高興為您服務。\n我熟悉本校 ${kb.laws.filter(l => l.id.startsWith('L')).length} 部人事相關法規、教師手冊與人事室常見問答，可以回答請假、休假、聘任升等、教師評鑑、薪資鐘點、保險退休、計畫人員與工讀生等問題。\n請直接輸入您的問題，或點下方常見主題。`), 'Aya｜人事室專員');
