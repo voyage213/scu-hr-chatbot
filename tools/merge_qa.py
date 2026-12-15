@@ -45,6 +45,14 @@ if os.path.exists(EX):
     for x in qa:
         x['alts'] = x.get('alts', []) + ex.get(x['id'], [])
 
+OV = os.path.join(ROOT, 'data', 'qa', 'overrides.json')
+if os.path.exists(OV):
+    ov = json.load(open(OV, encoding='utf-8'))
+    for x in qa:
+        for k, v in ov.get(x['id'], {}).items():
+            if k != 'note':
+                x[k] = v
+
 ids = [x['id'] for x in qa]
 assert len(ids) == len(set(ids)), 'duplicate ids'
 kb = dict(base)
