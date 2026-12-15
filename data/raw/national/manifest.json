@@ -1,0 +1,194 @@
+[
+ {
+  "id": "N1",
+  "name": "教師法",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020040",
+  "updated": "2026-05-13"
+ },
+ {
+  "id": "N2",
+  "name": "校園霸凌防制準則",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020081",
+  "updated": "2024-04-17"
+ },
+ {
+  "id": "N3",
+  "name": "職業安全衛生法",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+  "updated": "2025-12-19"
+ },
+ {
+  "id": "N4",
+  "name": "職業安全衛生設施規則",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+  "updated": "2026-06-30",
+  "partial": true,
+  "articles": [
+   "第1條",
+   "第324條之3"
+  ]
+ },
+ {
+  "id": "N5",
+  "name": "性別平等工作法",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030014",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "N6",
+  "name": "工作場所性騷擾防治措施準則",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030019",
+  "updated": "2024-01-17"
+ },
+ {
+  "id": "N7",
+  "name": "性騷擾防治法",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050074",
+  "updated": "2023-08-16"
+ },
+ {
+  "id": "N8",
+  "name": "性別平等教育法",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080067",
+  "updated": "2023-08-16"
+ },
+ {
+  "id": "N9",
+  "name": "校園性別事件防治準則",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080069",
+  "updated": "2024-03-06"
+ },
+ {
+  "id": "N10",
+  "name": "專科以上學校教師資格審定辦法",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0030024",
+  "updated": "2023-08-30",
+  "partial": true,
+  "articles": [
+   "第1條",
+   "第2條",
+   "第43條",
+   "第44條",
+   "第45條",
+   "第46條",
+   "第47條",
+   "第48條"
+  ]
+ },
+ {
+  "id": "N11",
+  "name": "勞動基準法",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+  "updated": "2024-07-31",
+  "partial": true,
+  "articles": [
+   "第1條",
+   "第2條",
+   "第11條",
+   "第12條",
+   "第13條",
+   "第14條",
+   "第16條",
+   "第17條",
+   "第18條",
+   "第70條",
+   "第71條",
+   "第74條"
+  ]
+ },
+ {
+  "id": "N12",
+  "name": "教師申訴評議委員會組織及評議準則",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0010003",
+  "updated": "2020-06-28"
+ },
+ {
+  "id": "N13",
+  "name": "勞資爭議處理法",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0020007",
+  "updated": "2021-04-28",
+  "partial": true,
+  "articles": [
+   "第1條",
+   "第2條",
+   "第3條",
+   "第4條",
+   "第5條",
+   "第6條",
+   "第7條",
+   "第8條",
+   "第9條"
+  ]
+ },
+ {
+  "id": "N14",
+  "name": "東吳大學組織規程",
+  "url": "https://www.scu.edu.tw/personel/rules/rule25.pdf",
+  "updated": "2025-08-01",
+  "type": "school",
+  "partial": true,
+  "articles": [
+   "第八條",
+   "第九條",
+   "第三十二條",
+   "第三十四條"
+  ]
+ },
+ {
+  "id": "N15",
+  "name": "東吳大學教師評審委員會設置辦法",
+  "url": "https://www.scu.edu.tw/personel/rules/rule14.pdf",
+  "updated": "2025-10-29",
+  "type": "school"
+ },
+ {
+  "id": "N16",
+  "name": "東吳大學教師申訴評議委員會組織及評議要點",
+  "url": "https://www.scu.edu.tw/secretary/rule/s004.pdf",
+  "updated": "2022-06-01",
+  "type": "school"
+ },
+ {
+  "id": "N17",
+  "name": "東吳大學職工申訴評議委員會設置及評議辦法",
+  "url": "https://www.scu.edu.tw/personel/rules/rule33.pdf",
+  "updated": "2026-05-27",
+  "type": "school"
+ },
+ {
+  "id": "N18",
+  "name": "東吳大學職工評審委員會設置辦法",
+  "url": "https://www.scu.edu.tw/personel/rules/rule35.pdf",
+  "updated": "2025-09-22",
+  "type": "school"
+ },
+ {
+  "id": "N19",
+  "name": "東吳大學性騷擾防治措施及申訴處理辦法",
+  "url": "https://www.scu.edu.tw/personel/rules/rule104.pdf",
+  "updated": "2026-05-27",
+  "type": "school"
+ },
+ {
+  "id": "N20",
+  "name": "東吳大學校園霸凌防制委員會設置辦法",
+  "url": "https://web-ch.scu.edu.tw/storage/app/media/2382/1140528202508181435.pdf",
+  "updated": "2025-05-28",
+  "type": "school"
+ },
+ {
+  "id": "N21",
+  "name": "東吳大學執行職務遭受不法侵害預防計畫",
+  "url": "https://web-ch.scu.edu.tw/storage/app/uploads/public/6aa/772/bfe/6aa772bfe0fe6820870959.pdf",
+  "updated": "2024-01-31",
+  "type": "school",
+  "partial": true,
+  "note": "計畫以點次編排（一、至七、），引用時以點次標示；未收附件"
+ },
+ {
+  "id": "N22",
+  "name": "職場霸凌防治措施準則",
+  "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060085",
+  "updated": "2026-06-23"
+ }
+]

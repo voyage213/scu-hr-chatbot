@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>東吳大學人事室｜人事諮詢小幫手 Aya & Ori</title>
+<meta name="description" content="依東吳大學人事室公開法規回答教職員工人事問題：請假、休假、升等、評鑑、薪資、保險、退休、計畫人員等。">
+<link rel="icon" href="assets/img/ori_face.webp">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="seal">東吳</span>
+    <div>
+      <div class="brand-t">東吳大學人事室</div>
+      <div class="brand-s">人事諮詢小幫手 · Aya &amp; Ori</div>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button class="tab on" data-view="chat" role="tab">線上諮詢</button>
+    <button class="tab" data-view="faq" role="tab">常見問題 FAQ</button>
+    <button class="tab" data-view="laws" role="tab">法規總覽</button>
+    <button class="tab" data-view="staff" role="tab">承辦窗口</button>
+  </nav>
+</header>
+
+<main class="layout">
+  <!-- 角色舞台 -->
+  <section class="stage" id="stage" aria-label="Aya 與 Ori">
+    <div class="stage-bg"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="char aya" id="aya">
+      <div class="nameplate">Aya<small>人事室專員</small></div>
+      <div class="sprite-wrap">
+        <img id="ayaImg" src="assets/img/aya_think.webp" alt="Aya">
+        <div class="hud"><span></span></div>
+      </div>
+      <div class="say" id="ayaSay">您好，我是人事室的 Aya。請在右邊輸入您的人事問題。</div>
+    </div>
+    <div class="char ori" id="ori">
+      <div class="say ori-say" id="oriSay">我是 Ori，負責幫您翻出法規條文！</div>
+      <div class="sprite-wrap"><img id="oriImg" src="assets/img/ori_full.webp" alt="Ori"></div>
+      <div class="nameplate">Ori<small>法規助理</small></div>
+    </div>
+  </section>
+
+  <!-- 對話 -->
+  <section class="panel view on" id="view-chat">
+    <div class="chat" id="chat" aria-live="polite"></div>
+    <div class="chips" id="chips"></div>
+    <form class="composer" id="form">
+      <textarea id="q" rows="1" maxlength="400" placeholder="輸入您的問題，例如：專任教師病假一學年可以請幾天？" aria-label="輸入問題"></textarea>
+      <button type="submit" id="send" aria-label="送出">送出</button>
+    </form>
+    <p class="disclaimer">本系統依東吳大學人事室公開法規與常見問答自動回覆，僅供參考；個案適用仍以人事室承辦人認定及最新公告法規為準。資料更新：<span id="built"></span></p>
+  </section>
+
+  <!-- 常見問題 -->
+  <section class="panel view" id="view-faq">
+    <div class="laws-head">
+      <input id="faqSearch" type="search" placeholder="搜尋常見問題，例如：婚假、升等、鐘點費">
+      <div class="faq-cats" id="faqCats"></div>
+    </div>
+    <div class="faq" id="faq"></div>
+  </section>
+
+  <!-- 法規總覽 -->
+  <section class="panel view" id="view-laws">
+    <div class="laws-head">
+      <input id="lawSearch" type="search" placeholder="搜尋法規名稱或條文關鍵字">
+    </div>
+    <ul class="laws" id="laws"></ul>
+  </section>
+
+  <!-- 承辦窗口 -->
+  <section class="panel view" id="view-staff">
+    <div class="staff-intro">人事室位於雙溪校區。主任室分機 5041；校總機 (02)2881-9471。</div>
+    <div class="staff" id="staff"></div>
+  </section>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="x" id="mClose" aria-label="關閉">×</button>
+    <div class="m-ori"><img src="assets/img/ori_happy.webp" alt=""></div>
+    <h3 id="mTitle"></h3>
+    <div class="m-meta" id="mMeta"></div>
+    <div class="m-body" id="mBody"></div>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
