@@ -130,7 +130,7 @@
     question = question.trim();
     if (!question || busy) return;
     busy = true; sendBtn.disabled = true;
-    document.getElementById('view-chat').classList.remove('landing');
+    document.getElementById('view-chat').classList.remove('landing'); document.body.classList.add('chatting');
     addMsg('user', esc(question));
     input.value = ''; input.style.height = 'auto';
 

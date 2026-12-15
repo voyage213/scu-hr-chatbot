@@ -308,3 +308,22 @@ mark{background:#d8f3ee;padding:0 1px;border-radius:3px}
 .layout{grid-template-columns:minmax(380px,40%) minmax(0,1fr)}
 @media (max-width:1100px){.layout{grid-template-columns:minmax(320px,42%) minmax(0,1fr)}}
 @media (max-width:860px){.layout{grid-template-columns:minmax(0,1fr)}}
+
+/* 舞台改放上方：上為角色橫幅，下為內容 */
+@media (min-width:861px){
+  .layout{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+  .stage{--ori-h:min(17vh,170px);height:calc(var(--ori-h) * 1.5 + 74px);padding-top:0;justify-content:center;align-items:flex-end}
+  .stage-photos div{background-position:center 40%}
+  .aya{margin-right:3%}
+  .aya .say{top:auto;left:auto;right:calc(50% + 70px);bottom:calc(var(--ori-h) * .75);max-width:340px}
+  .ori .say{position:absolute;bottom:calc(100% - 8px);left:70%;margin:0;width:max-content;max-width:240px}
+  .stage::before{background:linear-gradient(180deg,rgba(20,32,58,.05) 0%,rgba(20,32,58,.35) 50%,rgba(20,32,58,.85) 100%)}
+}
+#view-chat.landing{justify-content:safe center;padding:18px 0}
+@media (min-width:861px){#view-chat.landing .composer{margin-top:22px}#view-chat.landing .chips{margin-top:14px}#view-chat.landing .disclaimer{margin-top:16px}}
+/* 開始對話後橫幅縮小，讓出對話空間 */
+@media (min-width:861px){
+  .stage{transition:height .5s ease}
+  .chatting .stage{--ori-h:min(11vh,110px)}
+  .chatting .aya .say{max-width:300px}
+}
