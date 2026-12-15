@@ -1,0 +1,1252 @@
+{
+ "E01": {
+  "q": "Que faire si aucun directeur de département ne peut être choisi ?",
+  "alts": [
+   "Que faire si la sélection du directeur de département n'a aucun candidat",
+   "Personne ne veut être directeur de département",
+   "Que faire si aucun vote du comité de sélection n'aboutit",
+   "Faut-il recommencer une sélection de directeur de département qui a échoué",
+   "Que faire si le président de l'université ne retient aucun candidat au poste de directeur de département"
+  ],
+  "keywords": [
+   "sélection du directeur de département",
+   "impossible de choisir",
+   "nouvelle sélection",
+   "dissolution du comité de sélection",
+   "directeur par intérim",
+   "règlement de sélection des directeurs de département",
+   "points non prévus"
+  ],
+  "a": "Selon le Règlement de sélection des directeurs de département de l'Université Soochow (東吳大學學系主任遴選辦法), le cas où « aucun directeur ne peut être choisi » est traité selon l'étape où la procédure est bloquée. Le principe est de poursuivre la procédure jusqu'à ce qu'un directeur soit choisi, un intérimaire étant désigné entre-temps par le président de l'université.\n1. Un seul candidat : le comité de sélection doit seulement choisir une à trois personnes, de sorte que la procédure peut se dérouler avec une seule personne.\n2. Aucune personne proposée, ou vote n'ayant produit aucun candidat recommandé : le Règlement ne le prévoit pas point par point. Selon l'article 17, le comité de sélection traite la question par une décision, selon le principe de choisir la personne la plus appropriée, ou fixe des directives de travail distinctes. Les modalités précises sont décidées par le comité.\n3. Le président de l'université n'a retenu aucun candidat, la personne élue a déclaré par écrit ne pas pouvoir accepter le poste, ou la personne élue n'est pas enseignant titulaire à temps plein de l'université et son dossier de recrutement n'a pas été adopté par les trois niveaux du Comité d'évaluation des enseignants : la sélection est refaite conformément à l'article 13 ; si la même situation se reproduit après la nouvelle sélection, le président de l'université dissout le comité de sélection et le reconstitue conformément à l'article 14, jusqu'à ce qu'un directeur soit choisi.\n4. Pendant la vacance du poste de directeur : conformément à l'article 15, le président de l'université désigne un intérimaire parmi les enseignants titulaires à temps plein du département ayant au moins le grade de professeur associé.\n5. Pour une faculté composée d'un seul département, le doyen peut exercer la fonction de directeur avec l'accord de la réunion du département et de la réunion de la faculté, sans sélection.\nFondement : Règlement de sélection des directeurs de département, article 2, articles 13 à 15, article 17\nContact : 1re section du Service du personnel : agent 陳語婕 (poste 5047)",
+  "contact": "1re section du Service du personnel : agent 陳語婕 (poste 5047)"
+ },
+ "E02": {
+  "q": "Que faire si la sélection du doyen n'aboutit pas ou s'il n'y a qu'un seul candidat ?",
+  "alts": [
+   "Est-il possible qu'une seule personne soit inscrite pour le poste de doyen",
+   "Comment traiter l'échec de la sélection du doyen",
+   "Il n'y a aucun candidat au poste de doyen",
+   "Qui assure l'intérim en cas de vacance du poste de doyen",
+   "Le président de l'université ne retient pas le candidat recommandé pour le poste de doyen"
+  ],
+  "keywords": [
+   "sélection du doyen",
+   "candidat unique",
+   "note spéciale",
+   "nouvelle sélection",
+   "dissolution du comité de sélection",
+   "doyen par intérim",
+   "règlement de sélection des doyens"
+  ],
+  "a": "En principe, la sélection du doyen porte sur deux à trois personnes. Si l'appel à candidatures public ne permet pas d'obtenir au moins deux candidats, une note spéciale exposant les motifs peut être soumise et, avec l'accord du président de l'université, la procédure peut se dérouler avec un seul candidat.\n1. Un seul candidat : conformément à l'article 2, alinéa 2, du Règlement de sélection des doyens (院長遴選辦法), une note spéciale est soumise pour obtenir l'accord du président de l'université.\n2. Le président de l'université n'a retenu aucun candidat, la personne élue a déclaré par écrit ne pas pouvoir accepter le poste, ou le dossier de recrutement de la personne élue en tant qu'enseignant titulaire à temps plein n'a pas été adopté par le Comité d'évaluation des enseignants du département, de la faculté ou de l'université : la sélection est refaite conformément à l'article 13.\n3. Si la même situation se reproduit après la nouvelle sélection : conformément à l'article 14, le président de l'université dissout le comité de sélection et le reconstitue, jusqu'à ce qu'un doyen soit choisi.\n4. Pendant la vacance du poste : conformément à l'article 15, le président de l'université désigne un professeur de la faculté pour assurer l'intérim du doyen.\n5. Pour les autres points non prévus, conformément à l'article 17, le comité de sélection décide par résolution ou fixe des directives de travail distinctes.\nFondement : Règlement de sélection des doyens de l'Université Soochow (東吳大學院長遴選辦法), article 2, articles 13 à 15, article 17 ; Statut organique de l'Université Soochow (東吳大學組織規程), article 8\nContact : 1re section du Service du personnel : agent 陳語婕 (poste 5047)",
+  "contact": "1re section du Service du personnel : agent 陳語婕 (poste 5047)"
+ },
+ "E03": {
+  "q": "La sélection du directeur de département peut-elle se dérouler normalement avec un seul candidat ?",
+  "alts": [
+   "Peut-il y avoir une seule personne inscrite pour le poste de directeur de département",
+   "Combien de candidats faut-il pour la sélection du directeur de département",
+   "Élection du directeur de département avec un seul candidat",
+   "Combien de personnes recommandées pour le poste de directeur"
+  ],
+  "keywords": [
+   "sélection du directeur de département",
+   "candidat unique",
+   "candidat recommandé",
+   "une à trois personnes",
+   "comité de sélection"
+  ],
+  "a": "Oui. Conformément au règlement, le comité de sélection du directeur de département choisit une à trois personnes parmi les enseignants de l'université ou extérieurs ayant au moins le grade de professeur associé, comme candidats recommandés au poste de directeur, et les transmet au doyen pour soumission au président de l'université, qui effectue son choix. La procédure peut donc se dérouler avec un seul candidat.\n1. La décision sur les candidats recommandés doit toujours être prise par vote à bulletin secret, candidat par candidat, avec la présence d'au moins les trois quarts des membres et l'accord de la majorité des membres présents.\n2. Si le vote n'aboutit pas, le comité de sélection décide de la suite à donner conformément à l'article 17.\n3. Pour la sélection du doyen, il en va autrement : une note spéciale approuvée par le président de l'université est nécessaire pour procéder avec un seul candidat.\nFondement : Règlement de sélection des directeurs de département de l'Université Soochow (東吳大學學系主任遴選辦法), article 2, article 11, article 17 ; Règlement de sélection des doyens de l'Université Soochow (東吳大學院長遴選辦法), article 2\nContact : 1re section du Service du personnel : agent 陳語婕 (poste 5047)",
+  "contact": "1re section du Service du personnel : agent 陳語婕 (poste 5047)"
+ },
+ "E04": {
+  "q": "Qui assure l'intérim lorsque le poste de directeur de département ou de doyen est vacant, avant la désignation d'un nouveau responsable ?",
+  "alts": [
+   "Qui remplace le directeur qui démissionne brusquement",
+   "Comment est désigné le directeur de département par intérim",
+   "Intérim en cas de vacance du poste de doyen",
+   "Conditions pour être directeur par intérim",
+   "Que faire lorsqu'un poste de responsable est vacant"
+  ],
+  "keywords": [
+   "vacance",
+   "intérim",
+   "directeur de département",
+   "doyen",
+   "désignation par le président",
+   "professeur associé ou grade supérieur"
+  ],
+  "a": "Lorsque le poste de responsable est vacant, le président de l'université désigne un intérimaire, qui assure l'intérim jusqu'à l'entrée en fonction du nouveau responsable.\n1. Directeur de département : le président de l'université désigne une personne parmi les enseignants titulaires à temps plein du département ayant au moins le grade de professeur associé.\n2. Doyen : le président de l'université désigne un professeur de la faculté.\n3. Parallèlement, un comité de sélection doit être constitué conformément à l'article 4 du règlement de sélection afin de choisir le nouveau responsable.\nFondement : Règlement de sélection des directeurs de département de l'Université Soochow (東吳大學學系主任遴選辦法), article 4, article 15 ; Règlement de sélection des doyens de l'Université Soochow (東吳大學院長遴選辦法), article 4, article 15\nContact : 1re section du Service du personnel : agent 陳語婕 (poste 5047)",
+  "contact": "1re section du Service du personnel : agent 陳語婕 (poste 5047)"
+ },
+ "E05": {
+  "q": "Un directeur de département ou un doyen jugé inapte en cours de mandat peut-il être relevé de ses fonctions ?",
+  "alts": [
+   "Peut-on révoquer un directeur de département",
+   "Comment retirer un doyen inapte",
+   "Directeur de département écarté par pétition",
+   "Procédure de révocation d'un directeur",
+   "Vice-doyen inapte"
+  ],
+  "keywords": [
+   "inaptitude",
+   "révocation",
+   "pétition",
+   "réunion du département",
+   "réunion de la faculté",
+   "statut organique"
+  ],
+  "a": "Oui. Le Statut organique prévoit une procédure de révocation, qui est finalement approuvée par le président de l'université.\n1. Directeur de département : sur pétition d'au moins un tiers des enseignants titulaires à temps plein du département, la réunion du département doit réunir au moins les deux tiers des enseignants devant y participer, et la majorité des enseignants présents doit approuver. Le directeur est relevé de ses fonctions après approbation du président de l'université.\n2. Doyen : sur pétition d'au moins un tiers des enseignants titulaires à temps plein de la faculté, la réunion de la faculté doit réunir au moins les deux tiers des enseignants devant y participer, et la majorité des enseignants présents doit approuver. Le doyen est relevé de ses fonctions après approbation du président de l'université.\n3. Vice-doyen ou directeur adjoint de département jugé inapte : le doyen, ou respectivement le directeur de département, le soumet au président de l'université, et la personne est relevée de ses fonctions après approbation.\nUne fois le responsable relevé de ses fonctions, le poste étant vacant, le président de l'université désigne un intérimaire et une nouvelle sélection est organisée conformément au règlement de sélection.\nFondement : Statut organique de l'Université Soochow (東吳大學組織規程), article 8, article 9 ; Règlement de sélection des directeurs de département de l'Université Soochow (東吳大學學系主任遴選辦法), article 15\nContact : 1re section du Service du personnel : agent 陳語婕 (poste 5047)",
+  "contact": "1re section du Service du personnel : agent 陳語婕 (poste 5047)"
+ },
+ "E06": {
+  "q": "Comment le comité de sélection du directeur de département se réunit-il et vote-t-il ?",
+  "alts": [
+   "Quorum du comité de sélection",
+   "Seuil de vote pour la sélection du directeur de département",
+   "Combien de membres du comité de sélection doivent être présents",
+   "Vote à bulletin secret pour la sélection du directeur"
+  ],
+  "keywords": [
+   "comité de sélection",
+   "présence",
+   "vote",
+   "trois quarts",
+   "deux tiers",
+   "bulletin secret"
+  ],
+  "a": "Le comité de sélection applique deux seuils de décision distincts : celui des questions générales et celui des candidats recommandés.\n1. Questions générales : présence d'au moins les deux tiers des membres et accord de la majorité des membres présents.\n2. Candidats recommandés au poste de directeur : vote à bulletin secret, candidat par candidat, avec la présence d'au moins les trois quarts des membres et l'accord de la majorité des membres présents ; une à trois personnes sont choisies.\n3. Composition : la réunion du département désigne des enseignants du département (la moitié du nombre des enseignants titulaires à temps plein, avec un minimum de cinq) et deux professeurs extérieurs au département, de l'université ou de l'extérieur.\n4. Lors de la première réunion, un coordonnateur est désigné pour présider et servir de porte-parole ; le secrétariat est assuré par le secrétaire du département.\nFondement : Règlement de sélection des directeurs de département de l'Université Soochow (東吳大學學系主任遴選辦法), article 3, article 5, article 10, article 11\nContact : 1re section du Service du personnel : agent 陳語婕 (poste 5047)",
+  "contact": "1re section du Service du personnel : agent 陳語婕 (poste 5047)"
+ },
+ "E07": {
+  "q": "Que faire si un membre du comité de sélection est proposé comme candidat, ou divulgue des informations sur la sélection ?",
+  "alts": [
+   "Un membre du comité de sélection veut se présenter",
+   "Un membre du comité de sélection peut-il être candidat",
+   "Fuite des documents de la sélection",
+   "Règles de confidentialité de la sélection"
+  ],
+  "keywords": [
+   "membre du comité de sélection",
+   "retrait",
+   "élection complémentaire",
+   "confidentialité",
+   "licenciement",
+   "comité de sélection"
+  ],
+  "a": "Un membre du comité de sélection proposé comme personne à sélectionner doit se retirer du comité, qui procède à une élection complémentaire conformément au règlement ; la procédure de sélection et les documents doivent rester confidentiels.\n1. Retrait et élection complémentaire : conformément à l'article 3 du règlement de sélection, pour les départements comme pour les facultés.\n2. Obligation de confidentialité : les membres du comité de sélection et les personnes concernées doivent garder confidentiels la procédure de sélection, la vie privée des personnes sélectionnées et les documents connexes, qui ne doivent pas être rendus publics.\n3. Violation de la confidentialité : avec l'accord d'au moins la moitié des autres membres du comité de sélection, le licenciement du membre concerné peut être proposé au président de l'université.\nFondement : Règlement de sélection des directeurs de département de l'Université Soochow (東吳大學學系主任遴選辦法), article 3, article 16 ; Règlement de sélection des doyens de l'Université Soochow (東吳大學院長遴選辦法), article 3, article 16\nContact : 1re section du Service du personnel : agent 陳語婕 (poste 5047)",
+  "contact": "1re section du Service du personnel : agent 陳語婕 (poste 5047)"
+ },
+ "E08": {
+  "q": "Que faire si la personne élue directeur de département n'est pas enseignant titulaire à temps plein de l'université ?",
+  "alts": [
+   "Peut-on chercher un directeur de département à l'extérieur",
+   "Un enseignant d'une autre université élu directeur de département",
+   "La personne élue doyen n'est pas enseignant de l'université",
+   "La personne élue directeur n'a pas été adoptée par le Comité d'évaluation des enseignants"
+  ],
+  "keywords": [
+   "personne élue",
+   "non titulaire à temps plein de l'université",
+   "Comité d'évaluation des enseignants",
+   "recrutement",
+   "nouvelle sélection"
+  ],
+  "a": "Lorsque la personne élue n'est pas enseignant titulaire à temps plein de l'université, elle doit d'abord être recrutée comme enseignant titulaire à temps plein conformément au règlement d'évaluation des enseignants avant de pouvoir exercer une fonction de responsable.\n1. La personne élue directeur de département doit d'abord être recrutée comme enseignant titulaire à temps plein du département ; la personne élue doyen doit d'abord être recrutée comme enseignant titulaire à temps plein d'un département de spécialité proche de la sienne.\n2. Si le dossier de recrutement comme enseignant titulaire à temps plein n'est pas adopté par le Comité d'évaluation des enseignants du département, de la faculté ou de l'université, le comité de sélection doit refaire la sélection.\n3. Lorsque la personne élue à une fonction de responsable perd, pour une raison quelconque, sa qualité d'enseignant titulaire à temps plein de l'université, elle est immédiatement relevée de cette fonction.\nFondement : Règlement de sélection des directeurs de département de l'Université Soochow (東吳大學學系主任遴選辦法), article 12, article 13 ; Règlement de sélection des doyens de l'Université Soochow (東吳大學院長遴選辦法), article 12, article 13\nContact : 1re section du Service du personnel : agent 陳語婕 (poste 5047)",
+  "contact": "1re section du Service du personnel : agent 陳語婕 (poste 5047)"
+ },
+ "E09": {
+  "q": "Combien de niveaux compte le Comité d'évaluation des enseignants de l'université, et quelles sont leurs attributions ?",
+  "alts": [
+   "Quels sont les niveaux du Comité d'évaluation des enseignants",
+   "Différence entre le comité du département, de la faculté et de l'université",
+   "Comité d'évaluation des enseignants à trois niveaux",
+   "Quelles questions le Comité d'évaluation des enseignants traite-t-il"
+  ],
+  "keywords": [
+   "Comité d'évaluation des enseignants",
+   "trois niveaux",
+   "comité du département",
+   "comité de la faculté",
+   "comité de l'université",
+   "examen préliminaire",
+   "réexamen",
+   "décision finale"
+  ],
+  "a": "Le Comité d'évaluation des enseignants de l'université comporte trois niveaux, département, faculté et université, qui procèdent respectivement à l'examen préliminaire, au réexamen et à la décision finale.\n1. Comité d'évaluation des enseignants du département : examen préliminaire du recrutement, de la durée du contrat, de la suspension, du licenciement, du non-renouvellement, de la détermination des motifs de licenciement pour réduction d'effectifs, de l'évaluation, de la promotion, du congé sabbatique, de la prolongation de service, des manquements aux obligations prévues à l'article 32 de la Loi sur les enseignants (教師法), des manquements au contrat de recrutement et autres questions.\n2. Comité d'évaluation des enseignants de la faculté : réexamen des questions soumises par les départements et des questions renvoyées par le doyen.\n3. Comité d'évaluation des enseignants de l'université : décision finale sur les questions soumises par les facultés et les questions renvoyées par le président de l'université ; le doyen des études en est le coordonnateur et le directeur du Service du personnel en est le secrétaire.\n4. Les questions qui n'ont pas été adoptées à un niveau ne sont pas transmises au niveau supérieur, sauf disposition contraire de la loi ; la personne concernée en est informée par écrit, avec des motifs précis, dans un délai de vingt jours.\nFondement : Règlement portant création du Comité d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審委員會設置辦法), articles 2 à 5, article 16, article 24\nContact : 1re section du Service du personnel : chargé de mission 錢承楨 (poste 5049)",
+  "contact": "1re section du Service du personnel : chargé de mission 錢承楨 (poste 5049)"
+ },
+ "E10": {
+  "q": "Quels sont les seuils de quorum et de vote du Comité d'évaluation des enseignants ? Les dossiers de licenciement sont-ils traités de la même manière ?",
+  "alts": [
+   "Combien de membres doivent être présents pour que le Comité d'évaluation des enseignants siège",
+   "Comment le Comité d'évaluation des enseignants vote-t-il",
+   "Le vote du Comité d'évaluation des enseignants exige-t-il la majorité",
+   "Nombre de votants pour un dossier de licenciement"
+  ],
+  "keywords": [
+   "Comité d'évaluation des enseignants",
+   "présence",
+   "vote",
+   "bulletin secret",
+   "la moitié",
+   "Loi sur les enseignants",
+   "dossier de licenciement"
+  ],
+  "a": "Les seuils diffèrent entre les dossiers ordinaires et les dossiers de licenciement, de non-renouvellement, de suspension et de licenciement pour réduction d'effectifs.\n1. Dossiers ordinaires : la présence d'au moins la moitié des membres devant siéger est nécessaire pour tenir la réunion ; le vote a lieu à bulletin secret, et le dossier est adopté s'il recueille l'accord d'au moins la moitié des membres présents.\n2. Dossiers de licenciement, de non-renouvellement, de suspension et de licenciement pour réduction d'effectifs : le nombre de membres présents et de votants est fixé par la Loi sur les enseignants (教師法) ; par exemple, en cas de manquement grave au contrat de recrutement, la présence d'au moins les deux tiers des membres et l'accord d'au moins les deux tiers des membres présents sont requis.\n3. Les membres doivent siéger en personne et ne peuvent se faire représenter ; les membres qui se récusent ne sont pas comptés dans le nombre de membres devant siéger.\nFondement : Règlement portant création du Comité d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審委員會設置辦法), articles 18 à 20, article 22 ; Loi sur les enseignants, article 16\nContact : 1re section du Service du personnel : chargé de mission 錢承楨 (poste 5049)",
+  "contact": "1re section du Service du personnel : chargé de mission 錢承楨 (poste 5049)"
+ },
+ "E11": {
+  "q": "Lorsque la décision de suspension ou de licenciement du Comité d'évaluation des enseignants du département est manifestement inappropriée, la faculté ou l'université peut-elle la modifier ?",
+  "alts": [
+   "Que faire si la décision du comité du département est illégale",
+   "Le doyen peut-il annuler la décision du comité du département",
+   "Le président de l'université renvoie une décision pour modification",
+   "Que faire si le comité du département couvre une personne"
+  ],
+  "keywords": [
+   "comité du département",
+   "décision inappropriée",
+   "renvoi par le doyen",
+   "renvoi par le président",
+   "modification après réexamen"
+  ],
+  "a": "Oui. Pour la suspension, le licenciement, le non-renouvellement, la détermination des motifs de licenciement pour réduction d'effectifs, les manquements aux obligations prévues à l'article 32 de la Loi sur les enseignants (教師法) et les manquements au contrat de recrutement, lorsque les preuves sont claires et que la décision du comité de niveau inférieur est manifestement contraire à la loi ou manifestement inappropriée, le niveau supérieur peut la réexaminer et la modifier selon la procédure.\n1. Décision inappropriée du Comité d'évaluation des enseignants du département : le doyen la renvoie au Comité d'évaluation des enseignants de la faculté, qui la réexamine et la modifie conformément aux dispositions.\n2. Décision inappropriée du Comité d'évaluation des enseignants de la faculté : le président de l'université la renvoie au Comité d'évaluation des enseignants de l'université, qui la réexamine et la modifie.\nFondement : Règlement portant création du Comité d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審委員會設置辦法), article 3, article 6\nContact : 1re section du Service du personnel : chargé de mission 錢承楨 (poste 5049)",
+  "contact": "1re section du Service du personnel : chargé de mission 錢承楨 (poste 5049)"
+ },
+ "E12": {
+  "q": "Dans quels cas un membre du Comité d'évaluation des enseignants doit-il se récuser ? La personne concernée peut-elle demander la récusation d'un membre ?",
+  "alts": [
+   "Un membre apparenté doit-il se récuser",
+   "Demander la récusation d'un membre du Comité d'évaluation des enseignants",
+   "Un membre du comité est partial",
+   "Règles de récusation du Comité d'évaluation des enseignants"
+  ],
+  "keywords": [
+   "Comité d'évaluation des enseignants",
+   "récusation",
+   "demande de récusation",
+   "parent",
+   "partialité"
+  ],
+  "a": "Un membre qui est partie à l'affaire examinée, ou qui est son conjoint, un parent par le sang jusqu'au troisième degré ou un allié (y compris lorsque ce lien a existé par le passé), doit se récuser de lui-même.\n1. Lorsqu'un membre qui devrait se récuser ne le fait pas, ou lorsque des faits concrets permettent de penser que son examen risque d'être partial, la personne concernée peut demander sa récusation auprès du comité, en indiquant les motifs et les faits.\n2. La récusation est décidée par les membres dont la récusation n'est pas demandée ; le membre visé peut présenter un avis écrit.\n3. Lorsqu'un membre qui devait se récuser ne l'a pas fait et que la personne concernée n'a pas formé de demande, d'autres membres peuvent soumettre la question à la décision du comité.\n4. Les membres qui se récusent ne sont pas comptés dans le nombre de membres devant siéger.\nFondement : Règlement portant création du Comité d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審委員會設置辦法), article 20\nContact : 1re section du Service du personnel : chargé de mission 錢承楨 (poste 5049)",
+  "contact": "1re section du Service du personnel : chargé de mission 錢承楨 (poste 5049)"
+ },
+ "E13": {
+  "q": "Peut-on demander un réexamen d'une décision de licenciement ou de suspension du Comité d'évaluation des enseignants de l'université si un problème est découvert après son adoption ?",
+  "alts": [
+   "Une décision du Comité d'évaluation des enseignants peut-elle être réexaminée",
+   "Réexamen d'une décision de licenciement",
+   "Éléments nouveaux après la décision du comité",
+   "Annulation d'une décision du comité"
+  ],
+  "keywords": [
+   "réexamen",
+   "comité de l'université",
+   "licenciement",
+   "suspension",
+   "non-renouvellement",
+   "nouveaux éléments"
+  ],
+  "a": "Oui. Pour les dossiers de licenciement, de non-renouvellement ou de suspension d'un enseignant, avant l'exécution de la décision du Comité d'évaluation des enseignants de l'université, si la décision est manifestement contraire à la loi, ou si, en raison d'un changement de situation ou de nouveaux éléments, un nouvel examen est réellement nécessaire, un membre du comité peut proposer un réexamen.\n1. La proposition doit être appuyée par au moins un cinquième des membres devant siéger pour rouvrir la procédure de décision.\n2. Lorsqu'une motion de réexamen a été rejetée, aucune nouvelle motion de réexamen ne peut être présentée pour la même décision.\n3. La modification de la décision initiale doit respecter le nombre de membres présents et de voix prévu par la Loi sur les enseignants (教師法).\nFondement : Règlement portant création du Comité d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審委員會設置辦法), article 22-1\nContact : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)",
+  "contact": "1re section du Service du personnel : chef de section 林泓君 (poste 5048)"
+ },
+ "E14": {
+  "q": "Quelle est la différence entre le licenciement, la suspension et le non-renouvellement d'un enseignant ?",
+  "alts": [
+   "Différence entre licenciement et non-renouvellement",
+   "Qu'est-ce que la suspension définitive",
+   "Suspension temporaire et suspension définitive",
+   "Quelles sanctions un enseignant peut-il encourir"
+  ],
+  "keywords": [
+   "licenciement",
+   "suspension",
+   "non-renouvellement",
+   "suspension définitive",
+   "suspension temporaire",
+   "Loi sur les enseignants",
+   "règlement d'évaluation des enseignants"
+  ],
+  "a": "Les trois mesures ont des effets différents ; selon la gravité des faits, elles sont examinées par le Comité d'évaluation des enseignants (dans certains cas par le comité pour l'égalité des genres) et soumises à l'approbation du ministère de l'Éducation.\n1. Licenciement : dans les cas visés à l'article 14 de la Loi sur les enseignants (教師法), l'enseignant est licencié et ne peut plus jamais être recruté ; dans les cas visés à l'article 15, il est licencié et il est décidé qu'il ne peut être recruté comme enseignant pendant une période d'un à quatre ans.\n2. Licenciement ou non-renouvellement : enseignement inefficace ou incapacité à exercer les fonctions, sur la base de faits concrets, ou manquement grave au contrat de recrutement (Loi sur les enseignants, article 16).\n3. Suspension définitive : comportement contraire aux règlements applicables, n'atteignant pas le degré justifiant le licenciement mais rendant la suspension nécessaire ; la suspension est décidée pour une durée de six mois à trois ans, pendant laquelle l'enseignant ne peut demander sa retraite, un licenciement pour réduction d'effectifs ni enseigner dans l'établissement (article 18).\n4. Suspension temporaire : suspension de plein droit en cas de mandat d'arrêt ou de détention (article 21), ou suspension préalable décidée par le Comité d'évaluation des enseignants pendant l'enquête sur l'affaire (article 22).\nFondement : Loi sur les enseignants, articles 14 à 16, article 18, article 21, article 22 ; Règlement d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審辦法), articles 14 à 19\nContact : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)",
+  "contact": "1re section du Service du personnel : chef de section 林泓君 (poste 5048)"
+ },
+ "E15": {
+  "q": "Quelle est la procédure après la décision du Comité d'évaluation des enseignants de licencier un enseignant ou de le suspendre définitivement ?",
+  "alts": [
+   "Dans quel délai transmettre au ministère après la décision de licenciement",
+   "Le licenciement exige-t-il l'approbation du ministère de l'Éducation",
+   "Notification de l'enseignant licencié",
+   "Que faire si le contrat arrive à expiration pendant la procédure de licenciement"
+  ],
+  "keywords": [
+   "licenciement",
+   "suspension définitive",
+   "approbation de l'autorité compétente",
+   "dix jours",
+   "notification écrite",
+   "maintien temporaire du recrutement"
+  ],
+  "a": "Après la décision du Comité d'évaluation des enseignants, l'établissement doit, dans les dix jours suivant la date de la décision, la soumettre à l'approbation du ministère de l'Éducation et, en même temps, en informer la personne concernée par écrit en indiquant les motifs.\n1. Le licenciement ou la suspension définitive ne prend effet qu'après l'approbation de l'autorité compétente (à l'exception des cas légaux dispensés de transmission, tels que ceux visés à l'article 14, alinéa 1, points 1 à 3, de la Loi sur les enseignants (教師法)).\n2. Si le contrat arrive à expiration pendant la procédure, l'établissement doit maintenir temporairement le recrutement.\n3. À compter du jour où l'établissement a connaissance que l'enseignant est concerné par l'un des cas visés à l'article 14 ou à l'article 15, il ne peut consentir à sa retraite ni à son licenciement pour réduction d'effectifs.\n4. La personne concernée qui conteste la décision peut former un recours conformément à l'article 42 de la Loi sur les enseignants.\nFondement : Loi sur les enseignants, article 14, article 26, article 28, article 42\nContact : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)",
+  "contact": "1re section du Service du personnel : chef de section 林泓君 (poste 5048)"
+ },
+ "E16": {
+  "q": "Pendant l'enquête sur un enseignant, l'établissement peut-il le suspendre au préalable ? Comment la rémunération est-elle calculée ?",
+  "alts": [
+   "Peut-on suspendre avant la fin de l'enquête",
+   "Quelle est la durée de la suspension temporaire",
+   "Demi-salaire pendant la suspension",
+   "Suspension dans l'attente de l'enquête"
+  ],
+  "keywords": [
+   "suspension temporaire",
+   "dans l'attente de l'enquête",
+   "comité de l'université",
+   "demi-traitement de base",
+   "rappel de salaire",
+   "article 22 de la Loi sur les enseignants"
+  ],
+  "a": "Oui, mais cela doit être examiné par le Comité d'évaluation des enseignants de l'université, avec des durées et des traitements différents selon le type d'affaire.\n1. Agression sexuelle, harcèlement sexuel, harcèlement sexiste, etc. (Loi sur les enseignants (教師法), article 22, alinéa 1) : dans le mois suivant la date de la prise de connaissance, après examen par le Comité d'évaluation des enseignants de l'université, l'enseignant est suspendu pour six mois au plus dans l'attente de l'enquête, avec deux prolongations possibles en cas de nécessité, chacune de trois mois au plus ; aucun traitement n'est versé pendant la suspension, et l'enseignant réintégré sans avoir été licencié ni suspendu définitivement reçoit un rappel de la totalité du traitement de base (traitement d'ancienneté) et de la prime de recherche universitaire.\n2. Autres cas tels que les châtiments corporels ou le harcèlement d'élèves (article 22, alinéa 2) : si l'établissement le juge nécessaire, la suspension est décidée après examen par le Comité d'évaluation des enseignants de l'université pour trois mois au plus, avec une prolongation possible de trois mois au plus ; la moitié du traitement est versée pendant cette période, et l'autre moitié est rappelée si l'enseignant n'est pas sanctionné par la suite.\n3. La décision de suspension ci-dessus exige la présence d'au moins la moitié des membres et l'adoption par au moins la moitié des membres présents.\nFondement : Loi sur les enseignants, article 22, article 25 ; Règlement d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審辦法), article 19, article 20\nContact : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)",
+  "contact": "1re section du Service du personnel : chef de section 林泓君 (poste 5048)"
+ },
+ "E17": {
+  "q": "Si un enseignant enfreint son contrat de recrutement, l'établissement peut-il ne pas le renouveler ou le licencier ?",
+  "alts": [
+   "Une violation du contrat de recrutement entraîne-t-elle un licenciement",
+   "Un enseignant n'exécute pas son contrat de recrutement",
+   "Manquement grave au contrat de recrutement",
+   "Article 17 du contrat de recrutement"
+  ],
+  "keywords": [
+   "violation du contrat de recrutement",
+   "non-renouvellement",
+   "licenciement",
+   "manquement grave",
+   "Comité d'évaluation des enseignants",
+   "deux tiers"
+  ],
+  "a": "Oui, mais il faut un « manquement grave au contrat de recrutement », adopté par le Comité d'évaluation des enseignants et soumis à l'approbation du ministère de l'Éducation.\n1. Seuil : présence d'au moins les deux tiers des membres du comité et adoption par au moins les deux tiers des membres présents.\n2. Lorsque les faits relèvent plutôt d'un licenciement pour réduction d'effectifs, la procédure suit les dispositions applicables à ce licenciement.\n3. Lorsque le manquement n'est pas grave, le Comité d'évaluation des enseignants peut décider, conformément à l'article 21-1 du règlement d'évaluation des enseignants, de mesures telles que, pour une période déterminée, l'interdiction d'exercer une activité extérieure ou de donner des cours à l'extérieur, de demander un congé sabbatique ou un congé payé de mise en disponibilité, l'interdiction d'avancement de traitement, la réduction ou la suppression de la prime de fin d'année.\nLe caractère grave des faits doit être apprécié par le Comité d'évaluation des enseignants au cas par cas.\nFondement : Loi sur les enseignants (教師法), article 16 ; Contrat de recrutement des enseignants titulaires à temps plein de l'Université Soochow (東吳大學專任教師聘約), article 17 ; Règlement d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審辦法), article 16, article 21-1\nContact : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)",
+  "contact": "1re section du Service du personnel : chef de section 林泓君 (poste 5048)"
+ },
+ "E18": {
+  "q": "Un enseignant licencié ou suspendu peut-il enseigner dans un autre établissement ?",
+  "alts": [
+   "Peut-on enseigner ailleurs après un licenciement",
+   "Que signifie l'interdiction définitive de recrutement",
+   "Un autre établissement peut-il recruter pendant la suspension",
+   "Signalement du licenciement"
+  ],
+  "keywords": [
+   "licenciement",
+   "interdiction de recrutement",
+   "signalement",
+   "vérification",
+   "période de suspension",
+   "article 19 de la Loi sur les enseignants"
+  ],
+  "a": "Cela dépend du type de sanction, et l'établissement doit en outre effectuer les signalements prévus.\n1. Licenciement en vertu de l'article 14 de la Loi sur les enseignants (教師法) : interdiction définitive d'être recruté comme enseignant.\n2. Licenciement en vertu de l'article 15 : interdiction d'être recruté comme enseignant pendant la période de un à quatre ans fixée par la décision.\n3. Suspension définitive en vertu de l'article 18 : pendant la période de suspension de six mois à trois ans, les autres établissements ne peuvent recruter la personne comme enseignant.\n4. Avant de recruter un enseignant, l'établissement doit vérifier s'il se trouve dans l'un des cas ci-dessus ; s'il l'a déjà recruté, il doit le licencier.\nFondement : Loi sur les enseignants, article 14, article 15, articles 18 à 20\nContact : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)",
+  "contact": "1re section du Service du personnel : chef de section 林泓君 (poste 5048)"
+ },
+ "E19": {
+  "q": "Quelles réglementations s'appliquent et quelles sanctions sont prévues lorsqu'un harcèlement est établi ?",
+  "alts": [
+   "Que se passe-t-il lorsque le harcèlement est établi",
+   "Un enseignant qui harcèle un élève peut-il être licencié",
+   "Sanctions après l'établissement du harcèlement",
+   "Un agent administratif qui harcèle reçoit-il un blâme",
+   "Fondement des sanctions en cas de harcèlement"
+  ],
+  "keywords": [
+   "harcèlement établi",
+   "sanction",
+   "règles de prévention du harcèlement en milieu scolaire",
+   "Loi sur les enseignants",
+   "règlement d'évaluation des enseignants",
+   "article 21-1",
+   "règlement de récompenses et sanctions du personnel",
+   "harcèlement au travail"
+  ],
+  "a": "Il faut d'abord considérer la personne harcelée : si elle est un étudiant, il s'agit de « harcèlement en milieu scolaire », enquêté conformément aux Règles de prévention du harcèlement en milieu scolaire (校園霸凌防制準則) ; si elle est un collègue, il s'agit de « harcèlement au travail », traité conformément à la Loi sur la sécurité et la santé au travail (職業安全衛生法) et aux Règles relatives aux mesures de prévention du harcèlement au travail (職場霸凌防治措施準則). Une fois le harcèlement établi, la sanction dépend de la qualité de l'auteur :\n1. Enseignant titulaire à temps plein (de la plus grave à la moins grave) : châtiments corporels ou harcèlement d'élèves causant une atteinte grave à leur intégrité physique et mentale : licenciement et interdiction définitive de recrutement (Loi sur les enseignants (教師法), article 14, alinéa 1, point 10) ; atteinte à l'intégrité physique et mentale justifiant le licenciement : licenciement et décision d'interdiction de recrutement comme enseignant pendant une période d'un à quatre ans (article 15, alinéa 1, point 3) ; dans ces cas, la présence d'au moins les deux tiers des membres du Comité d'évaluation des enseignants et l'adoption par au moins la moitié des membres présents sont requises, et la décision est soumise à l'approbation du ministère. Lorsque les faits n'atteignent pas le licenciement mais que la suspension est nécessaire : suspension définitive de six mois à trois ans (article 18). Lorsque les faits n'atteignent pas ce degré, le Comité d'évaluation des enseignants décide, conformément à l'article 21-1 du règlement d'évaluation des enseignants, de mesures telles que, pour une période déterminée, l'interdiction d'exercer une activité extérieure ou de donner des cours à l'extérieur, de demander un congé sabbatique ou un congé payé de mise en disponibilité, l'interdiction d'avancement de traitement, la réduction ou la suppression de la prime de fin d'année.\n2. Personnel administratif : conformément au règlement de récompenses et sanctions du personnel, avertissement (en cas de violation des Règles de prévention du harcèlement en milieu scolaire), blâme en cas de récidive ou de faits graves, puis, de manière aggravée, blâme majeur ou licenciement.\n3. Personnel contractuel et ouvriers : selon les critères de récompenses et sanctions de l'article 22 du règlement de travail du personnel contractuel et de l'article 27 du règlement de travail des ouvriers, le contrat peut être résilié en cas de faits graves.\nLe niveau de sanction effectivement appliqué dépend des faits établis par l'enquête et de la décision du comité.\nFondement : Loi sur les enseignants, article 14, article 15, article 18 ; Règlement d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審辦法), article 14, article 15, article 17, article 21-1 ; Règlement de récompenses et sanctions du personnel de l'Université Soochow (東吳大學職員獎懲辦法), articles 8 à 10 ; Règles de prévention du harcèlement en milieu scolaire, articles 55 à 57\nContact : 1re section du Service du personnel : chef de section 林泓君 (poste 5048) ; récompenses et sanctions du personnel : 2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)",
+  "contact": "1re section du Service du personnel : chef de section 林泓君 (poste 5048) ; récompenses et sanctions du personnel : 2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)"
+ },
+ "E20": {
+  "q": "Si le harcèlement d'un élève par un enseignant est établi sans atteindre le degré de licenciement, que se passe-t-il ?",
+  "alts": [
+   "Que se passe-t-il en cas de harcèlement léger",
+   "Sanctions n'atteignant pas le licenciement",
+   "Quelles mesures le Comité d'évaluation des enseignants peut-il prendre",
+   "Harcèlement établi sans licenciement"
+  ],
+  "keywords": [
+   "harcèlement",
+   "sans atteindre le licenciement",
+   "article 21-1",
+   "interdiction d'activité extérieure",
+   "interdiction d'avancement",
+   "prime de fin d'année",
+   "Comité d'évaluation des enseignants"
+  ],
+  "a": "Lorsque les faits n'atteignent pas le degré de licenciement, de non-renouvellement ou de suspension, le Comité d'évaluation des enseignants, conformément principalement à l'article 21-1 du règlement d'évaluation des enseignants, apprécie la gravité de l'affaire et la situation de l'enseignant, et décide d'une ou de plusieurs des mesures suivantes :\n1. Interdiction, pour une période déterminée, d'exercer une activité extérieure ou de donner des cours à l'extérieur.\n2. Interdiction, pour une période déterminée, de demander un congé sabbatique ou un congé payé de mise en disponibilité.\n3. Interdiction, pour une période déterminée, d'avancement de traitement.\n4. Réduction ou suppression, pour une période déterminée, de la prime de fin d'année.\nCet article s'applique aux affaires dans lesquelles le comportement d'un enseignant (y compris celui qui exerce en outre une fonction administrative) enfreint les règlements applicables, est avéré après vérification et est transmis au Comité d'évaluation des enseignants ; la durée des mesures est décidée par le comité. En outre, lorsque l'enquête a établi les faits, l'année académique de la décision et celles de la période de sanction ne remplissent pas la condition de bons résultats requise pour la distinction des enseignants seniors méritants.\nFondement : Règlement d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審辦法), article 21-1, article 27-2\nContact : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)",
+  "contact": "1re section du Service du personnel : chef de section 林泓君 (poste 5048)"
+ },
+ "E21": {
+  "q": "Si le harcèlement commis par un enseignant exerçant une fonction de responsable est établi, sera-t-il relevé de cette fonction ?",
+  "alts": [
+   "Un directeur de département qui harcèle sera-t-il remplacé",
+   "Sanction d'un enseignant exerçant une fonction administrative qui harcèle",
+   "Peut-il rester responsable après l'établissement du harcèlement",
+   "La sanction d'un enseignant exerçant une fonction de responsable doit-elle être traitée séparément"
+  ],
+  "keywords": [
+   "responsable à titre complémentaire",
+   "fonction administrative",
+   "changement de statut",
+   "fin de la fonction",
+   "Comité d'évaluation des enseignants",
+   "président de l'université",
+   "statut organique",
+   "article 21-1"
+  ],
+  "a": "Il faut suivre deux voies distinctes : la sanction au titre de la qualité d'enseignant est examinée par le Comité d'évaluation des enseignants, tandis que le maintien ou non dans la fonction de responsable relève de la nomination et de la révocation aux fonctions administratives, décidées par l'autorité de recrutement (le président de l'université) ; le Comité d'évaluation des enseignants ne décide pas de la fin de la fonction.\n1. Qualité d'enseignant : examen par le Comité d'évaluation des enseignants conformément à l'article 21-1 du règlement d'évaluation des enseignants (qui inclut expressément ceux qui exercent une fonction administrative), ou conformément à la Loi sur les enseignants (教師法) lorsque les faits atteignent le degré de licenciement ou de suspension.\n2. Fonction de responsable : le responsable est un enseignant invité par le président de l'université à exercer cette fonction à titre complémentaire conformément au Statut organique ; la fin de cette fonction ou l'affectation à une autre fonction est un changement de statut, traité selon le Statut organique et la procédure de nomination à cette fonction. Pour les directeurs de département et les doyens, il existe en outre une procédure de révocation par pétition des enseignants, accord de la réunion du département ou de la faculté et approbation du président de l'université.\n3. Lorsque la personne élue à une fonction de responsable ne possède plus la qualité d'enseignant titulaire à temps plein de l'université (par exemple en cas de licenciement), elle est immédiatement relevée de cette fonction.\n4. En cas de vacance du poste de responsable, le président de l'université désigne un intérimaire et une nouvelle sélection est organisée conformément au règlement de sélection.\nLe maintien ou non dans la fonction doit être décidé par l'autorité compétente selon les faits de chaque cas.\nFondement : Règlement d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審辦法), article 21-1 ; Statut organique de l'Université Soochow (東吳大學組織規程), article 8, article 9 ; Règlement de sélection des directeurs de département de l'Université Soochow (東吳大學學系主任遴選辦法), article 12, article 15\nContact : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)",
+  "contact": "1re section du Service du personnel : chef de section 林泓君 (poste 5048)"
+ },
+ "E22": {
+  "q": "Qu'est-ce que le harcèlement en milieu scolaire ? Le harcèlement d'un enseignant par un enseignant ou d'un agent par un responsable en relève-t-il ?",
+  "alts": [
+   "Définition du harcèlement en milieu scolaire",
+   "Le harcèlement entre collègues est-il un harcèlement en milieu scolaire",
+   "Qu'est-ce que le harcèlement d'un élève par un enseignant",
+   "Définition du harcèlement"
+  ],
+  "keywords": [
+   "harcèlement en milieu scolaire",
+   "harcèlement enseignant-élève",
+   "harcèlement élève-élève",
+   "harcèlement au travail",
+   "définition",
+   "règles de prévention du harcèlement en milieu scolaire"
+  ],
+  "a": "Le harcèlement en milieu scolaire se limite au harcèlement « à l'égard d'étudiants » ; le harcèlement entre enseignants et personnel ne relève pas du harcèlement en milieu scolaire mais du harcèlement au travail.\n1. Harcèlement : fait pour une personne ou un groupe, de manière répétée, par des paroles, des écrits, des dessins, des symboles, des gestes, des communications électroniques, l'internet ou d'autres moyens, de dénigrer, d'exclure, de brimer, de harceler ou de tourner en dérision intentionnellement autrui, le plaçant dans un environnement hostile et lui causant un préjudice.\n2. Harcèlement d'un étudiant par un enseignant : harcèlement d'étudiants par des enseignants, du personnel administratif ou des ouvriers.\n3. Harcèlement entre étudiants : harcèlement entre étudiants.\n4. Les cas constituant un harcèlement sexiste sont traités conformément à la Loi sur l'égalité des genres dans l'éducation (性別平等教育法).\n5. Entre enseignants et personnel : traitement conformément aux dispositions sur le harcèlement au travail de l'article 22-1 de la Loi sur la sécurité et la santé au travail (職業安全衛生法) ; le service de l'université compétent est le Service du personnel.\nFondement : Règles de prévention du harcèlement en milieu scolaire (校園霸凌防制準則), article 4 ; Loi sur la sécurité et la santé au travail, article 22-1 ; Manuel des enseignants de l'Université Soochow (東吳大學教師手冊), partie 1, points 20 et 21\nContact : Bureau de l'instruction militaire de la Direction des affaires étudiantes (signalement du harcèlement en milieu scolaire : campus de Shuangxi, poste 5516 ; campus de Chengzhong, poste 2353) ; harcèlement au travail : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)",
+  "contact": "Bureau de l'instruction militaire de la Direction des affaires étudiantes (signalement du harcèlement en milieu scolaire : campus de Shuangxi, poste 5516 ; campus de Chengzhong, poste 2353) ; harcèlement au travail : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)"
+ },
+ "E23": {
+  "q": "Qui enquête sur le harcèlement d'un étudiant par un enseignant ? Comment le groupe d'enquête est-il composé ?",
+  "alts": [
+   "Qui enquête lorsqu'un enseignant harcèle un étudiant",
+   "Qui est le comité de prévention du harcèlement",
+   "Membres du groupe d'enquête sur le harcèlement",
+   "Enquête universitaire sur le harcèlement enseignant-étudiant"
+  ],
+  "keywords": [
+   "comité de prévention du harcèlement en milieu scolaire",
+   "groupe d'examen",
+   "groupe d'enquête",
+   "membres externes",
+   "vivier de personnes qualifiées",
+   "harcèlement enseignant-étudiant"
+  ],
+  "a": "Le comité de prévention du harcèlement en milieu scolaire de l'université reçoit les signalements et délibère, tandis que l'enquête est menée par un groupe d'enquête composé exclusivement de membres externes.\n1. Comité de prévention : onze membres, présidé par le vice-président de l'université ; le secrétariat est assuré par le Bureau de l'instruction militaire de la Direction des affaires étudiantes.\n2. Groupe d'examen : le président de l'université désigne trois membres du comité (dont un représentant des étudiants) pour décider si le signalement est recevable.\n3. Groupe d'enquête : constitué dans les sept jours ouvrables suivant la décision de recevabilité du groupe d'examen ; trois ou cinq personnes sont choisies dans le vivier du ministère de l'Éducation pour les cas de harcèlement enseignant-étudiant dans l'enseignement supérieur, toutes externes, dont au moins un expert ou universitaire en droit.\n4. La détermination des faits par l'établissement doit se fonder sur le rapport d'enquête du groupe d'enquête.\nFondement : Règlement portant création du comité de prévention du harcèlement en milieu scolaire de l'Université Soochow (東吳大學校園霸凌防制委員會設置辦法), article 3, article 4, article 5 ; Règles de prévention du harcèlement en milieu scolaire (校園霸凌防制準則), article 51, article 52\nContact : Bureau de l'instruction militaire de la Direction des affaires étudiantes (signalement du harcèlement en milieu scolaire : campus de Shuangxi, poste 5516 ; campus de Chengzhong, poste 2353)",
+  "contact": "Bureau de l'instruction militaire de la Direction des affaires étudiantes (signalement du harcèlement en milieu scolaire : campus de Shuangxi, poste 5516 ; campus de Chengzhong, poste 2353)"
+ },
+ "E24": {
+  "q": "Quels sont les délais de chaque étape, du signalement à la sanction, pour le harcèlement d'un étudiant par un enseignant ?",
+  "alts": [
+   "Combien de temps dure une enquête sur le harcèlement",
+   "En combien de temps une affaire de harcèlement est-elle clôturée",
+   "Dans quel délai transmettre au Comité d'évaluation des enseignants après la décision sur le harcèlement",
+   "Délai de recevabilité du signalement de harcèlement"
+  ],
+  "keywords": [
+   "délai",
+   "recevabilité",
+   "rapport d'enquête",
+   "deux mois",
+   "dans les dix jours",
+   "Comité d'évaluation des enseignants",
+   "traitement définitif sur le fond"
+  ],
+  "a": "Les Règles de prévention du harcèlement en milieu scolaire (校園霸凌防制準則) fixent des délais pour chaque étape :\n1. Recevabilité : le signalant est informé par écrit dans les vingt jours ouvrables suivant la réception du signalement.\n2. Constitution du groupe d'enquête : dans les sept jours ouvrables suivant la décision de recevabilité du groupe d'examen.\n3. Rapport d'enquête : achevé dans les deux mois suivant la première réunion d'enquête, avec deux prolongations possibles en cas de nécessité, chacune d'un mois au plus, et les personnes concernées en sont informées.\n4. Cas relevant de l'article 14, alinéa 1, point 10, de l'article 15, alinéa 1, point 3, ou de l'article 18 de la Loi sur les enseignants (教師法) : transmission au Comité d'évaluation des enseignants dans les dix jours suivant la décision du comité de prévention ; transmission à l'autorité compétente pour approbation dans les dix jours suivant l'adoption par le Comité d'évaluation des enseignants du licenciement ou de la suspension définitive.\n5. Autres cas : dans les deux mois suivant la décision du comité de prévention, traitement définitif sur le fond conformément aux lois et règlements, aux règles de l'établissement ou au contrat de recrutement.\nFondement : Règles de prévention du harcèlement en milieu scolaire, article 25, article 43, article 51, article 53, article 55, article 56\nContact : Bureau de l'instruction militaire de la Direction des affaires étudiantes (signalement du harcèlement en milieu scolaire : campus de Shuangxi, poste 5516 ; campus de Chengzhong, poste 2353) ; procédure du Comité d'évaluation des enseignants : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)",
+  "contact": "Bureau de l'instruction militaire de la Direction des affaires étudiantes (signalement du harcèlement en milieu scolaire : campus de Shuangxi, poste 5516 ; campus de Chengzhong, poste 2353) ; procédure du Comité d'évaluation des enseignants : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)"
+ },
+ "E25": {
+  "q": "Le personnel qui a connaissance d'un cas présumé de harcèlement en milieu scolaire doit-il obligatoirement le signaler ? Que se passe-t-il en l'absence de signalement ?",
+  "alts": [
+   "Faut-il signaler un étudiant harcelé",
+   "Délai de signalement du harcèlement",
+   "À qui signaler le harcèlement",
+   "Un harcèlement non signalé est-il sanctionné"
+  ],
+  "keywords": [
+   "signalement",
+   "vingt-quatre heures",
+   "harcèlement en milieu scolaire",
+   "Bureau de l'instruction militaire",
+   "confidentialité",
+   "sanction"
+  ],
+  "a": "Oui. Lorsque le président de l'université, les enseignants et le personnel ont connaissance d'un cas présumé de harcèlement en milieu scolaire, ils doivent le signaler immédiatement au responsable compétent de l'établissement, au plus tard dans un délai de vingt-quatre heures.\n1. Le point de signalement de l'université est le Bureau de l'instruction militaire de la Direction des affaires étudiantes.\n2. Les informations permettant d'identifier les personnes concernées, le signalant, les témoins et les personnes ayant aidé l'enquête, telles que leurs noms, doivent rester confidentielles.\n3. Le président de l'université, les enseignants, le personnel et les étudiants qui enfreignent les Règles de prévention du harcèlement en milieu scolaire (校園霸凌防制準則) sont traités, selon la gravité, conformément aux lois et règlements applicables en matière d'évaluation, de notation annuelle, de mesures disciplinaires ou de sanctions, et aux règles de l'établissement.\nFondement : Règles de prévention du harcèlement en milieu scolaire, article 17, article 69 ; Manuel des enseignants de l'Université Soochow (東吳大學教師手冊), partie 1, point 20, prévention du harcèlement en milieu scolaire\nContact : Bureau de l'instruction militaire de la Direction des affaires étudiantes (signalement du harcèlement en milieu scolaire : campus de Shuangxi, poste 5516 ; campus de Chengzhong, poste 2353)",
+  "contact": "Bureau de l'instruction militaire de la Direction des affaires étudiantes (signalement du harcèlement en milieu scolaire : campus de Shuangxi, poste 5516 ; campus de Chengzhong, poste 2353)"
+ },
+ "E26": {
+  "q": "Quels recours existent si l'enseignant reconnu auteur de harcèlement, ou l'étudiant harcelé, conteste le résultat du traitement ?",
+  "alts": [
+   "Que faire si l'on conteste la sanction pour harcèlement",
+   "Un enseignant peut-il former un recours contre la décision de harcèlement",
+   "Un étudiant conteste le traitement du harcèlement",
+   "Pétition en matière de harcèlement"
+  ],
+  "keywords": [
+   "recours",
+   "réclamation",
+   "pétition",
+   "Comité de recours et d'examen des enseignants",
+   "trente jours",
+   "traitement définitif sur le fond"
+  ],
+  "a": "Les voies de recours de l'auteur et de la personne visée diffèrent, et après avoir statué, l'établissement doit informer par écrit des voies de recours, des délais et de l'autorité compétente.\n1. Auteur enseignant titulaire à temps plein : s'il conteste les mesures de l'établissement, il peut former un recours auprès du Comité de recours et d'examen des enseignants de l'université dans les trente jours suivant le lendemain de la réception ou de la connaissance de la décision ; s'il conteste la décision sur recours, il peut former un nouveau recours auprès du ministère de l'Éducation.\n2. Personne visée (étudiant) : s'il conteste le traitement définitif sur le fond, il peut adresser une pétition à l'autorité compétente dont relève l'établissement dans les trente jours suivant le lendemain de la réception, une seule fois pour un même cas.\n3. L'établissement joint le rapport d'enquête à sa notification.\nFondement : Règles de prévention du harcèlement en milieu scolaire (校園霸凌防制準則), article 49, article 54, article 55 ; Loi sur les enseignants (教師法), article 42, article 44\nContact : Comité de recours et d'examen des enseignants, personne de contact : 楊康皓 (poste 5019)",
+  "contact": "Comité de recours et d'examen des enseignants, personne de contact : 楊康皓 (poste 5019)"
+ },
+ "E27": {
+  "q": "Que se passe-t-il si le harcèlement d'un étudiant par un agent administratif ou un ouvrier est établi ?",
+  "alts": [
+   "Un agent administratif qui harcèle un étudiant reçoit-il un blâme",
+   "Sanction d'un ouvrier qui harcèle un étudiant",
+   "Un agent administratif harcèle un étudiant",
+   "Un agent enfreint les règles de prévention du harcèlement en milieu scolaire"
+  ],
+  "keywords": [
+   "personnel administratif",
+   "ouvrier",
+   "personnel contractuel",
+   "harcèlement en milieu scolaire",
+   "avertissement",
+   "blâme",
+   "blâme majeur",
+   "licenciement",
+   "résiliation du contrat"
+  ],
+  "a": "Les règles de récompenses et sanctions propres à la qualité de l'auteur s'appliquent, et en cas de faits graves, le licenciement ou la résiliation du contrat est prononcé conformément aux textes applicables.\n1. Personnel administratif titulaire : la violation des Règles de prévention du harcèlement en milieu scolaire (校園霸凌防制準則) est un motif d'avertissement ; en cas de récidive ou de faits graves, blâme ; en cas de récidive ou de faits graves, blâme majeur ou licenciement.\n2. Personnel contractuel : selon les critères de récompenses et sanctions du règlement de travail du personnel contractuel ; en cas de violation grave du règlement de travail, le contrat peut être résilié sans préavis.\n3. Ouvriers : selon les critères de récompenses et sanctions du règlement de travail des ouvriers.\n4. Un blâme majeur ou une sanction plus lourde doit être examiné par le comité d'évaluation du personnel.\nFondement : Règlement de récompenses et sanctions du personnel de l'Université Soochow (東吳大學職員獎懲辦法), articles 8 à 10, article 12 ; Règlement de travail du personnel contractuel de l'Université Soochow (東吳大學約用人員工作規則), article 8, article 22 ; Règlement de travail des ouvriers de l'Université Soochow (東吳大學工友工作規則), article 27 ; Règles de prévention du harcèlement en milieu scolaire, article 57\nContact : 2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)",
+  "contact": "2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)"
+ },
+ "E28": {
+  "q": "Quelle procédure suivre lorsqu'un cas de harcèlement implique une discrimination de genre ou un harcèlement sexiste ?",
+  "alts": [
+   "Le harcèlement sexiste relève-t-il du harcèlement ou de l'égalité des genres",
+   "Qui traite le harcèlement sexiste",
+   "Se moquer d'un comportement jugé efféminé, de quoi s'agit-il",
+   "Attaque contre les caractéristiques de genre"
+  ],
+  "keywords": [
+   "harcèlement sexiste",
+   "Loi sur l'égalité des genres dans l'éducation",
+   "comité pour l'égalité des genres",
+   "événement de genre en milieu scolaire",
+   "harcèlement"
+  ],
+  "a": "Les faits constituant un harcèlement sexiste ne relèvent pas des Règles de prévention du harcèlement en milieu scolaire mais sont traités par le comité pour l'égalité des genres dans l'éducation conformément à la Loi sur l'égalité des genres dans l'éducation (性別平等教育法).\n1. Harcèlement sexiste : dénigrement, attaque ou menace visant les caractéristiques de genre, les traits de genre, l'orientation sexuelle ou l'identité de genre d'autrui par des paroles, des gestes ou d'autres violences, sans qu'il s'agisse de harcèlement sexuel.\n2. Lorsqu'une des parties est un étudiant, il s'agit d'un événement de genre en milieu scolaire, à signaler dans les vingt-quatre heures suivant la prise de connaissance.\n3. Le harcèlement sexuel entre enseignants et personnel est traité conformément au Règlement de l'université sur les mesures de prévention du harcèlement sexuel et le traitement des plaintes (東吳大學性騷擾防治措施及申訴處理辦法).\nFondement : Règles de prévention du harcèlement en milieu scolaire (校園霸凌防制準則), article 4 ; Loi sur l'égalité des genres dans l'éducation, article 3, article 22\nContact : Secrétariat général : 任偉榕 (poste 5023, événements de genre concernant des étudiants) ; entre membres du personnel : 2e section du Service du personnel : agent 藺以雯 (poste 5051)",
+  "contact": "Secrétariat général : 任偉榕 (poste 5023, événements de genre concernant des étudiants) ; entre membres du personnel : 2e section du Service du personnel : agent 藺以雯 (poste 5051)"
+ },
+ "E29": {
+  "q": "Qu'est-ce que le harcèlement au travail ? Un responsable qui exige des résultats ou corrige une erreur commet-il un harcèlement ?",
+  "alts": [
+   "Un responsable qui invective commet-il un harcèlement",
+   "Définition du harcèlement au travail",
+   "Être mis à l'écart par des collègues est-il du harcèlement",
+   "La direction et la supervision raisonnables sont-elles du harcèlement"
+  ],
+  "keywords": [
+   "harcèlement au travail",
+   "définition",
+   "dépassement de ce qui est nécessaire et raisonnable",
+   "Loi sur la sécurité et la santé au travail",
+   "formes"
+  ],
+  "a": "Le harcèlement au travail désigne le fait d'utiliser des liens hiérarchiques ou de pouvoir pour, « en dépassant ce qui est nécessaire et raisonnable pour le travail », adopter de manière répétée des paroles ou comportements inappropriés tels qu'offenses, menaces, mise à l'écart, isolement ou insultes, portant atteinte à la santé physique et mentale ; pour les faits graves, la répétition n'est pas nécessaire.\n1. Les directives et exigences qui restent dans les limites du nécessaire et du raisonnable pour le travail ne répondent pas à la définition.\n2. L'appréciation tient compte globalement du contexte, de la fréquence, du lieu, du motif et de l'objectif ; les formes incluent par exemple l'exclusion ou la mise à l'écart délibérée, les difficultés ou obstacles créés au travail, la dissimulation d'informations ou la fourniture d'informations inexactes, l'attribution d'objectifs de travail déraisonnables, la diffusion de rumeurs ou la divulgation de la vie privée.\n3. La qualification doit être établie au cas par cas, selon les faits, par une enquête sur la plainte.\nFondement : Loi sur la sécurité et la santé au travail (職業安全衛生法), article 22-1 ; Règles relatives aux mesures de prévention du harcèlement au travail (職場霸凌防治措施準則), article 2 ; Manuel des enseignants de l'Université Soochow (東吳大學教師手冊), partie 1, point 21\nContact : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)",
+  "contact": "2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)"
+ },
+ "E30": {
+  "q": "Quelles obligations légales l'établissement a-t-il en matière de harcèlement au travail et d'atteintes illégales sur le lieu de travail ?",
+  "alts": [
+   "Responsabilité de l'employeur dans la prévention du harcèlement au travail",
+   "L'établissement doit-il avoir un plan de prévention des atteintes illégales",
+   "Article 6, alinéa 2, de la Loi sur la sécurité et la santé au travail",
+   "L'établissement dispose-t-il d'une voie de plainte pour harcèlement au travail"
+  ],
+  "keywords": [
+   "Loi sur la sécurité et la santé au travail",
+   "plan de prévention des atteintes illégales",
+   "article 6",
+   "article 324-3",
+   "voie de plainte",
+   "règles de sanction"
+  ],
+  "a": "En tant qu'employeur, l'établissement a des obligations de prévention, de traitement des plaintes et de sanction ; l'université a adopté le « Plan de prévention des atteintes illégales subies dans l'exercice des fonctions » (執行職務遭受不法侵害預防計畫).\n1. Article 6, alinéa 2, point 3, de la Loi sur la sécurité et la santé au travail (職業安全衛生法) : prévenir les atteintes illégales physiques ou mentales subies dans l'exercice des fonctions du fait du comportement d'autrui, et établir des procédures de plainte, d'enquête et de traitement.\n2. Article 324-3 du Règlement sur les installations de sécurité et de santé au travail (職業安全衛生設施規則) : adopter des mesures telles que l'identification et l'évaluation des risques, la mise en place d'une voie de plainte et l'établissement d'une procédure d'enquête et de traitement ; un plan de prévention doit être établi à partir de cent travailleurs, avec conservation des dossiers pendant trois ans.\n3. Article 22-1 de la Loi sur la sécurité et la santé au travail : à partir de trente travailleurs, des mesures de prévention du harcèlement au travail, des règles de plainte et de sanction doivent être établies et affichées publiquement.\n4. Après avoir eu connaissance des faits, l'employeur doit prendre des mesures immédiates et efficaces et appliquer à l'auteur une sanction ou une mesure appropriée.\nFondement : Loi sur la sécurité et la santé au travail, article 6, article 22-1, article 22-2 ; Règlement sur les installations de sécurité et de santé au travail, article 324-3 ; Plan de prévention des atteintes illégales subies dans l'exercice des fonctions de l'Université Soochow (東吳大學執行職務遭受不法侵害預防計畫), point 1\nContact : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)",
+  "contact": "2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)"
+ },
+ "E31": {
+  "q": "Auprès de qui se plaindre en cas de harcèlement par un responsable ou un collègue ? Existe-t-il un délai ?",
+  "alts": [
+   "Comment déposer une plainte pour harcèlement au travail",
+   "Vers qui se tourner en cas de harcèlement par un responsable",
+   "Délai de plainte pour harcèlement au travail",
+   "Point de signalement des atteintes illégales au travail"
+  ],
+  "keywords": [
+   "harcèlement au travail",
+   "plainte",
+   "Service du personnel",
+   "délai de plainte",
+   "trois ans",
+   "un an après le départ",
+   "formulaire de signalement"
+  ],
+  "a": "À l'université, le harcèlement au travail et les atteintes illégales sur le lieu de travail sont reçus par le Service du personnel, par formulaire de signalement, courriel, téléphone, etc.\n1. Modalités : oralement, par courriel ou par écrit ; lorsque la plainte est déposée oralement ou par courriel, la personne qui la reçoit établit un procès-verbal que le plaignant confirme et signe.\n2. Délai : une plainte n'est pas recevable plus de trois ans après la fin des actes de harcèlement ; lorsque la personne visée a abusé de son pouvoir, la plainte peut être déposée dans l'année suivant la date du départ du plaignant (le délai le plus long entre cette période et les trois ans s'applique).\n3. Lorsque la personne visée est le président de l'université (responsable suprême), la plainte peut être déposée directement auprès de l'autorité compétente de la municipalité directement rattachée ou du comté (ville).\n4. L'établissement traite l'affaire de manière non publique.\nEn cas d'urgence, composez le poste 5555 sur le campus de Shuangxi ou le poste 2222 sur le campus de Chengzhong.\nFondement : Règles relatives aux mesures de prévention du harcèlement au travail (職場霸凌防治措施準則), article 8 ; Loi sur la sécurité et la santé au travail (職業安全衛生法), article 22-3 ; Plan de prévention des atteintes illégales subies dans l'exercice des fonctions de l'Université Soochow (東吳大學執行職務遭受不法侵害預防計畫), point 6 ; Manuel des enseignants de l'Université Soochow (東吳大學教師手冊), partie 1, point 21\nContact : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)",
+  "contact": "2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)"
+ },
+ "E32": {
+  "q": "Après une plainte pour harcèlement au travail, quels sont la procédure d'enquête et les délais de l'établissement ?",
+  "alts": [
+   "Combien de temps dure l'enquête sur le harcèlement au travail",
+   "Groupe d'enquête sur le harcèlement au travail",
+   "Décision sur la plainte pour harcèlement au travail",
+   "Demande de réexamen en matière de harcèlement au travail"
+  ],
+  "keywords": [
+   "recevabilité",
+   "groupe d'enquête",
+   "professionnels externes",
+   "deux mois",
+   "service de traitement des plaintes",
+   "demande de réexamen",
+   "dix jours ouvrables"
+  ],
+  "a": "Selon les Règles relatives aux mesures de prévention du harcèlement au travail (職場霸凌防治措施準則), l'université étant un employeur de cent personnes ou plus, la procédure est la suivante :\n1. Recevabilité : dans les dix jours ouvrables suivant la réception de la plainte, décision sur la recevabilité et notification écrite.\n2. Groupe d'enquête : constitué dans les quinze jours ouvrables suivant la recevabilité, d'au moins trois personnes, dont au moins la moitié de professionnels externes et au moins un tiers de personnes de chaque sexe.\n3. Rapport d'enquête : achevé dans les deux mois suivant le lendemain de la constitution du groupe, avec une prolongation possible d'un mois en cas de nécessité (la période de conciliation n'est pas comptée).\n4. Décision : le service de traitement des plaintes décide si le harcèlement est établi dans le mois suivant l'achèvement du rapport et en informe les parties par écrit dans les dix jours ouvrables.\n5. Demande de réexamen : la partie qui conteste la décision peut présenter par écrit une demande de réexamen dans les trente jours suivant le lendemain de la réception de la notification, une seule fois.\nFondement : Règles relatives aux mesures de prévention du harcèlement au travail, article 10, article 14, article 17, article 18, article 22\nContact : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)",
+  "contact": "2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)"
+ },
+ "E33": {
+  "q": "Une fois le harcèlement au travail établi, quelles sanctions l'auteur encourt-il ?",
+  "alts": [
+   "Que se passe-t-il lorsque le harcèlement par un collègue est établi",
+   "Un responsable qui harcèle un subordonné sera-t-il sanctionné",
+   "Fondement des sanctions pour harcèlement au travail",
+   "Traitement après l'établissement du harcèlement au travail"
+  ],
+  "keywords": [
+   "harcèlement au travail",
+   "sanction",
+   "gravité des faits",
+   "règlement d'évaluation des enseignants",
+   "règlement de récompenses et sanctions du personnel",
+   "Loi sur les normes du travail",
+   "résiliation du contrat"
+  ],
+  "a": "L'employeur doit appliquer à l'auteur une sanction ou une mesure appropriée selon la gravité des faits, et la sanction concrète relève des règles internes applicables à la qualité de l'auteur.\n1. Gravité des faits : appréciation du degré d'atteinte à la santé physique et mentale du plaignant, du nombre et de la fréquence des actes et des moyens employés, de la relation entre les parties et de l'attitude après les faits, ainsi que de l'impact sur l'établissement.\n2. Enseignant titulaire à temps plein : transmission au Comité d'évaluation des enseignants ; lorsque les faits n'atteignent pas le licenciement ou la suspension, mesures conformes à l'article 21-1 du Règlement d'évaluation des enseignants (東吳大學教師評審辦法) ; lorsqu'ils atteignent ce degré, examen conformément à l'article 15, alinéa 1, point 5, à l'article 18 et aux autres dispositions de la Loi sur les enseignants (教師法).\n3. Personnel administratif : qualification selon les points du Règlement de récompenses et sanctions du personnel (東吳大學職員獎懲辦法) ; par exemple, la violence ou les menaces envers un collègue peuvent entraîner un blâme majeur ou un licenciement ; le Règlement ne mentionne pas séparément le harcèlement au travail, et il faut rechercher le point correspondant selon la nature des actes.\n4. Personnel contractuel et ouvriers : récompenses et sanctions selon le règlement de travail ; l'exercice de violences ou des insultes graves envers d'autres employés permet de résilier le contrat sans préavis.\nFondement : Règles relatives aux mesures de prévention du harcèlement au travail (職場霸凌防治措施準則), article 19 ; Règlement d'évaluation des enseignants de l'Université Soochow, article 21-1 ; Règlement de récompenses et sanctions du personnel de l'Université Soochow, article 10 ; Loi sur les normes du travail (勞動基準法), article 12 ; Règlement de travail du personnel contractuel de l'Université Soochow (東吳大學約用人員工作規則), article 8\nContact : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052) ; sanctions des enseignants : 1re section du Service du personnel : chef de section 林泓君 (poste 5048) ; récompenses et sanctions du personnel : 2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)",
+  "contact": "2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052) ; sanctions des enseignants : 1re section du Service du personnel : chef de section 林泓君 (poste 5048) ; récompenses et sanctions du personnel : 2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)"
+ },
+ "E34": {
+  "q": "Que faire lorsque la personne visée par une plainte pour harcèlement au travail est le président de l'université ou un responsable de premier niveau ?",
+  "alts": [
+   "Comment se plaindre d'un harcèlement par le président de l'université",
+   "Harcèlement par le responsable suprême",
+   "Aucune personne à qui se plaindre du harcèlement d'un responsable",
+   "Harcèlement par abus de pouvoir"
+  ],
+  "keywords": [
+   "responsable suprême",
+   "président de l'université",
+   "autorité compétente",
+   "pouvoir",
+   "plainte",
+   "harcèlement au travail"
+  ],
+  "a": "Lorsque la personne visée par la plainte est le responsable suprême (le président de l'université), la plainte peut être déposée directement auprès de l'autorité compétente de la municipalité directement rattachée ou du comté (ville) ; pour les autres responsables, la plainte reste adressée à l'établissement.\n1. Délai de plainte auprès de l'autorité compétente : la plainte n'est pas recevable plus de trois ans après la fin des actes de harcèlement ; la personne en poste peut la déposer dans l'année suivant la date de son départ (le délai le plus long entre cette période et les trois ans s'applique).\n2. Les règles de plainte de l'établissement doivent mentionner cette voie.\n3. Lorsque la personne visée a abusé de son pouvoir, la plainte auprès de l'établissement peut également être déposée dans l'année suivant la date du départ.\nFondement : Loi sur la sécurité et la santé au travail (職業安全衛生法), article 22-3 ; Règles relatives aux mesures de prévention du harcèlement au travail (職場霸凌防治措施準則), article 6, article 8\nContact : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)",
+  "contact": "2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)"
+ },
+ "E35": {
+  "q": "Les insultes ou menaces de parents, d'étudiants ou de visiteurs constituent-elles des atteintes illégales sur le lieu de travail ?",
+  "alts": [
+   "Que faire si un parent d'étudiant m'invective",
+   "Un visiteur harcèle au guichet",
+   "Harcèlement du personnel par des personnes extérieures",
+   "Menaces d'un étudiant"
+  ],
+  "keywords": [
+   "atteinte illégale au travail",
+   "personne extérieure",
+   "tiers",
+   "signalement",
+   "Service du personnel",
+   "contact d'urgence"
+  ],
+  "a": "Oui. Les atteintes illégales sur le lieu de travail comprennent celles subies par un travailleur dans l'exercice de ses fonctions de la part des usagers ou d'autres tiers, de types physique, psychologique, verbal, harcèlement sexuel et harcèlement obsessionnel.\n1. Signalement : le Service du personnel est le point de contact ; le signalement peut se faire par le formulaire de signalement des atteintes illégales, par courriel ou par téléphone.\n2. Traitement : le Service du personnel peut effectuer une visite avec le personnel de médecine et de soins du travail, et le groupe de promotion de la santé du personnel constitue une cellule de traitement de l'événement.\n3. Après l'événement : des consultations psychologiques, des congés ou un aménagement flexible du contenu et des horaires de travail peuvent être organisés.\n4. En cas d'urgence, composez le poste 5555 sur le campus de Shuangxi ou le poste 2222 sur le campus de Chengzhong.\nFondement : Plan de prévention des atteintes illégales subies dans l'exercice des fonctions de l'Université Soochow (東吳大學執行職務遭受不法侵害預防計畫), points 2, 3 et 6 ; Règlement sur les installations de sécurité et de santé au travail (職業安全衛生設施規則), article 324-3 ; Manuel des enseignants de l'Université Soochow (東吳大學教師手冊), partie 1, point 21\nContact : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)",
+  "contact": "2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)"
+ },
+ "E36": {
+  "q": "Après une plainte pour harcèlement au travail, y a-t-il un risque de représailles ? Peut-on séparer les personnes pendant l'enquête ?",
+  "alts": [
+   "Une plainte pour harcèlement entraîne-t-elle des représailles",
+   "Mutation après une plainte",
+   "Séparation pendant l'enquête",
+   "Mesures de protection en matière de plainte pour harcèlement"
+  ],
+  "keywords": [
+   "traitement défavorable",
+   "représailles",
+   "séparation",
+   "aménagement du travail",
+   "mesures de protection",
+   "confidentialité"
+  ],
+  "a": "L'employeur ne peut licencier, rétrograder, réduire le salaire ou prendre toute autre mesure défavorable à l'égard d'une personne en raison d'une plainte ou de l'aide apportée à une plainte (sauf lorsqu'il est établi que les faits ont été inventés de mauvaise foi).\n1. Après réception de la plainte, l'établissement doit, en tenant compte de la volonté du plaignant, prendre des mesures telles que la séparation afin d'éviter toute récidive, et fournir ou orienter vers une aide telle que des consultations juridiques, médicales ou psychologiques selon les besoins.\n2. Lorsque l'établissement a connaissance des faits autrement que par une plainte, il peut aménager de manière appropriée le contenu ou le lieu de travail des personnes concernées.\n3. Lorsque la relation entre l'auteur et la victime s'est détériorée au point qu'ils ne peuvent plus travailler ensemble, il est souhaitable d'aménager de manière adaptée les fonctions ou le service.\n4. Les droits et la vie privée de la victime et du signalant sont tenus confidentiels pendant tout le traitement.\nFondement : Règles relatives aux mesures de prévention du harcèlement au travail (職場霸凌防治措施準則), article 7, article 20 ; Plan de prévention des atteintes illégales subies dans l'exercice des fonctions de l'Université Soochow (東吳大學執行職務遭受不法侵害預防計畫), point 6\nContact : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)",
+  "contact": "2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)"
+ },
+ "E37": {
+  "q": "Lorsque le harcèlement au travail implique aussi un harcèlement sexuel, faut-il déposer des plaintes séparées ?",
+  "alts": [
+   "Comment traiter un harcèlement accompagné de harcèlement sexuel",
+   "Harcèlement au travail et harcèlement sexuel ensemble",
+   "Procédure du harcèlement sexuel et du harcèlement",
+   "Faut-il répéter les explications pour les deux plaintes"
+  ],
+  "keywords": [
+   "harcèlement au travail",
+   "harcèlement sexuel",
+   "enquête conjointe",
+   "éviter les interrogatoires répétés",
+   "Règles de prévention du harcèlement sexuel sur le lieu de travail"
+  ],
+  "a": "L'établissement doit suivre la procédure des Règles relatives aux mesures de prévention du harcèlement au travail (職場霸凌防治措施準則) et celle des Règles relatives aux mesures de prévention du harcèlement sexuel sur le lieu de travail (工作場所性騷擾防治措施準則), et, selon la volonté du plaignant et le contenu de la plainte, enquêter et entendre conjointement sur les points concernés, afin d'éviter les interrogatoires répétés.\n1. Harcèlement au travail : le point de contact est celui du Service du personnel pour les atteintes illégales sur le lieu de travail.\n2. Harcèlement sexuel : la plainte est déposée auprès du Service du personnel conformément au Règlement de l'université sur les mesures de prévention du harcèlement sexuel et le traitement des plaintes (東吳大學性騷擾防治措施及申訴處理辦法), et traitée par le comité de traitement des plaintes pour harcèlement sexuel.\nFondement : Règles relatives aux mesures de prévention du harcèlement au travail, article 27 ; Règlement de l'université sur les mesures de prévention du harcèlement sexuel et le traitement des plaintes, article 12\nContact : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052) ; harcèlement sexuel : 2e section du Service du personnel : agent 藺以雯 (poste 5051)",
+  "contact": "2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052) ; harcèlement sexuel : 2e section du Service du personnel : agent 藺以雯 (poste 5051)"
+ },
+ "E38": {
+  "q": "Une plainte pour harcèlement ou harcèlement sexuel inventée de mauvaise foi est-elle sanctionnée ?",
+  "alts": [
+   "Que se passe-t-il en cas de fausse accusation de harcèlement",
+   "Une fausse plainte est-elle sanctionnée",
+   "Plainte de mauvaise foi",
+   "Invention de faits de harcèlement sexuel"
+  ],
+  "keywords": [
+   "invention de mauvaise foi",
+   "fausse accusation",
+   "sanction",
+   "plainte",
+   "harcèlement sexuel",
+   "harcèlement au travail"
+  ],
+  "a": "Oui. Lorsqu'il est établi qu'une plainte a été déposée sur la base de faits inventés de mauvaise foi, l'établissement peut sanctionner son auteur, qui ne bénéficie pas des protections prévues pour les plaignants.\n1. Harcèlement sexuel : les services compétents de l'université doivent appliquer une sanction ou une mesure appropriée selon la gravité des faits.\n2. Harcèlement au travail : les règles de l'établissement doivent préciser la sanction ou la mesure applicable lorsque le plaignant a inventé des faits de mauvaise foi.\n3. Le fait pour un agent administratif d'accuser faussement un collègue ou un supérieur est un motif de blâme majeur ou de licenciement.\nL'« invention de mauvaise foi » doit être établie après vérification ; le fait qu'une plainte ne soit pas retenue ne signifie pas qu'elle a été déposée de mauvaise foi.\nFondement : Règlement de l'université sur les mesures de prévention du harcèlement sexuel et le traitement des plaintes (東吳大學性騷擾防治措施及申訴處理辦法), article 24 ; Règles relatives aux mesures de prévention du harcèlement au travail (職場霸凌防治措施準則), article 6, article 20 ; Règlement de récompenses et sanctions du personnel de l'Université Soochow (東吳大學職員獎懲辦法), article 10\nContact : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)",
+  "contact": "2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)"
+ },
+ "E39": {
+  "q": "Auprès de qui se plaindre en cas de harcèlement sexuel entre collègues ?",
+  "alts": [
+   "Vers qui se tourner en cas de harcèlement sexuel par un collègue",
+   "Point de plainte pour harcèlement sexuel au travail",
+   "Comment le personnel dépose-t-il une plainte pour harcèlement sexuel",
+   "Un responsable harcèle sexuellement un subordonné",
+   "À qui s'adresser en cas de harcèlement sexuel",
+   "Que faire si je suis harcelé sexuellement",
+   "Voies de plainte pour harcèlement sexuel au travail"
+  ],
+  "keywords": [
+   "harcèlement sexuel",
+   "plainte",
+   "Service du personnel",
+   "comité de traitement des plaintes pour harcèlement sexuel",
+   "gouvernement de la ville de Taipei",
+   "enseignants et personnel"
+  ],
+  "a": "Le harcèlement sexuel entre enseignants et personnel fait l'objet d'une plainte auprès du Service du personnel et est traité par le comité de traitement des plaintes pour harcèlement sexuel de l'université.\n1. Champ d'application : harcèlement sexuel d'un membre du personnel enseignant ou administratif envers un autre membre, d'un membre du personnel envers une personne extérieure à l'université, et d'un étudiant envers une personne extérieure ; lorsqu'une des parties est un étudiant, la Loi sur l'égalité des genres dans l'éducation s'applique en outre.\n2. Modalités : oralement, par courriel ou par écrit.\n3. Auteur présumé : le président de l'université : lorsque la Loi sur l'égalité des genres dans l'emploi (性別平等工作法) s'applique, la plainte peut être déposée directement auprès du gouvernement de la ville de Taipei ; lorsque la Loi sur la prévention du harcèlement sexuel (性騷擾防治法) s'applique, elle doit être déposée auprès du gouvernement de la ville de Taipei.\n4. Le comité de traitement des plaintes est présidé par le vice-président de l'université, et le directeur du Service du personnel en est le directeur exécutif.\nFondement : Règlement de l'université sur les mesures de prévention du harcèlement sexuel et le traitement des plaintes (東吳大學性騷擾防治措施及申訴處理辦法), article 2, article 10, article 12, article 13 ; Manuel des enseignants de l'Université Soochow (東吳大學教師手冊), partie 1, point 19\nContact : 2e section du Service du personnel : agent 藺以雯 (poste 5051)",
+  "contact": "2e section du Service du personnel : agent 藺以雯 (poste 5051)"
+ },
+ "E40": {
+  "q": "Existe-t-il un délai pour déposer une plainte pour harcèlement sexuel ?",
+  "alts": [
+   "Dans quel délai déposer une plainte pour harcèlement sexuel",
+   "Peut-on se plaindre longtemps après un harcèlement sexuel",
+   "Délai de plainte pour harcèlement sexuel par abus de pouvoir",
+   "Prescription de la plainte pour harcèlement sexuel"
+  ],
+  "keywords": [
+   "délai de plainte",
+   "Loi sur la prévention du harcèlement sexuel",
+   "Loi sur l'égalité des genres dans l'emploi",
+   "harcèlement sexuel par abus de pouvoir",
+   "deux ans",
+   "trois ans"
+  ],
+  "a": "Cela dépend de la loi applicable.\n1. Loi sur la prévention du harcèlement sexuel (性騷擾防治法) : pour un harcèlement sexuel sans abus de pouvoir, la plainte doit être déposée dans les deux ans suivant la connaissance des faits et ne peut plus l'être plus de cinq ans après leur survenance ; pour un harcèlement sexuel par abus de pouvoir, dans les trois ans suivant la connaissance des faits, et pas plus de sept ans après ; la victime mineure au moment des faits peut se plaindre dans les trois ans suivant sa majorité.\n2. Loi sur l'égalité des genres dans l'emploi (性別平等工作法) (faits subis dans l'exercice des fonctions) : le règlement de l'université ne prévoit aucune limite de délai pour la plainte.\n3. Si, en application de la Loi sur l'égalité des genres dans l'emploi, la plainte est déposée directement auprès de l'autorité locale compétente, un délai s'applique : pour un harcèlement sans abus de pouvoir, deux ans à compter de la connaissance des faits et cinq ans à compter de la fin des actes ; pour un harcèlement par abus de pouvoir, trois ans et sept ans.\nFondement : Règlement de l'université sur les mesures de prévention du harcèlement sexuel et le traitement des plaintes (東吳大學性騷擾防治措施及申訴處理辦法), article 15 ; Loi sur la prévention du harcèlement sexuel, article 14 ; Loi sur l'égalité des genres dans l'emploi, article 32-1\nContact : 2e section du Service du personnel : agent 藺以雯 (poste 5051)",
+  "contact": "2e section du Service du personnel : agent 藺以雯 (poste 5051)"
+ },
+ "E41": {
+  "q": "Après une plainte pour harcèlement sexuel, comment l'établissement enquête-t-il ? Dans quel délai le résultat est-il connu ?",
+  "alts": [
+   "Procédure d'enquête sur le harcèlement sexuel",
+   "Groupe d'enquête sur le harcèlement sexuel",
+   "En combien de temps une affaire de harcèlement sexuel est-elle clôturée",
+   "Comment fonctionne le comité de traitement des plaintes pour harcèlement sexuel"
+  ],
+  "keywords": [
+   "groupe d'enquête",
+   "dans les sept jours",
+   "deux mois",
+   "comité de traitement des plaintes pour harcèlement sexuel",
+   "professionnels externes",
+   "membres féminins"
+  ],
+  "a": "Après la recevabilité par le comité de traitement des plaintes pour harcèlement sexuel de l'université, le Service du personnel soumet une note au vice-président de l'université pour constituer un groupe d'enquête.\n1. Délai de constitution : dans les sept jours suivant la recevabilité de la plainte ou la réception du transfert.\n2. Composition : en principe trois ou cinq personnes, comprenant des professionnels externes sensibilisés à l'égalité des genres, avec au moins la moitié de femmes.\n3. Délai de clôture : lorsque la Loi sur l'égalité des genres dans l'emploi s'applique, clôture dans les deux mois suivant le lendemain de la recevabilité, avec une prolongation d'un mois en cas de nécessité ; lorsque la Loi sur la prévention du harcèlement sexuel s'applique, enquête achevée dans les deux mois et transmission au gouvernement de la ville de Taipei pour la suite de l'examen.\n4. L'enquête est menée de manière non publique, et la confrontation est évitée lorsque les parties sont en situation de pouvoir inégal.\nFondement : Règlement de l'université sur les mesures de prévention du harcèlement sexuel et le traitement des plaintes (東吳大學性騷擾防治措施及申訴處理辦法), articles 18 à 20, article 22, article 23\nContact : 2e section du Service du personnel : agent 藺以雯 (poste 5051)",
+  "contact": "2e section du Service du personnel : agent 藺以雯 (poste 5051)"
+ },
+ "E42": {
+  "q": "Une fois le harcèlement sexuel au travail établi, quelle sanction l'auteur encourt-il ?",
+  "alts": [
+   "Un harcèlement sexuel établi entraîne-t-il un licenciement",
+   "Sanction d'un harcèlement sexuel établi entre collègues",
+   "Blâme pour harcèlement sexuel établi",
+   "Résiliation du contrat pour harcèlement sexuel grave"
+  ],
+  "keywords": [
+   "harcèlement sexuel établi",
+   "sanction",
+   "résiliation du contrat de travail",
+   "trente jours",
+   "blâme",
+   "règlement de récompenses et sanctions du personnel"
+  ],
+  "a": "Lorsque le comité de traitement des plaintes a établi les faits, les services compétents appliquent une sanction ou une mesure appropriée selon la gravité des faits, avec un suivi.\n1. Personnes liées par un contrat de travail (telles que le personnel contractuel et les ouvriers) : en cas de faits graves, l'établissement peut résilier le contrat de travail sans préavis dans les trente jours suivant la date à laquelle il a eu connaissance du résultat de l'enquête.\n2. Personnel contractuel et ouvriers : un harcèlement sexuel avéré après vérification est un motif de blâme.\n3. Personnel administratif titulaire : avertissement pour une violation légère des textes relatifs à l'égalité des genres, et pour les faits graves, aggravation jusqu'au licenciement ou à la résiliation du contrat conformément au règlement de récompenses et sanctions.\n4. Enseignants : examen par le Comité d'évaluation des enseignants ou le comité pour l'égalité des genres dans l'éducation conformément à la Loi sur les enseignants et aux autres dispositions.\nFondement : Règlement de l'université sur les mesures de prévention du harcèlement sexuel et le traitement des plaintes (東吳大學性騷擾防治措施及申訴處理辦法), article 22, article 24 ; Loi sur l'égalité des genres dans l'emploi (性別平等工作法), article 13-1 ; Règlement de travail du personnel contractuel de l'Université Soochow (東吳大學約用人員工作規則), article 22 ; Règlement de travail des ouvriers de l'Université Soochow (東吳大學工友工作規則), article 27 ; Règlement de récompenses et sanctions du personnel de l'Université Soochow (東吳大學職員獎懲辦法), article 8, article 10\nContact : 2e section du Service du personnel : agent 藺以雯 (poste 5051)",
+  "contact": "2e section du Service du personnel : agent 藺以雯 (poste 5051)"
+ },
+ "E43": {
+  "q": "Lorsqu'un responsable est impliqué dans un harcèlement sexuel, peut-il être suspendu ou affecté ailleurs pendant l'enquête ?",
+  "alts": [
+   "Suspension préalable d'un responsable pour harcèlement sexuel",
+   "Mutation de la personne visée par la plainte",
+   "Suspension des fonctions pendant l'enquête sur le harcèlement sexuel",
+   "Suspension en cas de harcèlement sexuel par abus de pouvoir"
+  ],
+  "keywords": [
+   "suspension des fonctions",
+   "aménagement des fonctions",
+   "position de pouvoir",
+   "faits graves",
+   "rappel de salaire",
+   "responsable d'un établissement privé"
+  ],
+  "a": "Oui. Lorsque la personne visée occupe une position de pouvoir et que les faits sont graves, ses fonctions peuvent être temporairement suspendues ou aménagées pendant l'enquête si cela est nécessaire.\n1. Lorsque le président de l'université ou un responsable de tout niveau d'un établissement privé est impliqué dans un harcèlement sexuel grave, l'autorité compétente dont relève l'établissement ou l'établissement lui-même peut suspendre ou aménager ses fonctions.\n2. Lorsque l'enquête n'a pas établi de harcèlement sexuel, le traitement de base (traitement d'ancienneté) de la période de suspension est rappelé.\n3. L'établissement doit également, en tenant compte de la volonté du plaignant, prendre des mesures de séparation, et ne peut modifier de façon défavorable les conditions de travail du plaignant.\nFondement : Loi sur l'égalité des genres dans l'emploi (性別平等工作法), article 13-1, article 32-3 ; Règlement de l'université sur les mesures de prévention du harcèlement sexuel et le traitement des plaintes (東吳大學性騷擾防治措施及申訴處理辦法), article 7\nContact : 2e section du Service du personnel : agent 藺以雯 (poste 5051)",
+  "contact": "2e section du Service du personnel : agent 藺以雯 (poste 5051)"
+ },
+ "E44": {
+  "q": "Que se passe-t-il lorsqu'un harcèlement sexuel ou sexiste d'un enseignant envers un étudiant est établi ?",
+  "alts": [
+   "Un enseignant qui harcèle sexuellement un étudiant sera-t-il licencié",
+   "Sanction des enseignants dans les événements de genre en milieu scolaire",
+   "Le comité pour l'égalité des genres reconnaît le harcèlement sexuel",
+   "Sanction du harcèlement sexuel enseignant-étudiant"
+  ],
+  "keywords": [
+   "événement de genre en milieu scolaire",
+   "comité pour l'égalité des genres",
+   "licenciement",
+   "interdiction définitive de recrutement",
+   "un à quatre ans",
+   "Loi sur l'égalité des genres dans l'éducation"
+  ],
+  "a": "Il s'agit d'un événement de genre en milieu scolaire, enquêté par le comité pour l'égalité des genres dans l'éducation, et la Loi sur les enseignants (教師法) s'applique selon la gravité des faits :\n1. Lorsque le comité pour l'égalité des genres confirme un harcèlement sexuel ou sexiste et que le licenciement avec interdiction définitive de recrutement est nécessaire : sans passer par le Comité d'évaluation des enseignants, l'établissement soumet directement le dossier à l'approbation du ministère de l'Éducation, puis licencie (Loi sur les enseignants, article 14, alinéa 1, point 5).\n2. Lorsque le licenciement est nécessaire sans qu'une interdiction définitive le soit : avec la présence d'au moins la moitié des membres du Comité d'évaluation des enseignants et l'adoption par au moins la moitié des membres présents, licenciement et décision d'interdiction de recrutement comme enseignant pendant une période d'un à quatre ans (article 15, alinéa 1, point 1).\n3. Pendant l'enquête : suspension temporaire à décider après examen par le Comité d'évaluation des enseignants de l'université dans le mois suivant la prise de connaissance des faits (article 22, alinéa 1).\n4. Lors de la sanction, l'établissement doit ordonner à l'auteur de suivre une consultation et un accompagnement psychologiques, et peut lui ordonner de présenter des excuses ou de suivre huit heures de cours sur l'égalité des genres.\nFondement : Loi sur les enseignants, article 14, article 15, article 22 ; Loi sur l'égalité des genres dans l'éducation (性別平等教育法), article 26\nContact : Secrétariat général : 任偉榕 (poste 5023, événements de genre concernant des étudiants) ; suspension et licenciement des enseignants : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)",
+  "contact": "Secrétariat général : 任偉榕 (poste 5023, événements de genre concernant des étudiants) ; suspension et licenciement des enseignants : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)"
+ },
+ "E45": {
+  "q": "Dans quel délai faut-il signaler un événement présumé de genre en milieu scolaire ? Le défaut de signalement est-il sanctionné ?",
+  "alts": [
+   "Délai de signalement d'un événement d'égalité des genres",
+   "Un étudiant dit avoir subi un harcèlement sexuel, faut-il le signaler",
+   "Signalement en vingt-quatre heures d'un événement d'égalité des genres",
+   "Quelle amende pour défaut de signalement d'un événement d'égalité des genres"
+  ],
+  "keywords": [
+   "signalement",
+   "vingt-quatre heures",
+   "événement de genre en milieu scolaire",
+   "amende",
+   "Loi sur l'égalité des genres dans l'éducation"
+  ],
+  "a": "Il faut signaler immédiatement au responsable compétent de l'établissement, et au plus tard dans les vingt-quatre heures.\n1. À l'université, le signalement est adressé au centre de sécurité du campus ou au Secrétariat général (comité pour l'égalité des genres).\n2. En l'absence de motif légitime de signalement dans les vingt-quatre heures, le président de l'université, les enseignants, le personnel administratif ou les ouvriers sont passibles d'une amende de 30 000 à 150 000 nouveaux dollars de Taïwan.\n3. Lorsqu'un enseignant, informé d'une agression sexuelle présumée en milieu scolaire, ne la signale pas et qu'elle se reproduit, il s'agit d'un motif de licenciement prévu à l'article 14 de la Loi sur les enseignants (教師法).\nFondement : Loi sur l'égalité des genres dans l'éducation (性別平等教育法), article 22, article 43 ; Loi sur les enseignants, article 14 ; Manuel des enseignants de l'Université Soochow (東吳大學教師手冊), partie 1, point 19\nContact : Secrétariat général : 任偉榕 (poste 5023, événements de genre concernant des étudiants)",
+  "contact": "Secrétariat général : 任偉榕 (poste 5023, événements de genre concernant des étudiants)"
+ },
+ "E46": {
+  "q": "Peut-on demander un réexamen lorsqu'on conteste le résultat d'une enquête sur un événement de genre en milieu scolaire ?",
+  "alts": [
+   "Contester le résultat d'une affaire d'égalité des genres",
+   "Demande de réexamen du résultat d'enquête du comité pour l'égalité des genres",
+   "Délai de la demande de réexamen en matière d'égalité des genres",
+   "Recours contre le traitement d'une affaire d'égalité des genres"
+  ],
+  "keywords": [
+   "demande de réexamen",
+   "trente jours",
+   "une seule fois",
+   "Loi sur l'égalité des genres dans l'éducation",
+   "recours"
+  ],
+  "a": "Oui. Le demandeur, la victime et l'auteur qui contestent le résultat du traitement par l'établissement peuvent présenter par écrit, avec motifs, une demande de réexamen dans les trente jours suivant le lendemain de la réception de la notification écrite, une seule fois.\n1. Lorsque l'examen de la demande révèle un vice grave de procédure d'enquête ou des faits ou preuves nouveaux, le comité pour l'égalité des genres peut être invité à enquêter de nouveau.\n2. Si la décision sur la demande de réexamen est encore contestée, un recours peut être formé conformément à la loi dans les trente jours suivant le lendemain de la réception de la notification écrite ; le recours ne peut être formé qu'une fois la décision sur la demande de réexamen rendue.\n3. L'établissement doit, dans les deux mois suivant la réception du rapport d'enquête, prononcer lui-même la sanction ou transmettre le dossier à l'autorité compétente pour qu'elle statue.\nFondement : Loi sur l'égalité des genres dans l'éducation (性別平等教育法), article 36, article 37, article 39\nContact : Secrétariat général : 任偉榕 (poste 5023, événements de genre concernant des étudiants)",
+  "contact": "Secrétariat général : 任偉榕 (poste 5023, événements de genre concernant des étudiants)"
+ },
+ "E47": {
+  "q": "Lorsqu'un enseignant conteste un licenciement, une suspension ou une autre sanction de l'établissement, quels sont le délai et la procédure de recours ?",
+  "alts": [
+   "En combien de jours un enseignant peut-il former un recours",
+   "Combien de temps faut-il pour obtenir le résultat du recours d'un enseignant",
+   "Nouveau recours d'un enseignant",
+   "Contester une décision du Comité d'évaluation des enseignants"
+  ],
+  "keywords": [
+   "Comité de recours et d'examen des enseignants",
+   "trente jours",
+   "nouveau recours",
+   "ministère de l'Éducation",
+   "trois mois",
+   "examen"
+  ],
+  "a": "L'enseignant titulaire à temps plein qui estime qu'une mesure de l'établissement le concernant est illégale ou inappropriée peut former un recours auprès du Comité de recours et d'examen des enseignants de l'université.\n1. Délai : par écrit, dans les trente jours suivant le lendemain de la réception ou de la connaissance de la mesure.\n2. Délai d'examen : dans les trois mois suivant le lendemain de la réception du mémoire de recours, avec une prolongation possible une fois de deux mois au plus en cas de nécessité.\n3. Seuil de décision : présence d'au moins la moitié des membres, et décision d'examen approuvée par au moins les deux tiers des membres présents.\n4. Contestation de la décision : nouveau recours auprès du ministère de l'Éducation dans les trente jours suivant le lendemain de la notification de la décision.\n5. Le mémoire de recours doit être accompagné du document de la mesure initiale et des preuves pertinentes.\nFondement : Loi sur les enseignants (教師法), article 42, article 44 ; Directives d'organisation et d'examen du Comité de recours et d'examen des enseignants de l'Université Soochow (東吳大學教師申訴評議委員會組織及評議要點), article 3, articles 8 à 10, article 19, article 20\nContact : Comité de recours et d'examen des enseignants, personne de contact : 楊康皓 (poste 5019)",
+  "contact": "Comité de recours et d'examen des enseignants, personne de contact : 楊康皓 (poste 5019)"
+ },
+ "E48": {
+  "q": "Comment le personnel administratif et les ouvriers peuvent-ils former un recours contre une mutation, un licenciement ou une sanction ?",
+  "alts": [
+   "Procédure de recours du personnel administratif",
+   "Délai de recours des ouvriers",
+   "Comité de recours et d'examen du personnel",
+   "Un agent conteste un blâme"
+  ],
+  "keywords": [
+   "Comité de recours et d'examen du personnel",
+   "trente jours",
+   "document officiel électronique",
+   "décision d'examen",
+   "quatre-vingt-dix jours",
+   "nouvel examen"
+  ],
+  "a": "Sont concernés le personnel administratif titulaire, les ouvriers, les assistants, une partie du personnel de projet à temps plein et les instructeurs militaires ; la procédure comporte deux étapes :\n1. Procédure préalable : engager le recours administratif par document officiel électronique dans les trente jours suivant la connaissance ou la réception de la notification.\n2. Recours : si le recours préalable n'aboutit pas ou si la décision est encore contestée, déposer un mémoire de recours auprès du Comité de recours et d'examen du personnel dans les trente jours suivant la connaissance ou la réception de la notification ; passé ce délai, le recours est irrecevable.\n3. Délais de traitement : décision sur la recevabilité dans les trente jours suivant la réception du mémoire ; décision d'examen rendue dans les quatre-vingt-dix jours suivant le lendemain de la réception du mémoire.\n4. Nouvel examen : lorsque la décision comporte une erreur manifeste dans l'application des textes ou lorsque des éléments nouveaux existent, une demande peut être présentée dans les dix jours suivant le lendemain de la réception de la décision d'examen.\n5. La décision du comité de recours ne porte pas atteinte au droit d'engager une action devant les tribunaux.\nFondement : Règlement portant création et examen du Comité de recours et d'examen du personnel de l'Université Soochow (東吳大學職工申訴評議委員會設置及評議辦法), articles 5 à 7, article 25, article 26\nContact : 2e section du Service du personnel : agent 藺以雯 (poste 5051)",
+  "contact": "2e section du Service du personnel : agent 藺以雯 (poste 5051)"
+ },
+ "E49": {
+  "q": "Comment traiter un litige du travail entre le personnel contractuel ou un ouvrier et l'établissement ?",
+  "alts": [
+   "Litige du travail du personnel contractuel",
+   "Un ouvrier est en désaccord avec l'établissement sur le salaire",
+   "Conciliation d'un litige du travail",
+   "Plainte auprès du bureau du travail"
+  ],
+  "keywords": [
+   "litige du travail",
+   "conciliation",
+   "Loi sur les normes du travail",
+   "autorité compétente",
+   "plainte",
+   "Loi sur le traitement des litiges du travail"
+  ],
+  "a": "Outre les voies de plainte internes à l'établissement, le travailleur peut aussi saisir l'autorité compétente conformément à la législation du travail.\n1. Pour les litiges du travail portant sur des droits, une conciliation, un arbitrage ou une décision peut être demandé conformément à la Loi sur le traitement des litiges du travail (勞資爭議處理法) ; la conciliation est demandée auprès de l'autorité compétente de la municipalité directement rattachée ou du comté (ville) du lieu d'exécution du travail.\n2. Pendant la conciliation, l'arbitrage ou la décision, l'employeur ne peut résilier le contrat de travail en raison du litige ni prendre d'autres mesures défavorables.\n3. Lorsqu'une violation de la Loi sur les normes du travail (勞動基準法) ou d'autres dispositions est constatée, une plainte peut être déposée auprès de l'employeur, de l'autorité compétente ou de l'organisme d'inspection, et l'employeur ne peut prendre de mesure défavorable pour ce motif.\n4. La décision du Comité de recours et d'examen du personnel de l'établissement ne porte pas atteinte au droit d'engager une action devant les tribunaux.\nFondement : Loi sur le traitement des litiges du travail, article 6, article 8, article 9 ; Loi sur les normes du travail, article 74 ; Règlement portant création et examen du Comité de recours et d'examen du personnel de l'Université Soochow (東吳大學職工申訴評議委員會設置及評議辦法), article 25\nContact : 1re section du Service du personnel : chargé de mission 盧佩君 (poste 5050)",
+  "contact": "1re section du Service du personnel : chargé de mission 盧佩君 (poste 5050)"
+ },
+ "E50": {
+  "q": "Après le dépôt d'un recours, l'exécution de la sanction initiale est-elle suspendue ?",
+  "alts": [
+   "La sanction s'exécute-t-elle pendant le recours",
+   "Un recours peut-il suspendre la sanction",
+   "Suspension de l'exécution de la mesure initiale",
+   "Ne pas retenir le salaire après le recours"
+  ],
+  "keywords": [
+   "suspension de l'exécution",
+   "recours",
+   "mesure initiale",
+   "comité de recours",
+   "recommandation"
+  ],
+  "a": "Elle n'est pas suspendue de plein droit, mais après avoir déclaré le recours recevable, le comité de recours peut recommander à l'établissement de suspendre l'exécution de la décision ou de la mesure initiale avant de rendre sa décision d'examen.\n1. Recours d'un enseignant : le Comité de recours et d'examen des enseignants de l'université peut formuler cette recommandation.\n2. Recours du personnel : le Comité de recours et d'examen du personnel de l'université peut formuler cette recommandation.\n3. La suspension de l'exécution est décidée par l'établissement selon la recommandation et la situation de chaque cas.\nFondement : Directives d'organisation et d'examen du Comité de recours et d'examen des enseignants de l'Université Soochow (東吳大學教師申訴評議委員會組織及評議要點), article 15 ; Règlement portant création et examen du Comité de recours et d'examen du personnel de l'Université Soochow (東吳大學職工申訴評議委員會設置及評議辦法), article 22\nContact : Comité de recours et d'examen des enseignants, personne de contact : 楊康皓 (poste 5019) ; personnel : 2e section du Service du personnel : agent 藺以雯 (poste 5051)",
+  "contact": "Comité de recours et d'examen des enseignants, personne de contact : 楊康皓 (poste 5019) ; personnel : 2e section du Service du personnel : agent 藺以雯 (poste 5051)"
+ },
+ "E51": {
+  "q": "Un recours d'enseignant, un recours administratif et une action en justice peuvent-ils être engagés en même temps ?",
+  "alts": [
+   "Peut-on former un recours administratif après le recours d'un enseignant",
+   "Recours et contentieux administratif",
+   "Un enseignant qui a déjà porté plainte peut-il former un recours",
+   "Contester la décision sur nouveau recours"
+  ],
+  "keywords": [
+   "recours",
+   "recours administratif",
+   "contentieux administratif",
+   "suspension de l'examen",
+   "nouveau recours"
+  ],
+  "a": "Un enseignant qui a formé un recours ou un nouveau recours conformément à la Loi sur les enseignants (教師法) ne peut plus former de recours administratif en vertu de la Loi sur les recours administratifs (訴願法).\n1. Recours administratif formé d'abord, puis recours d'enseignant : le comité de recours doit suspendre l'examen et le reprendre après le retrait du recours administratif ou lorsque la décision sur recours administratif est définitive ; lorsque la mesure initiale est un acte administratif, le recours doit être déclaré irrecevable.\n2. Lorsque le recours concerne un rapport juridique faisant l'objet d'une action en justice ou d'un litige du travail, le comité de recours peut suspendre l'examen.\n3. Lorsque la mesure initiale est un acte administratif, la décision sur nouveau recours est assimilée à une décision sur recours administratif, et en cas de contestation, un contentieux administratif peut être engagé.\nFondement : Loi sur les enseignants, article 44 ; Directives d'organisation et d'examen du Comité de recours et d'examen des enseignants de l'Université Soochow (東吳大學教師申訴評議委員會組織及評議要點), article 14\nContact : Comité de recours et d'examen des enseignants, personne de contact : 楊康皓 (poste 5019)",
+  "contact": "Comité de recours et d'examen des enseignants, personne de contact : 楊康皓 (poste 5019)"
+ },
+ "E52": {
+  "q": "Lorsque l'ouvrage présenté pour une promotion est jugé plagié ou contraire aux règles de soumission, quelles sanctions s'ajoutent au refus de la qualification ?",
+  "alts": [
+   "Un plagiat avéré pour une promotion entraîne-t-il un licenciement",
+   "Sanctions pour violation des règles de soumission",
+   "Sanction d'une fraude dans la soumission",
+   "Conséquences du plagiat d'un ouvrage"
+  ],
+  "keywords": [
+   "violation des règles de soumission",
+   "plagiat",
+   "période d'irrecevabilité",
+   "annulation de la qualification d'enseignant",
+   "mesures",
+   "licenciement"
+  ],
+  "a": "Lorsque les faits sont avérés après vérification, la qualification n'est pas accordée ; si elle l'avait été, la qualification d'enseignant à partir du grade concerné est annulée, et les demandes de qualification d'enseignant de l'intéressé ne sont pas reçues pendant une période déterminée ; le Comité d'évaluation des enseignants de l'université doit en outre décider, selon la gravité des faits, d'une ou de plusieurs des mesures suivantes :\n1. Interdiction, pour une période déterminée, d'exercer une activité extérieure ou de donner des cours à l'extérieur.\n2. Interdiction, pour une période déterminée, de demander un congé sabbatique ou un congé payé de mise en disponibilité.\n3. Interdiction, pour une période déterminée, d'avancement de traitement.\n4. Réduction ou suppression, pour une période déterminée, de la prime de fin d'année.\n5. Licenciement, non-renouvellement ou suspension conformément aux dispositions de la Loi sur les enseignants.\nLorsque la période d'irrecevabilité est de cinq ans ou plus, une lettre doit être adressée aux établissements d'enseignement supérieur, avec copie au ministère de l'Éducation.\nFondement : Règlement de l'Université Soochow sur le traitement des violations des règles de soumission de la qualification d'enseignant (東吳大學教師違反送審教師資格規定處理辦法), article 9, article 11 ; Règlement sur l'examen de la qualification des enseignants des établissements d'enseignement supérieur (專科以上學校教師資格審定辦法), article 44\nContact : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)",
+  "contact": "1re section du Service du personnel : chef de section 林泓君 (poste 5048)"
+ },
+ "E53": {
+  "q": "Quelles sont les conséquences lorsqu'un enseignant exerce une activité extérieure sans autorisation ou donne des cours extérieurs au-delà des heures permises ?",
+  "alts": [
+   "Que se passe-t-il sans demande d'activité extérieure",
+   "Cours extérieurs dépassant quatre heures",
+   "Sanction d'une activité extérieure irrégulière",
+   "Un enseignant exerce en privé une activité à l'extérieur"
+  ],
+  "keywords": [
+   "activité extérieure",
+   "cours extérieurs",
+   "contrat de recrutement",
+   "Comité d'évaluation des enseignants",
+   "article 21-1",
+   "violation du contrat de recrutement"
+  ],
+  "a": "Une activité ou des cours extérieurs exercés en méconnaissance des règles constituent une violation du contrat de recrutement ; l'établissement peut saisir le Comité d'évaluation des enseignants, et la mesure dépend de la gravité des faits.\n1. Contrat de recrutement : il est interdit d'exercer à l'extérieur un emploi à temps plein ou une fonction administrative rémunérée ; une activité extérieure doit être préalablement autorisée par écrit, et sa reconduction ou toute modification à l'expiration doit faire l'objet d'une nouvelle demande ; les cours dans un autre établissement sont limités à quatre heures et exigent un accord préalable.\n2. Faits graves : le Comité d'évaluation des enseignants peut examiner la suspension, le licenciement ou le non-renouvellement (présence d'au moins les deux tiers des membres, adoption par au moins les deux tiers des membres présents, et approbation du ministère).\n3. Lorsque les faits n'atteignent pas ce degré, le Comité d'évaluation des enseignants peut décider, conformément à l'article 21-1 du règlement d'évaluation des enseignants, que pour une période déterminée l'enseignant ne peut exercer d'activité ni donner de cours à l'extérieur, ne peut prendre de congé sabbatique, ne peut bénéficier d'un avancement de traitement, ou voit sa prime de fin d'année réduite ou supprimée.\nFondement : Contrat de recrutement des enseignants titulaires à temps plein de l'Université Soochow (東吳大學專任教師聘約), article 12, article 17 ; Loi sur les enseignants (教師法), article 16 ; Règlement d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審辦法), article 21-1\nContact : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052) ; enseignement extérieur : 1re section du Service du personnel : chargé de mission 游艷麗 (poste 5045)",
+  "contact": "2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052) ; enseignement extérieur : 1re section du Service du personnel : chargé de mission 游艷麗 (poste 5045)"
+ },
+ "E54": {
+  "q": "Que se passe-t-il si un enseignant exerce une activité ou donne des cours à l'extérieur pendant la période où il n'a pas satisfait à l'évaluation ?",
+  "alts": [
+   "Peut-on donner des cours à l'extérieur après un échec à l'évaluation",
+   "Activité extérieure pendant la période d'amélioration",
+   "Conséquences d'une activité extérieure après un échec à l'évaluation",
+   "Considéré comme un nouvel échec"
+  ],
+  "keywords": [
+   "évaluation des enseignants",
+   "période d'amélioration",
+   "activité extérieure",
+   "cours extérieurs",
+   "nouvel échec",
+   "non-renouvellement"
+  ],
+  "a": "Pendant la période d'amélioration qui suit un échec à l'évaluation, l'enseignant ne peut bénéficier d'un avancement de traitement ni exercer d'activité ou donner de cours à l'extérieur ; en cas de violation, il est considéré comme ayant de nouveau échoué.\n1. Pendant la période d'amélioration, la durée de chaque renouvellement du recrutement est d'un an.\n2. En cas de nouvel échec à la réévaluation, le recrutement n'est plus renouvelé à l'expiration de la durée, conformément aux dispositions de la Loi sur les enseignants.\nFondement : Contrat de recrutement des enseignants titulaires à temps plein de l'Université Soochow (東吳大學專任教師聘約), article 11 ; Règlement d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審辦法), article 9, article 21\nContact : 1re section du Service du personnel : agent 陳語婕 (poste 5047)",
+  "contact": "1re section du Service du personnel : agent 陳語婕 (poste 5047)"
+ },
+ "E55": {
+  "q": "Quel effet un blâme ou un blâme majeur a-t-il sur l'évaluation annuelle et l'avancement d'un agent administratif ?",
+  "alts": [
+   "Un blâme affecte-t-il la notation annuelle",
+   "Peut-on avancer après un blâme majeur",
+   "Combien de points un blâme fait-il perdre",
+   "Un avertissement empêche-t-il la mention de classe A"
+  ],
+  "keywords": [
+   "blâme",
+   "blâme majeur",
+   "évaluation",
+   "classe A",
+   "classe C",
+   "avancement",
+   "maintien du salaire initial",
+   "déduction de points"
+  ],
+  "a": "Les sanctions font perdre des points d'évaluation et influent sur la classe obtenue ; à partir du blâme majeur, la classe C est attribuée directement.\n1. Déduction de points : un avertissement fait perdre un point, un blâme trois points, un blâme majeur neuf points ; une mention élogieuse, une citation et une citation majeure ajoutent respectivement un, trois et neuf points.\n2. L'une des conditions de la classe A est de n'avoir fait l'objet d'aucune sanction pénale ou administrative ; pour la classe B, il faut n'avoir fait l'objet ni de sanction pénale ni de sanction égale ou supérieure au blâme majeur.\n3. Une personne ayant subi une sanction pénale ou un blâme majeur ou plus grave reçoit la classe C, conserve son salaire initial et doit présenter un plan d'amélioration personnelle dans le mois.\n4. Une sanction administrative peut être compensée par les récompenses de l'année d'évaluation ; au sein d'une même année d'évaluation, récompenses et sanctions peuvent se compenser, mais les dossiers sont conservés.\nFondement : Règlement d'évaluation des résultats de service du personnel de l'Université Soochow (東吳大學職工服務成績考核辦法), article 5, article 6, article 8, article 9 ; Règlement de récompenses et sanctions du personnel de l'Université Soochow (東吳大學職員獎懲辦法), article 2\nContact : 1re section du Service du personnel : chargé de mission 盧佩君 (poste 5050) ; récompenses et sanctions : 2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)",
+  "contact": "1re section du Service du personnel : chargé de mission 盧佩君 (poste 5050) ; récompenses et sanctions : 2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)"
+ },
+ "E56": {
+  "q": "Quelle procédure suit un blâme majeur ou un licenciement d'un agent administratif ?",
+  "alts": [
+   "Une réunion est-elle nécessaire pour un blâme majeur",
+   "Qu'examine le comité d'évaluation du personnel",
+   "Procédure de licenciement du personnel administratif",
+   "Qui approuve les dossiers de sanction"
+  ],
+  "keywords": [
+   "blâme majeur",
+   "licenciement",
+   "comité d'évaluation du personnel",
+   "deux tiers",
+   "approbation du président",
+   "note dans le mois"
+  ],
+  "a": "Les citations et les blâmes (ou sanctions plus légères) sont soumis à l'approbation du président de l'université par le responsable du service selon la procédure administrative ; les citations majeures et les blâmes majeurs (ou sanctions plus lourdes) doivent être examinés par le comité d'évaluation du personnel.\n1. Délai de note : sauf raison particulière, la note est établie dans le mois suivant la survenance des faits.\n2. Comité d'évaluation du personnel : la réunion exige la présence d'au moins les deux tiers de l'ensemble des membres ; les récompenses et sanctions égales ou supérieures au blâme majeur doivent être adoptées par au moins les deux tiers des membres présents, puis soumises à l'approbation du président de l'université.\n3. Les dossiers de licenciement ou de réduction d'effectifs du personnel titulaire sont également examinés par le comité d'évaluation du personnel.\n4. La personne qui conteste la décision peut former un recours conformément au règlement du comité de recours du personnel.\nFondement : Règlement de récompenses et sanctions du personnel de l'Université Soochow (東吳大學職員獎懲辦法), articles 11 à 13 ; Règlement portant création du comité d'évaluation du personnel de l'Université Soochow (東吳大學職工評審委員會設置辦法), article 2, article 5\nContact : 2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)",
+  "contact": "2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)"
+ },
+ "E57": {
+  "q": "Un agent administratif impliqué dans un événement de genre en milieu scolaire est-il suspendu pendant l'enquête ?",
+  "alts": [
+   "Suspension d'un agent dans une affaire d'égalité des genres",
+   "Un agent harcèle sexuellement un étudiant",
+   "Licenciement d'un agent pour agression sexuelle",
+   "Le comité pour l'égalité des genres ordonne la suspension d'un agent"
+  ],
+  "keywords": [
+   "événement de genre en milieu scolaire",
+   "suspension",
+   "comité pour l'égalité des genres dans l'éducation",
+   "licenciement",
+   "résiliation du contrat",
+   "rappel du traitement de base"
+  ],
+  "a": "Cela suit la décision du comité pour l'égalité des genres. Lorsqu'un agent administratif est impliqué dans un événement de genre en milieu scolaire, il doit être temporairement suspendu pendant l'enquête sur décision du comité pour l'égalité des genres dans l'éducation.\n1. Lorsque l'agent est réintégré après la disparition du motif de suspension, le traitement de base (traitement d'ancienneté) de la période de suspension lui est rappelé.\n2. Lorsque l'enquête du comité pour l'égalité des genres confirme une agression sexuelle, ou une violation grave des textes relatifs à l'égalité des genres, l'agent est licencié ou son contrat est résilié.\n3. Pour les faits légers, un avertissement est prononcé.\nFondement : Règlement de récompenses et sanctions du personnel de l'Université Soochow (東吳大學職員獎懲辦法), article 8, article 10\nContact : 2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)",
+  "contact": "2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)"
+ },
+ "E58": {
+  "q": "Dans quels cas l'établissement peut-il résilier sans préavis le contrat d'un membre du personnel contractuel ?",
+  "alts": [
+   "Le personnel contractuel peut-il être renvoyé directement",
+   "Licenciement du personnel contractuel pour faute",
+   "Résiliation du contrat sans préavis",
+   "Personnel contractuel absent trois jours"
+  ],
+  "keywords": [
+   "personnel contractuel",
+   "sans préavis",
+   "résiliation du contrat",
+   "règlement de travail",
+   "dans les trente jours",
+   "article 12 de la Loi sur les normes du travail"
+  ],
+  "a": "L'établissement peut résilier sans préavis le contrat d'un membre du personnel contractuel dans l'un des cas suivants :\n1. Fausse déclaration lors de la conclusion du contrat ayant induit l'établissement en erreur avec un risque de préjudice.\n2. Violences ou insultes graves envers un responsable, un membre de sa famille, un autre employé ou un membre de sa famille.\n3. Violation grave du contrat de travail ou du règlement de travail.\n4. Condamnation définitive à une peine d'emprisonnement ou plus grave, sans sursis ni conversion en amende.\n5. Détérioration intentionnelle de l'équipement ou des biens, ou divulgation de secrets universitaires, de recherche ou de gestion causant un préjudice à l'établissement.\n6. Absence injustifiée de trois jours consécutifs, ou de six jours au total dans un mois.\nPour une résiliation fondée sur les points 1, 2, 3, 5 et 6, elle doit intervenir dans les trente jours suivant la date à laquelle l'établissement a eu connaissance des faits.\nFondement : Règlement de travail du personnel contractuel de l'Université Soochow (東吳大學約用人員工作規則), article 8 ; Loi sur les normes du travail (勞動基準法), article 12\nContact : 2e section du Service du personnel : chargé de mission 李芳如 (poste 5046) ; litiges du travail : 1re section du Service du personnel : chargé de mission 盧佩君 (poste 5050)",
+  "contact": "2e section du Service du personnel : chargé de mission 李芳如 (poste 5046) ; litiges du travail : 1re section du Service du personnel : chargé de mission 盧佩君 (poste 5050)"
+ },
+ "E59": {
+  "q": "Quelles sanctions un ouvrier qui enfreint le règlement de travail encourt-il ? Peut-il être licencié ?",
+  "alts": [
+   "Blâme d'un ouvrier",
+   "Licenciement d'un ouvrier pour absence",
+   "Sanction d'un ouvrier pour violation du règlement",
+   "Qui approuve la sanction d'un ouvrier"
+  ],
+  "keywords": [
+   "ouvrier",
+   "récompenses et sanctions",
+   "blâme",
+   "blâme majeur",
+   "licenciement",
+   "absence",
+   "Loi sur les normes du travail"
+  ],
+  "a": "Les ouvriers sont soumis aux récompenses et sanctions du règlement de travail des ouvriers, et en cas de faits graves, le contrat peut être résilié conformément à la Loi sur les normes du travail (勞動基準法).\n1. Les sanctions comprennent l'avertissement, le blâme et le blâme majeur ; par exemple, un harcèlement sexuel avéré après vérification entraîne un blâme, et une fausse accusation ou des violences ou menaces envers un collègue ou un supérieur entraînent un blâme majeur.\n2. Les citations et les blâmes (ou sanctions plus légères) sont approuvés par le responsable du service ; le blâme majeur et au-delà exige l'adoption par au moins les deux tiers des membres présents du comité d'évaluation du personnel.\n3. En cas d'absence injustifiée de trois jours consécutifs, ou de six jours au total dans un mois, la Direction générale des affaires générales transmet le dossier au Service du personnel pour avis et le soumet au président de l'université pour procéder au licenciement.\n4. Les récompenses ou sanctions contestées peuvent faire l'objet d'un recours conformément au règlement de recours du personnel.\nFondement : Règlement de travail des ouvriers de l'Université Soochow (東吳大學工友工作規則), article 24, articles 27 à 29, article 34\nContact : 2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)",
+  "contact": "2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)"
+ },
+ "E60": {
+  "q": "Comment la prime de fin d'année est-elle calculée lorsqu'un enseignant est suspendu, licencié ou non renouvelé pour une affaire ?",
+  "alts": [
+   "Y a-t-il une prime de fin d'année pendant la suspension",
+   "Prime de fin d'année de l'année du licenciement",
+   "Prime de fin d'année en cas de suspension définitive",
+   "Prime de fin d'année et sanction d'un enseignant"
+  ],
+  "keywords": [
+   "prime de fin d'année",
+   "suspension définitive",
+   "licenciement",
+   "non-renouvellement",
+   "suppression",
+   "article 21-1"
+  ],
+  "a": "Selon l'article 21-1, alinéa 1, du Règlement d'évaluation des enseignants (東吳大學教師評審辦法) :\n1. L'enseignant frappé d'une suspension définitive pour violation de textes applicables ne reçoit pas de prime de fin d'année pour chacune des années de la période de suspension.\n2. L'enseignant frappé d'un licenciement ou d'un non-renouvellement ne reçoit pas de prime de fin d'année pour l'année de la décision.\n3. Lorsque les faits n'atteignent pas la suspension ou le licenciement, le Comité d'évaluation des enseignants peut également décider de réduire ou de supprimer la prime de fin d'année pour une période déterminée.\nFondement : Règlement d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審辦法), article 21-1\nContact : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)",
+  "contact": "1re section du Service du personnel : chef de section 林泓君 (poste 5048)"
+ },
+ "E61": {
+  "q": "Un enseignant faisant l'objet d'une enquête pour harcèlement ou autre affaire peut-il demander sa retraite ou un licenciement pour réduction d'effectifs ?",
+  "alts": [
+   "Peut-on prendre sa retraite pendant l'enquête",
+   "Un enseignant visé par une enquête demande la retraite",
+   "Réduction d'effectifs d'un enseignant impliqué dans une affaire",
+   "Harcèlement découvert après le départ"
+  ],
+  "keywords": [
+   "retraite",
+   "réduction d'effectifs",
+   "enquête en cours",
+   "accord interdit",
+   "après le départ",
+   "signalement"
+  ],
+  "a": "Non. À compter du jour où l'établissement a connaissance que l'enseignant est concerné par l'un des cas visés à l'article 14, alinéa 1, ou à l'article 15, alinéa 1, de la Loi sur les enseignants (教師法) (y compris les châtiments corporels ou le harcèlement d'élèves), il ne peut consentir à sa retraite ni à son licenciement pour réduction d'effectifs.\n1. Lorsque l'établissement apprend, après le départ de l'enseignant, que ces faits ont eu lieu pendant son service, il doit tout de même prononcer le licenciement et effectuer le signalement conformément aux dispositions.\n2. Pendant une suspension définitive, il n'est pas non plus possible de demander la retraite ni un licenciement pour réduction d'effectifs.\nFondement : Loi sur les enseignants, article 18, article 28\nContact : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)",
+  "contact": "1re section du Service du personnel : chef de section 林泓君 (poste 5048)"
+ },
+ "E62": {
+  "q": "Quels services participent au traitement des atteintes illégales sur le lieu de travail à l'établissement ?",
+  "alts": [
+   "Cellule de traitement des atteintes illégales au travail",
+   "Qui traite les événements d'atteinte illégale",
+   "Le comité de sécurité et de santé au travail traite-t-il les atteintes illégales",
+   "Rôle du Service du personnel dans les atteintes illégales"
+  ],
+  "keywords": [
+   "cellule de traitement",
+   "comité de sécurité et de santé au travail",
+   "groupe de promotion de la santé du personnel",
+   "Service du personnel",
+   "centre de santé et de consultation",
+   "centre de sécurité du campus"
+  ],
+  "a": "L'université répartit le traitement selon le Plan de prévention des atteintes illégales :\n1. Service du personnel : point de signalement, sensibilisation et formation, travaux administratifs et conservation des dossiers (conservation de trois ans).\n2. Cellule de traitement de l'événement : constituée à partir du groupe de promotion de la santé du personnel ; ses membres de droit sont le doyen des affaires étudiantes, le doyen des affaires générales et le directeur du Service du personnel ; elle comprend aussi le représentant des travailleurs au conseil employeur-salariés et le personnel de gestion de la sécurité et de la santé, et convoque selon l'événement les responsables de services, le personnel juridique, de consultation et de sécurité du campus.\n3. Centre de santé et de consultation : consultation psychologique et conseils de santé pour les victimes.\n4. Bureau de l'instruction militaire et centre de sécurité du campus : mesures de protection sur place.\n5. Les événements impliquant le genre sont transmis au comité pour l'égalité des genres dans l'éducation.\nFondement : Plan de prévention des atteintes illégales subies dans l'exercice des fonctions de l'Université Soochow (東吳大學執行職務遭受不法侵害預防計畫), points 5 et 6\nContact : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)",
+  "contact": "2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)"
+ },
+ "E63": {
+  "q": "Quelles responsabilités un responsable de service a-t-il dans la prévention du harcèlement au travail ?",
+  "alts": [
+   "Obligations d'un responsable dans la prévention du harcèlement",
+   "Liste d'auto-vérification des responsables",
+   "Un responsable doit-il suivre le cours sur les atteintes illégales",
+   "Comment un responsable évite-t-il une plainte pour harcèlement"
+  ],
+  "keywords": [
+   "responsable de service",
+   "liste d'auto-vérification",
+   "formation",
+   "mesures de protection",
+   "harcèlement au travail"
+  ],
+  "a": "Le responsable de service doit suivre la formation de prévention, effectuer l'auto-vérification au niveau des responsables et fournir à ses collaborateurs les mesures de protection nécessaires.\n1. Selon le Plan de prévention des atteintes illégales, le responsable doit remplir la « Liste d'auto-vérification des atteintes illégales subies dans l'exercice des fonctions (niveau des responsables) ».\n2. Les Règles relatives aux mesures de prévention du harcèlement au travail exigent en outre une formation des responsables de tous niveaux aux techniques de communication, à la gestion et au traitement des plaintes.\n3. La direction et la supervision du travail exercées dans des limites raisonnables ne constituent pas un harcèlement ; le harcèlement ne peut être établi que si elles dépassent ce qui est nécessaire et raisonnable pour le travail.\nFondement : Plan de prévention des atteintes illégales subies dans l'exercice des fonctions de l'Université Soochow (東吳大學執行職務遭受不法侵害預防計畫), point 5 ; Règles relatives aux mesures de prévention du harcèlement au travail (職場霸凌防治措施準則), article 6 ; Loi sur la sécurité et la santé au travail (職業安全衛生法), article 22-1\nContact : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)",
+  "contact": "2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052)"
+ },
+ "E64": {
+  "q": "Comment l'établissement traite-t-il un enseignant qui enfreint les obligations de l'article 32 de la Loi sur les enseignants ?",
+  "alts": [
+   "Que faire si un enseignant ne remplit pas ses obligations",
+   "Article 32 de la Loi sur les enseignants",
+   "Un enseignant refuse d'être professeur principal",
+   "Un enseignant divulgue des données d'étudiants"
+  ],
+  "keywords": [
+   "obligations de l'enseignant",
+   "article 32 de la Loi sur les enseignants",
+   "Comité d'évaluation des enseignants",
+   "délibération",
+   "violation du contrat de recrutement"
+  ],
+  "a": "Lorsqu'un enseignant enfreint les obligations prévues aux différents points de l'article 32, alinéa 1, de la Loi sur les enseignants (教師法), l'établissement doit les soumettre à la délibération du Comité d'évaluation des enseignants, puis les traiter conformément aux textes applicables.\n1. Ces obligations comprennent le respect du contrat de recrutement, la protection du droit des élèves à l'éducation, un enseignement adapté, l'orientation et la discipline des élèves, la formation et la recherche, la non-divulgation des données des élèves ou de leur famille, la fonction de professeur principal, etc.\n2. La violation des obligations de l'enseignant relève de l'examen préliminaire du Comité d'évaluation des enseignants du département.\n3. Selon la gravité, le résultat peut être une mesure prévue à l'article 21-1, ou, lorsque les faits atteignent la suspension, le licenciement ou le non-renouvellement, un traitement conforme à la Loi sur les enseignants.\nFondement : Loi sur les enseignants, article 32 ; Règlement portant création du Comité d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審委員會設置辦法), article 3 ; Règlement d'évaluation des enseignants de l'Université Soochow (東吳大學教師評審辦法), article 21-1\nContact : 1re section du Service du personnel : chef de section 林泓君 (poste 5048)",
+  "contact": "1re section du Service du personnel : chef de section 林泓君 (poste 5048)"
+ },
+ "E65": {
+  "q": "Le harcèlement entre agents administratifs est-il traité selon les Règles de prévention du harcèlement en milieu scolaire ?",
+  "alts": [
+   "Un agent brime un autre agent",
+   "Harcèlement entre personnels administratifs",
+   "Textes applicables au harcèlement entre collègues",
+   "Blâme d'un agent pour harcèlement d'un collègue"
+  ],
+  "keywords": [
+   "personnel administratif",
+   "collègue",
+   "harcèlement au travail",
+   "Loi sur la sécurité et la santé au travail",
+   "règlement de récompenses et sanctions du personnel"
+  ],
+  "a": "Non. Les Règles de prévention du harcèlement en milieu scolaire (校園霸凌防制準則) ne traitent que du harcèlement à l'égard d'étudiants ; le harcèlement entre agents administratifs relève du harcèlement au travail, traité conformément aux articles 22-1 à 22-3 de la Loi sur la sécurité et la santé au travail (職業安全衛生法) et aux Règles relatives aux mesures de prévention du harcèlement au travail (職場霸凌防治措施準則) ; le point de contact est le Service du personnel.\n1. Une fois le harcèlement établi, l'employeur doit appliquer à l'auteur une sanction ou une mesure appropriée selon la gravité des faits.\n2. La sanction du personnel administratif titulaire est qualifiée selon les points du Règlement de récompenses et sanctions du personnel (東吳大學職員獎懲辦法) ; par exemple, les violences ou menaces envers un collègue constituent un motif de blâme majeur ou de licenciement ; le personnel contractuel et les ouvriers relèvent de leurs règlements de travail respectifs.\n3. Le niveau de sanction doit être décidé selon les faits établis par l'enquête.\nFondement : Règles de prévention du harcèlement en milieu scolaire, article 4 ; Loi sur la sécurité et la santé au travail, article 22-1 ; Règles relatives aux mesures de prévention du harcèlement au travail, article 19 ; Règlement de récompenses et sanctions du personnel de l'Université Soochow, article 10\nContact : 2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052) ; récompenses et sanctions du personnel : 2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)",
+  "contact": "2e section du Service du personnel : chargé de mission 謝明秀 (poste 5052) ; récompenses et sanctions du personnel : 2e section du Service du personnel : chef de section 黃麗芬 (poste 5044)"
+ }
+}

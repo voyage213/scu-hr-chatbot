@@ -30,3 +30,9 @@ Write the file in several chunks if large (e.g., build it with a short Python sc
   - 霸凌 bullying / いじめ・ハラスメント / 괴롭힘; 解聘、停聘、不續聘 dismissal, suspension, non-renewal / 解聘・停聘・不續聘（解職・停職・不再任用） / 해임·정직·재임용 거부
   - 學年 academic year; 學期 semester; 民國 years: convert 115年 → 2026 (115+1911) and write "2026 (ROC 115)" the first time in an answer.
 - No em dashes, en dashes or arrows in output text (use commas or colons).
+
+## French (LANG=fr)
+- Register: formal administrative French, vouvoiement. "Basis:" → `Fondement :`; "Contact:" → `Contact :`; ext. → `poste 5041`.
+- Regulation names: French translation, then the Chinese name in parentheses the first time, e.g. « Règlement sur les congés des enseignants (東吳大學教師請假辦法), article 2 ».
+- Terms: 人事室 Service du personnel; 教評會 Comité d'évaluation des enseignants; 專任教師 enseignant titulaire à temps plein; 兼任教師 enseignant vacataire; 職員 personnel administratif; 約用人員 personnel contractuel; 計畫人員 personnel de projet; 工讀生 étudiant salarié; 留職停薪 congé sans solde; 休假（教師學術休假） congé sabbatique; 年度休假 congés annuels; 升等 promotion; 評鑑 évaluation; 超鐘點 heures d'enseignement supplémentaires; 鐘點費 rémunération horaire d'enseignement; 勞保 Assurance du travail; 健保 Assurance maladie nationale; 勞退 Pension du travail; 國科會 Conseil national de la science et de la technologie (NSTC); 性別平等工作法 Loi sur l'égalité des genres dans l'emploi; 霸凌 harcèlement; 組長 chef de section; 專員 chargé(e) de mission; 組員 agent.
+- Use French typography (space before : ; ? !). No em/en dashes.

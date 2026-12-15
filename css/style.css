@@ -352,3 +352,6 @@ html[lang="ko"] #view-chat.landing .chips::before{content:"자주 찾는 주제"
 }
 .lang button{white-space:nowrap}
 @media (max-width:860px){.tools{gap:6px}.lang{margin-right:0}.lang button{padding:5px 7px}}
+html[lang="fr"] #view-chat.landing .chips::before{content:"Thèmes fréquents";letter-spacing:1px}
+@media (max-width:860px){.voice .vt{display:none}.voice{padding:6px 9px}.tabs{overflow-x:auto;scrollbar-width:none}.tab{white-space:nowrap;flex:1 0 auto;padding:7px 8px}}
+@media (max-width:860px){.topbar{grid-template-columns:1fr;grid-template-rows:auto auto auto}.tools{grid-column:1/-1;grid-row:2;justify-self:stretch;justify-content:space-between;flex-wrap:nowrap;align-items:center}.tabs{grid-row:3}.lang button{padding:5px 8px}}

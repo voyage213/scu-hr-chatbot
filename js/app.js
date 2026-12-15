@@ -33,14 +33,20 @@
   /* ---------- 語音 ---------- */
   const V = window.HRVoice;
   V.speechLang = t('speech');
-  // 非中文版：固定台詞改用該語言文字朗讀
+  // 非中文版：固定台詞優先播放該語言的 ElevenLabs 錄音（assets/voice/<lang>/，清單見 clips.json），沒有錄音的改用文字朗讀
   if (LANG !== 'zh') {
     const MAP = { a_greet: 'ayaIntro', o_intro: 'oriIntro', a_explain: 'explain', a_found: 'foundSome', a_none: 'needStaff', a_staff: 'sayStaff', a_faq: 'sayFaq', o_search: 'searching', o_found: 'found', o_laws: 'sayLaws' };
+    let have = new Set();
+    fetch('assets/voice/clips.json', { cache: 'no-cache' }).then(r => r.json()).then(j => { have = new Set(j[LANG] || []); }).catch(() => {});
     const say0 = V.say;
-    V.say = (items, i) => say0(items.map(n => typeof n === 'string' ? { who: n[0] === 'o' ? 'ori' : 'aya', text: t(MAP[n]) } : n), i);
+    V.say = (items, i) => say0(items.map(n => typeof n !== 'string' ? n
+      : have.has(n) ? { clip: LANG + '/' + n, who: n[0] === 'o' ? 'ori' : 'aya' }
+      : { who: n[0] === 'o' ? 'ori' : 'aya', text: t(MAP[n]) }), i);
   }
   const vBtn = document.getElementById('voiceBtn');
-  function vLabel() { vBtn.textContent = V.on ? t('voice_on') : t('voice_off'); vBtn.classList.toggle('off', !V.on); }
+  // 手機上只顯示圖示，文字放在 .vt 裡
+  const iconLabel = (b, str) => { const ic = Array.from(str)[0]; const sp = document.createElement('span'); sp.className = 'vt'; sp.textContent = str.slice(ic.length); b.replaceChildren(ic, sp); b.title = str.slice(ic.length).trim(); };
+  function vLabel() { iconLabel(vBtn, V.on ? t('voice_on') : t('voice_off')); vBtn.classList.toggle('off', !V.on); }
   V.onStart = (who) => { (who === 'ori' ? ori : aya).classList.add('speaking'); };
   V.onEnd = (who) => { (who === 'ori' ? ori : aya).classList.remove('speaking'); };
   vBtn.addEventListener('click', (e) => { e.stopPropagation(); V.unlocked = true; vLabel(V.toggle()); if (V.on) V.say(['a_greet'], true); });
@@ -313,7 +319,7 @@
       btn.hidden = false;
       const bgm = new Audio(SRC); bgm.loop = true; bgm.volume = VOL; bgm.preload = 'none';
       let on = localStorage.getItem('hrMusic') === 'on';
-      const label = () => { btn.textContent = on ? t('music_on') : t('music_off'); btn.classList.toggle('off', !on); };
+      const label = () => { iconLabel(btn, on ? t('music_on') : t('music_off')); btn.classList.toggle('off', !on); };
       const fade = (to) => { const st = bgm.volume, t0 = performance.now(); (function f(t) { const k = Math.min(1, (t - t0) / 600); bgm.volume = st + (to - st) * k; if (k < 1) requestAnimationFrame(f); })(t0); };
       const play = () => { if (on) bgm.play().catch(() => {}); };
       label();

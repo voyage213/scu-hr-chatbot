@@ -2,7 +2,7 @@
  * 頁首與分頁一律中文＋另一語對照（中文版對照英文）；內容區依所選語言顯示。 */
 (function () {
   'use strict';
-  const LANGS = ['zh', 'en', 'ja', 'ko'];
+  const LANGS = ['zh', 'en', 'ja', 'ko', 'fr'];
   const url = new URLSearchParams(location.search).get('lang');
   let lang = LANGS.includes(url) ? url : (localStorage.getItem('hrLang') || 'zh');
   if (!LANGS.includes(lang)) lang = 'zh';
@@ -144,6 +144,40 @@
       official: (d) => '(인사실 웹사이트 Q&A, 게시일 ' + d + ')', ext: '내선 ',
       welcome: (n) => '안녕하세요, 동오대학교 인사실 Aya입니다. 만나서 반갑습니다.\n본교 인사 관련 규정 ' + n + '건, 교원 핸드북, 인사실 자주 묻는 질문을 바탕으로 휴가, 임용·승진, 교원평가, 급여·강의시수, 보험·퇴직, 프로젝트 인력·근로장학생 등의 질문에 답해 드립니다.\n질문을 입력하시거나 아래 주제를 눌러 주세요.',
       loadFail: '데이터를 불러오지 못했습니다. 페이지를 새로 고쳐 주세요.', lawsNote: '규정 이름은 참고 번역이며, 전문은 중국어로만 제공됩니다.'
+    },
+    fr: {
+      htmlLang: 'fr', speech: 'fr-FR',
+      brand_t: 'Service du personnel, Université Soochow', brand_s: 'Assistance RH Aya & Ori',
+      tab_chat: 'Poser une question', tab_faq: 'FAQ', tab_laws: 'Règlements', tab_staff: 'Contacts',
+      music_on: '🎵 Musique activée', music_off: '🎵 Musique coupée', voice_on: '🔊 Voix activée', voice_off: '🔇 Voix coupée',
+      credit: 'Crédits photo', aya_role: 'Chargée de mission RH', ori_role: 'Assistant réglementaire',
+      eyebrow: 'Service du personnel, Université Soochow　Assistance en ligne', h1: 'Bonjour ! Quelle question RH souhaitez-vous poser à Aya ?',
+      lede: 'Congés, recrutement et promotion, évaluation des enseignants, rémunération et heures d\'enseignement, assurances et retraite, personnel de projet et étudiants salariés.<br>Les réponses suivent les règlements en vigueur de l\'université et citent les articles sources.',
+      ph: 'Saisissez votre question', ph_rec: 'Dites votre question…', send: 'Envoyer', mic: 'Poser une question à voix haute', mic_stop: 'Arrêter l\'enregistrement', mic_tip: 'Cliquez pour parler, puis cliquez de nouveau pour terminer',
+      disclaimer: 'Les réponses sont générées automatiquement à partir des règlements publics et de la FAQ du Service du personnel, traduits du chinois, à titre indicatif. Les textes chinois et l\'avis du Service du personnel font foi. Mise à jour : ',
+      faq_search: 'Rechercher dans la FAQ, p. ex. congé de mariage, promotion, rémunération horaire', law_search: 'Rechercher un règlement ou un article (en chinois)',
+      staff_intro: 'Le Service du personnel se trouve sur le campus de Waishuangxi. Bureau du directeur : poste 5041 ; standard : +886-2-2881-9471.',
+      you: 'Vous', aya_who: 'Aya | Chargée de mission RH', ori_who: 'Ori | Assistant réglementaire', spk: 'Lire à voix haute', spk_stop: 'Arrêter la lecture',
+      ayaIntro: 'Bonjour ! Je suis Aya, chargée de mission au Service du personnel de l\'Université Soochow. Posez-moi toutes vos questions sur le personnel.', oriIntro: 'Moi, c\'est Ori. Je retrouve les articles des règlements pour vous !',
+      ayaHello: 'Bonjour ! Je suis Aya, du Service du personnel. Posez-moi vos questions RH.', ayaBubble: 'Bonjour, je suis Aya, du Service du personnel. Posez-moi vos questions RH.',
+      searching: 'Je consulte les règlements…', llm: 'Voici une synthèse fondée sur les articles pertinents.', explain: 'Je vous explique !', foundSome: 'J\'ai trouvé quelques règles pertinentes.',
+      needStaff: 'Pour cette question, j\'ai besoin de l\'aide d\'un collègue…', found: 'Trouvé !',
+      artsIntro: 'Voici les articles des règlements en vigueur les plus pertinents pour votre question (texte original en chinois). Si votre situation présente des particularités (ancienneté, statut, calcul des délais), veuillez vérifier auprès de l\'agent compétent.',
+      none: (p, e) => 'Désolée, je n\'ai pas trouvé de règle claire pour cette question dans les règlements et la FAQ dont je dispose. Pour éviter toute information inexacte, reformulez votre question (par exemple votre statut et l\'objet : « personnel administratif congé de mariage jours ») ou contactez directement le Service du personnel : standard ' + p + ', bureau du directeur poste ' + e + '. Consultez « Contacts » ci-dessus pour l\'agent responsable de chaque dossier.',
+      office: (e) => 'Service du personnel (poste ' + e + ')', contact: 'Contact : ', related: 'Vous pourriez aussi demander :',
+      citeQa: 'Voici les articles. Cliquez pour lire le texte intégral (en chinois) !', citeArts: 'Texte intégral ici (en chinois) :', citeLlm: 'Articles de référence :', artsZhNote: '',
+      micNo: 'Ce navigateur ne prend pas en charge la saisie vocale. Utilisez Chrome, Edge ou Safari, ou saisissez votre question.', micListen: 'Allez-y, je vous écoute !',
+      micDenied: 'Veuillez autoriser l\'accès au micro pour poser une question à voix haute.', micNoSpeech: 'Je n\'ai rien entendu. Cliquez de nouveau sur le micro.',
+      unit: 'Service : ', updated: 'Dernière modification : ', openOrig: 'Ouvrir le texte officiel', credTitle: 'Crédits des photos du campus',
+      credMeta: 'Photos issues de Wikimedia Commons, utilisées selon leur licence d\'origine (non modifiées, seulement redimensionnées).',
+      credLine: (n, a, l) => n + ' : ' + a + ', ' + l + ', ', credFile: 'fichier source',
+      credNames: { P01: 'Vue panoramique du campus de Waishuangxi', P02: 'Campus de Waishuangxi depuis la route Zhishan', P07: 'Bâtiment polyvalent', P08: 'Entrée du campus de Waishuangxi', P09: 'Entrée du campus du centre-ville', P13: 'Bâtiment Chu-Chiu' },
+      sayLaws: 'Tous les règlements sont ici. Vous pouvez aussi chercher dans les articles !', sayFaq: 'Les questions les plus fréquentes sont rassemblées ici !', sayStaff: 'Adressez-vous à la bonne personne selon le dossier, c\'est le plus rapide !',
+      cats: { A: 'Recrutement, promotion, évaluation', B: 'Congés, présence, congé sans solde', C: 'Rémunération, heures d\'enseignement, avantages, assurances, retraite', D: 'Personnel administratif, de projet, étudiants salariés', E: 'Nominations, recours, harcèlement, récompenses et sanctions', F: 'Avis du Service du personnel' },
+      all: 'Tout', askBtn: 'Demander à Aya de l\'expliquer ›', faqEmpty: 'Aucune question correspondante. Posez directement votre question dans « Poser une question ».',
+      official: (d) => '(FAQ du site du Service du personnel, publiée le ' + d + ')', ext: 'poste ',
+      welcome: (n) => 'Bonjour, je suis Aya, du Service du personnel de l\'Université Soochow. Je suis ravie de vous aider.\nJe connais les ' + n + ' règlements RH de l\'université, le Guide des enseignants et la FAQ du Service du personnel, et je peux répondre à vos questions sur les congés, le recrutement et la promotion, l\'évaluation des enseignants, la rémunération et les heures d\'enseignement, les assurances et la retraite, le personnel de projet et les étudiants salariés.\nSaisissez votre question ou choisissez un thème ci-dessous.',
+      loadFail: 'Échec du chargement des données. Veuillez recharger la page.', lawsNote: 'Les intitulés des règlements sont traduits à titre indicatif ; les textes intégraux sont disponibles en chinois uniquement.'
     }
   };
   // 頁首對照語：中文版對照英文，其他語言對照該語言

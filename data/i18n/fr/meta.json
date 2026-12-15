@@ -1,0 +1,253 @@
+{
+ "laws": {
+  "L1": "Règlement d'évaluation des enseignants",
+  "L2": "Règlement sur le recrutement de professionnels techniciens pour enseigner",
+  "L3": "Règlement sur la demande de mise en disponibilité des enseignants pour enseigner, mener des recherches ou poursuivre des études",
+  "L4": "Règlement sur le congé sans solde du personnel enseignant, administratif et ouvrier",
+  "L5": "Règlement sur le congé sabbatique des enseignants",
+  "L6": "Règlement sur l'exercice d'une fonction publique par les enseignants",
+  "L7": "Règlement de sélection des doyens",
+  "L8": "Règlement de sélection des directeurs de département",
+  "L9": "Directives d'examen des promotions des enseignants",
+  "L10": "Règlement sur le recrutement des professeurs invités",
+  "L11": "Directives relatives à l'accueil des chercheurs invités",
+  "L12": "Règlement sur le recrutement du personnel administratif",
+  "L13": "Contrat de recrutement des enseignants titulaires à temps plein",
+  "L14": "Règlement sur la retraite, la pension et le licenciement pour réduction d'effectifs du personnel enseignant et ouvrier",
+  "L15": "Contrat de recrutement du personnel administratif",
+  "L16": "Contrat de recrutement des assistants",
+  "L17": "Règlement sur le classement salarial du personnel enseignant, administratif et ouvrier",
+  "L18": "Règlement sur les heures d'enseignement et le calcul de la rémunération horaire des enseignants",
+  "L19": "Règlement sur la formation en cours d'emploi du personnel administratif",
+  "L20": "Règlement sur les avantages sociaux du personnel enseignant, administratif et ouvrier",
+  "L21": "Règlement sur les congés des enseignants titulaires à temps plein",
+  "L22": "Règlement sur les congés du personnel administratif",
+  "L23": "Règles sur les missions à l'étranger du personnel enseignant et administratif",
+  "L24": "Barème des indemnités de mission, d'heures supplémentaires et de permanence du personnel enseignant et administratif",
+  "L25": "Règlement d'évaluation des résultats de service du personnel administratif et ouvrier",
+  "L26": "Règlement de récompenses et sanctions du personnel administratif",
+  "L27": "Règlement sur l'aide aux obsèques du personnel enseignant, administratif et ouvrier",
+  "L28": "Règlement de sélection des anciens élèves distingués",
+  "L29": "Règlement sur les récompenses de l'enseignement des enseignants",
+  "L30": "Règlement sur les récompenses pour les études à l'université du personnel enseignant et ouvrier et de leurs enfants",
+  "L31": "Règlement sur la transmission des dossiers administratifs",
+  "L32": "Règlement de travail des ouvriers",
+  "L33": "Règlement sur le recrutement des assistants",
+  "L34": "Règlement d'évaluation des performances des enseignants",
+  "L35": "Directives d'évaluation de l'enseignement",
+  "L36": "Règlement portant création du comité de réexamen des enseignants des cours communs",
+  "L37": "Règlement sur les récompenses du personnel ayant rendu des services remarquables",
+  "L38": "Règlement portant création du comité de contrôle du fonds de réserve de retraite des travailleurs",
+  "L39": "Règlement sur la prime de fin d'année du personnel enseignant, administratif et ouvrier",
+  "L40": "Règlement sur les récompenses de l'enseignement et des talents particulièrement remarquables",
+  "L41": "Directives relatives aux mutations du personnel administratif",
+  "L42": "Règlement sur le recrutement des professeurs émérites",
+  "L43": "Règlement sur le recrutement des enseignants sous contrat de projet",
+  "L44": "Règlement sur le traitement des violations, par les enseignants, des règles de soumission de la qualification",
+  "L45": "Règlement sur l'engagement contractuel du personnel de projet",
+  "L46": "Directives de gestion de l'emploi des étudiants salariés et des assistants étudiants",
+  "L47": "Règlement de travail du personnel contractuel",
+  "L48": "Directives sur la protection des droits d'apprentissage et de travail des assistants étudiants à temps partiel",
+  "L49": "Règlement sur les contributions supplémentaires à l'épargne de retraite, pension, départ et licenciement du personnel enseignant et administratif",
+  "L50": "Règlement sur la formation du personnel administratif",
+  "L51": "Règlement sur les congés des enseignants à temps partiel",
+  "L52": "Règlement sur la rémunération flexible des enseignants à hautes performances",
+  "L53": "Règlement portant création des chaires de professeurs distingués",
+  "L54": "Contrat de recrutement des enseignants à temps partiel",
+  "L55": "Directives sur les récompenses et aides pour améliorer les compétences en langues étrangères du personnel administratif",
+  "L56": "Règlement sur le recrutement des artistes et écrivains en résidence",
+  "L57": "Normes d'effectifs du personnel enseignant, administratif et ouvrier titulaire à temps plein",
+  "L58": "Principes de remplacement en cas de congé des représentants aux réunions et des membres de comités",
+  "L59": "Barème des indemnités de fonction des responsables",
+  "HB": "Manuel des enseignants 2026 (année académique 115 ROC)",
+  "P_faq_1322": "Questions fréquentes : mise en disponibilité, congé sabbatique et évaluation des enseignants",
+  "P_faq_1323": "Questions fréquentes : recrutement du personnel enseignant et administratif et données du personnel",
+  "P_faq_1324": "Questions fréquentes : présence du personnel administratif",
+  "P_faq_1325": "Questions fréquentes : désignation des membres de comités, présence aux réunions et décisions",
+  "P_faq_1328": "Questions fréquentes : congés des enseignants, retraite, assurance de groupe, traitement et rémunération horaire",
+  "P_faq_1329": "Questions fréquentes : assurance des agents publics, Assurance du travail, Assurance maladie nationale",
+  "P_faq_1330": "Questions fréquentes : personnel de projet",
+  "P_web_page_10955": "Éléments et explications de l'examen médical",
+  "P_web_page_11127": "Informations de personnel pour les assistants à temps plein nouvellement recrutés",
+  "P_web_page_11132": "Informations de personnel pour le personnel de projet nouvellement recruté",
+  "P_web_page_1310": "Avantages sociaux",
+  "P_web_page_1313": "Assurance de groupe",
+  "P_web_page_13391": "Rubrique Pension du travail",
+  "P_web_page_1343": "Informations de personnel pour les enseignants titulaires à temps plein nouvellement recrutés",
+  "P_web_page_1344": "Informations de personnel pour les enseignants à temps partiel nouvellement recrutés",
+  "P_web_page_1355": "Explications sur le recrutement des enseignants",
+  "P_web_page_1356": "Explications sur le recrutement urgent d'enseignants à temps partiel",
+  "P_web_page_1359": "Explications sur la demande du certificat d'enseignant",
+  "P_web_page_1360": "Explications sur la demande de permis d'emploi",
+  "P_web_page_1361": "Explications sur la demande de congé sabbatique des enseignants",
+  "P_web_page_1362": "Explications sur la demande de promotion des enseignants",
+  "P_web_page_1363": "Demande de prolongation de service d'un professeur par le département",
+  "P_web_page_7471": "Rubrique Fonds de retraite et de pension",
+  "N1": "Loi sur les enseignants",
+  "N2": "Règles de prévention du harcèlement en milieu scolaire",
+  "N3": "Loi sur la sécurité et la santé au travail",
+  "N4": "Règlement sur les installations de sécurité et de santé au travail",
+  "N5": "Loi sur l'égalité des genres dans l'emploi",
+  "N6": "Règles relatives aux mesures de prévention du harcèlement sexuel sur le lieu de travail",
+  "N7": "Loi sur la prévention du harcèlement sexuel",
+  "N8": "Loi sur l'égalité des genres dans l'éducation",
+  "N9": "Règles de prévention et de traitement des événements de genre en milieu scolaire",
+  "N10": "Règlement sur l'examen de la qualification des enseignants des établissements d'enseignement supérieur",
+  "N11": "Loi sur les normes du travail",
+  "N12": "Règles d'organisation et d'examen des comités de recours des enseignants",
+  "N13": "Loi sur le traitement des litiges du travail",
+  "N14": "Statut organique de l'Université Soochow",
+  "N15": "Règlement portant création du Comité d'évaluation des enseignants",
+  "N16": "Directives d'organisation et d'examen du Comité de recours et d'examen des enseignants",
+  "N17": "Règlement portant création et examen du Comité de recours et d'examen du personnel",
+  "N18": "Règlement portant création du comité d'évaluation du personnel",
+  "N19": "Règlement sur les mesures de prévention du harcèlement sexuel et le traitement des plaintes",
+  "N20": "Règlement portant création du comité de prévention du harcèlement en milieu scolaire",
+  "N21": "Plan de prévention des atteintes illégales subies dans l'exercice des fonctions",
+  "N22": "Règles relatives aux mesures de prévention du harcèlement au travail"
+ },
+ "staff": [
+  {
+   "title": "Chef de la 1re section",
+   "duties": [
+    "Coordination de l'ensemble des travaux de la section",
+    "Promotion des enseignants",
+    "Suspension, licenciement et non-renouvellement des enseignants",
+    "Règlements d'organisation de la section",
+    "Effectifs établis",
+    "Recrutement du président et des vice-présidents de l'université",
+    "Révision des règlements du Comité d'évaluation des enseignants de l'université",
+    "Autres questions confiées"
+   ]
+  },
+  {
+   "title": "Agent",
+   "duties": [
+    "Recrutement des enseignants (y compris la vérification des diplômes et les permis d'emploi pour étrangers), classement salarial, mise en disponibilité, tenue des données de personnel et attestations de service pour la Faculté des lettres, la Faculté des langues étrangères, la Faculté des sciences, le Bureau de l'éducation physique et le Centre d'enseignement général",
+    "Recrutement des enseignants exerçant en outre une fonction d'enseignement ou de responsable administratif",
+    "Congé sabbatique des enseignants",
+    "Évaluation des enseignants",
+    "Prolongation de service des enseignants (y compris les prolongations décidées par le conseil d'administration)",
+    "Point de contact pour les statistiques du personnel enseignant et ouvrier (y compris la saisie dans la base de l'université, les statistiques d'effectifs, le contrôle du volume total, l'amélioration du corps enseignant, la situation des recrutements d'étrangers, la mise en disponibilité et l'avancement de traitement)",
+    "Avancement de traitement des enseignants, calcul de la prime de fin d'année et point de contact pour l'examen des dossiers de classement salarial de l'université",
+    "Autres travaux : aides et subventions du ministère de l'Éducation, enquête sur les enseignants à temps partiel ayant un emploi principal, etc.",
+    "Autres questions confiées"
+   ]
+  },
+  {
+   "title": "Chargé de mission",
+   "duties": [
+    "Recrutement des enseignants (y compris la vérification des diplômes et les permis d'emploi pour étrangers), classement salarial, mise en disponibilité, tenue des données de personnel et attestations de service pour la Faculté de droit, la Faculté de commerce et la Faculté des mégadonnées",
+    "Recrutement des professeurs distingués",
+    "Comité d'évaluation des enseignants et comité d'examen des chaires",
+    "Récompenses du ministère de l'Éducation pour les enseignants seniors méritants, rémunération flexible des enseignants",
+    "Examen de la qualification des enseignants",
+    "Annuaire du personnel enseignant et ouvrier",
+    "Point de contact pour les données de visites diverses, le plan de développement de l'université, le programme d'approfondissement de l'enseignement supérieur, le contrôle interne, la responsabilité hiérarchisée, les rapports annuels, les rapports sur l'égalité des genres, etc.",
+    "Autres travaux : programme Yushan du ministère de l'Éducation, professeurs titulaires de chaire, enseignants sous contrat de projet, contrats de recrutement en chinois et en anglais des enseignants à temps plein et à temps partiel, cérémonies de passation, représentant du Service du personnel dans le groupe des secrétaires des unités de premier niveau, etc.",
+    "Autres questions confiées"
+   ]
+  },
+  {
+   "title": "Chargé de mission",
+   "duties": [
+    "Recrutement du personnel administratif et ouvrier, classement salarial, mise en disponibilité, tenue des données de personnel, attestations de service, litiges du travail",
+    "Mutations et promotions du personnel administratif",
+    "Gestion de la présence du personnel administratif et ouvrier",
+    "Évaluation des résultats de service du personnel administratif et ouvrier",
+    "Récompenses et aides pour le personnel administratif ayant réussi les tests de langues étrangères",
+    "Fabrication des sceaux du personnel enseignant, administratif et ouvrier",
+    "Conseil employeur-salariés",
+    "Autres travaux : confirmation des cours donnés à l'université par le personnel administratif, noms anglais des unités et des intitulés de poste, fiches d'exécution des tâches, gestionnaire des biens de la 1re section, gestion de la boîte aux lettres du Service du personnel, etc.",
+    "Autres questions confiées"
+   ]
+  },
+  {
+   "title": "Chargé de mission",
+   "duties": [
+    "Recrutement du personnel de projet à temps plein, classement salarial, tenue des données de personnel, attestations de service, cartes de service",
+    "Recrutement des assistants, classement salarial, mise en disponibilité, tenue des données de personnel, attestations de service, cartes de service",
+    "Contrôle des indemnités d'heures supplémentaires, de déplacement et de permanence du personnel enseignant, administratif et ouvrier",
+    "Sollicitation et approbation des cours supplémentaires donnés par les enseignants",
+    "Réduction des frais de scolarité du personnel enseignant et ouvrier et de leurs enfants",
+    "Tests de compétence administrative du personnel administratif (y compris la rédaction de documents officiels)",
+    "Comité d'évaluation du personnel",
+    "Bulletin du Service du personnel (y compris les annonces de mouvements)",
+    "Manuel des enseignants et manuel du personnel enseignant et administratif nouvellement recruté",
+    "Autres travaux : point de contact centralisé pour les consultations sur les antécédents d'infractions sexuelles et l'inaptitude, compilation de l'histoire de l'université pour la 1re section, protection des données personnelles, cartes de service du personnel enseignant, administratif et ouvrier, maintenance de la page web du Service du personnel, salles d'allaitement, adhésion entreprise au Taiwan High Speed Rail, etc.",
+    "Autres questions confiées"
+   ]
+  },
+  {
+   "title": "Chef de la 2e section",
+   "duties": [
+    "Coordination de l'ensemble des travaux de la section",
+    "Récompenses et sanctions du personnel administratif",
+    "Déclaration du nombre d'employés handicapés et autochtones",
+    "Désignation des membres du personnel ayant rendu des services remarquables",
+    "Gestion des frais de bureau",
+    "Autres questions confiées"
+   ]
+  },
+  {
+   "title": "Chargé de mission",
+   "duties": [
+    "Rémunération horaire des enseignants, indemnité pour grandes classes, indemnité de correction",
+    "Rémunération horaire des conseillers, entraîneurs et enseignants du Centre de chinois à temps partiel",
+    "Assurance du travail, Assurance maladie nationale et Pension du travail du personnel hors effectifs établis",
+    "Congés des enseignants titulaires à temps plein et à temps partiel",
+    "Pension du travail des enseignants à temps partiel sans emploi principal, subventionnée par le ministère de l'Éducation",
+    "Autres questions confiées"
+   ]
+  },
+  {
+   "title": "Chargé de mission",
+   "duties": [
+    "Contribution au fonds de retraite et de pension du personnel enseignant et administratif des effectifs établis et demande des prestations de départ",
+    "Cotisation complémentaire de l'Assurance maladie",
+    "Affaires des divers comités (y compris l'élection des représentants du personnel enseignant et administratif et les lettres de désignation)",
+    "Travaux de sécurité et de santé au travail du personnel enseignant, administratif et ouvrier (y compris les examens de santé et les aides)",
+    "Point de contact pour les atteintes illégales sur le lieu de travail",
+    "Activités extérieures des enseignants",
+    "Autres questions confiées"
+   ]
+  },
+  {
+   "title": "Chargé de mission",
+   "duties": [
+    "Traitements du personnel enseignant, administratif et ouvrier",
+    "Engagement contractuel du personnel de projet à temps partiel et frais de personnel des projets",
+    "Assurance des agents publics et Assurance maladie du personnel enseignant et administratif des effectifs établis",
+    "Assurance de groupe du ministère de l'Éducation pour les assistants à temps partiel en apprentissage",
+    "Point de contact pour la clôture des projets",
+    "Gestion des étudiants salariés du Service du personnel",
+    "Autres questions confiées"
+   ]
+  },
+  {
+   "title": "Agent",
+   "duties": [
+    "Rémunération des étudiants salariés",
+    "Assurance du travail et Pension du travail des étudiants salariés et des assistants étudiants",
+    "Affiliation des assistants d'enseignement subventionnés par le ministère de l'Éducation",
+    "Formation du personnel enseignant, administratif et ouvrier (y compris le forum Savoir et Action)",
+    "Point de contact pour l'égalité des genres sur le lieu de travail",
+    "Comité de recours et d'examen du personnel administratif, ouvrier et des instructeurs militaires",
+    "Gestion des fournitures et équipements communs",
+    "Autres questions confiées"
+   ]
+  },
+  {
+   "title": "Agent",
+   "duties": [
+    "Retraite et licenciement pour réduction d'effectifs des enseignants, du personnel administratif et ouvrier (y compris les médailles de service des enseignants)",
+    "Assurance de groupe du personnel enseignant et administratif titulaire à temps plein",
+    "Comité des avantages sociaux du personnel enseignant et ouvrier",
+    "Fonds de réserve de l'ancien système du travail",
+    "Primes de réconfort du président pour les trois fêtes*",
+    "Traitement des affaires diverses du guichet d'enregistrement de premier niveau (y compris les lettres de recommandation) et aide à l'envoi du courrier",
+    "Autres questions confiées"
+   ]
+  }
+ ]
+}

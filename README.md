@@ -32,17 +32,23 @@ node tools/ask.js "職員婚假幾天" "系主任選不出來怎麼辦"
 - 回答內容：`js/config.js` 的 `TTS_ENDPOINT` 設為 Worker 網址加 `/tts`，即由 ElevenLabs 即時朗讀；留空則用瀏覽器內建中文語音。
 - 頁首「語音開／關」可切換；每則回答旁有朗讀與停止鍵。瀏覽器規定需先點擊頁面才能播放聲音。
 
-## 多語版（中文、English、日本語、한국어）
+## 多語版（中文、English、日本語、한국어、Français）
 
-頁首右上可切換語言（或網址加 `?lang=en`、`ja`、`ko`），選擇會記在瀏覽器。頁首與分頁一律中外對照（中文版對照英文）。
+頁首右上可切換語言（或網址加 `?lang=en`、`ja`、`ko`、`fr`），選擇會記在瀏覽器。頁首與分頁一律中外對照（中文版對照英文）。
 
 - 介面文字：`js/i18n.js`。
 - 問答譯文：`data/i18n/<lang>/A.json … F.json`；法規名稱與承辦人業務：`data/i18n/<lang>/meta.json`。翻譯原則見 `data/i18n/BRIEF.md`。
 - 組合：`python3 tools/build_i18n.py` 產生 `data/i18n/kb_<lang>.json`。中文問答改版後，該題譯文會列為過期（stale），補譯後再執行。
-- 檢查：`node tools/eval_i18n.js`，同一問題的四種語言問法應找到相同或同主題的問答。
+- 檢查：`node tools/eval_i18n.js`，同一問題的五種語言問法應找到相同或同主題的問答。
 - 條文全文維持中文；外語版的法規名稱為參考譯名。
 
 完整重建：`python3 tools/build_kb.py && python3 tools/merge_qa.py && python3 tools/build_i18n.py`
+
+## 外語版語音
+
+外語版 Aya、Ori 的固定台詞（打招呼、說明、找到了等 10 句）放在 `assets/voice/<lang>/<id>.mp3`，以 ElevenLabs（eleven_v4）錄製。外語版 Aya 用較高、明亮的年輕女聲（英 Delilah、日 AOI、韓 Bee、法 Marion F.），Ori 各語言都用 Lulu；聲音編號與台詞見 `tools/voice_clips.py`。
+
+錄好後執行 `python3 tools/voice_clips.py` 更新 `assets/voice/clips.json`。同一語言中某角色的 10 句（Aya 6 句、Ori 4 句）全部到齊才會啟用錄音，否則該角色改用瀏覽器語音（Aya 音調調高）。回答內容一律用瀏覽器語音朗讀。
 
 ## 背景音樂
 

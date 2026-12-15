@@ -65,7 +65,9 @@
       const u = new SpeechSynthesisUtterance(text);
       if (!zhVoice || !zhVoice.lang.toLowerCase().startsWith((V.speechLang || 'zh').slice(0, 2))) pickVoice();
       u.lang = V.speechLang || 'zh-TW'; if (zhVoice) u.voice = zhVoice;
-      u.rate = who === 'ori' ? 1.12 : 1.04; u.pitch = who === 'ori' ? 1.5 : 1.08;
+      // 外語版 Aya 用較高、較明亮的女聲
+      const zh = !V.speechLang || V.speechLang.startsWith('zh');
+      u.rate = who === 'ori' ? 1.12 : 1.04; u.pitch = who === 'ori' ? 1.5 : (zh ? 1.08 : 1.35);
       u.onstart = () => V.onStart && V.onStart(who);
       u.onend = u.onerror = () => res();
       V.playing = { stop: () => { speechSynthesis.cancel(); res(); } };
@@ -79,7 +81,7 @@
     while (V.queue.length) {
       const it = V.queue.shift(), gen = V.gen;
       try {
-        if (it.clip) await playAudio(CLIPS[it.clip], it.who, gen);
+        if (it.clip) await playAudio(CLIPS[it.clip] || 'assets/voice/' + it.clip + '.mp3', it.who, gen);
         else if (CFG.TTS_ENDPOINT) await ttsRemote(speakable(it.text), it.who, gen).catch(() => ttsBrowser(speakable(it.text), it.who, gen));
         else await ttsBrowser(speakable(it.text), it.who, gen);
       } catch (e) { /* 略過 */ }

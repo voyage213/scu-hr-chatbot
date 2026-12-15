@@ -1,0 +1,1443 @@
+{
+ "C01": {
+  "q": "Comment l'échelon salarial d'un nouvel enseignant titulaire à temps plein est-il déterminé ?",
+  "alts": [
+   "À quel échelon débute un enseignant nouvellement recruté ?",
+   "J'ai enseigné dans un autre établissement, mon ancienneté peut-elle être reprise ?",
+   "Comment est calculé le salaire d'un nouvel enseignant",
+   "Prise en compte de l'ancienneté antérieure pour l'avancement d'échelon",
+   "L'ancienneté dans la fonction publique peut-elle être prise en compte pour le salaire ?"
+  ],
+  "keywords": [
+   "fixation du salaire",
+   "enseignant nouvellement recruté",
+   "échelon initial",
+   "avancement d'échelon",
+   "ancienneté antérieure",
+   "échelon salarial",
+   "salaire d'ancienneté"
+  ],
+  "a": "En principe, un enseignant nouvellement recruté est classé au plus bas échelon du poste auquel il est nommé. Si les conditions sont remplies, l'ancienneté antérieure peut donner droit à un échelon supplémentaire par année académique complète.\n1. L'ancienneté acquise en tant qu'enseignant titulaire à temps plein qualifié ou fonctionnaire dans un établissement d'enseignement supérieur ou un organisme public national, à un niveau équivalent au poste actuel et avec de bons résultats de service, donne droit à un échelon supplémentaire par année académique complète.\n2. Il en va de même de l'ancienneté acquise à l'Université en tant qu'enseignant sous contrat de projet, à un niveau équivalent au poste actuel et avec de bons résultats.\n3. L'avancement est plafonné au dernier échelon d'ancienneté du poste actuel ; les périodes de congé sans solde et de congé sabbatique ne sont pas prises en compte.\nFondement : Règlement de fixation des salaires du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工敘薪辦法), article 3.\nPour vérifier le nombre d'échelons auxquels votre ancienneté peut donner droit, veuillez contacter le service responsable.",
+  "contact": "Enseignants des facultés des lettres, des langues étrangères et des sciences, du Bureau d'éducation physique et du Centre d'enseignement général : Service du personnel, 1re section, agent 陳語婕 (poste 5047) ; enseignants des facultés de droit, de commerce et de gestion des mégadonnées : Service du personnel, 1re section, chargé(e) de mission 錢承楨 (poste 5049)"
+ },
+ "C02": {
+  "q": "L'ancienneté acquise à l'étranger ou dans le secteur privé peut-elle être prise en compte pour l'échelon salarial ?",
+  "alts": [
+   "Un enseignement dans une université étrangère donne-t-il droit à un échelon supplémentaire ?",
+   "L'expérience dans le secteur privé peut-elle être prise en compte pour le salaire ?",
+   "Ancienneté en entreprise privée et avancement",
+   "Comment demander la prise en compte de l'ancienneté acquise à l'étranger ?"
+  ],
+  "keywords": [
+   "ancienneté à l'étranger",
+   "organisme privé",
+   "expérience professionnelle",
+   "avancement d'échelon",
+   "comité d'évaluation de l'Université",
+   "règlement de prise en compte de l'ancienneté antérieure"
+  ],
+  "a": "Oui, vous pouvez en faire la demande, mais le Comité d'évaluation des enseignants de l'Université décide de la prise en compte et du nombre d'échelons accordés.\n1. L'ancienneté acquise dans un établissement d'enseignement supérieur étranger, à un niveau équivalent au poste actuel et avec de bons résultats de service, ou l'ancienneté acquise dans un organisme privé en Chine ou à l'étranger, peut donner lieu à un avancement d'échelon par référence au « Règlement de prise en compte de l'ancienneté antérieure des enseignants » du ministère de l'Éducation (教師職前年資採計提敘辦法).\n2. La prise en compte est plafonnée au dernier échelon d'ancienneté du poste actuel.\n3. Dans les 10 jours suivant la prise de fonctions, vous devez remplir le « Formulaire de demande de prise en compte de l'ancienneté extérieure des enseignants titulaires à temps plein nouvellement recrutés de l'Université Soochow » (東吳大學新聘專任教師採計校外年資申請表) et le remettre au Service du personnel avec les pièces justificatives.\nFondement : Règlement de fixation des salaires du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工敘薪辦法), articles 4 et 9 ; Manuel des enseignants de l'année académique 2026 (ROC 115), I, 1.\nPour le contact, veuillez consulter ci-dessous.",
+  "contact": "Enseignants des facultés des lettres, des langues étrangères et des sciences, du Bureau d'éducation physique et du Centre d'enseignement général : Service du personnel, 1re section, agent 陳語婕 (poste 5047) ; enseignants des facultés de droit, de commerce et de gestion des mégadonnées : Service du personnel, 1re section, chargé(e) de mission 錢承楨 (poste 5049)"
+ },
+ "C03": {
+  "q": "Quelles pièces faut-il fournir pour la fixation du salaire d'un nouvel agent ? Quel est le délai ?",
+  "alts": [
+   "Quand faut-il remettre les documents après la prise de fonctions ?",
+   "Que faut-il préparer pour la fixation du salaire d'un nouvel agent ?",
+   "Un diplôme étranger doit-il être vérifié ?",
+   "Dans quel délai remettre les documents de salaire après l'arrivée ?"
+  ],
+  "keywords": [
+   "nouvel agent",
+   "fixation du salaire",
+   "curriculum vitae",
+   "justificatifs de diplômes et d'expérience",
+   "vérification des diplômes",
+   "dix jours"
+  ],
+  "a": "Dans les dix jours suivant sa prise de fonctions, le nouvel agent doit remplir un curriculum vitae et remettre au Service du personnel, avec ses justificatifs de diplômes et d'expérience, les pièces nécessaires à la fixation de son salaire.\n1. Les titulaires d'un diplôme étranger doivent en outre faire procéder à la vérification de leur diplôme.\n2. Les enseignants dont l'ancienneté extérieure doit être prise en compte remplissent en même temps le « Formulaire de demande de prise en compte de l'ancienneté extérieure des enseignants titulaires à temps plein nouvellement recrutés de l'Université Soochow » (東吳大學新聘專任教師採計校外年資申請表).\nFondement : Règlement de fixation des salaires du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工敘薪辦法), article 9 ; Manuel des enseignants de l'année académique 2026 (ROC 115), I, 1.\nEnseignants : veuillez contacter le Service du personnel, 1re section, agent 陳語婕 (poste 5047) ou chargé(e) de mission 錢承楨 (poste 5049) ; personnel administratif et ouvrier : chargé(e) de mission 盧佩君 (poste 5050) ; assistants d'enseignement et personnel de projet à temps plein : chargé(e) de mission 游艷麗 (poste 5045), tous de la 1re section du Service du personnel.",
+  "contact": "Enseignants des facultés des lettres, des langues étrangères et des sciences, du Bureau d'éducation physique et du Centre d'enseignement général : Service du personnel, 1re section, agent 陳語婕 (poste 5047) ; enseignants des facultés de droit, de commerce et de gestion des mégadonnées : Service du personnel, 1re section, chargé(e) de mission 錢承楨 (poste 5049) ; personnel administratif et ouvrier : Service du personnel, 1re section, chargé(e) de mission 盧佩君 (poste 5050) ; assistants d'enseignement : Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045)"
+ },
+ "C04": {
+  "q": "À partir de quelle date le salaire d'un enseignant commence-t-il à être versé ?",
+  "alts": [
+   "À partir de quand le salaire d'un nouvel enseignant est-il calculé ?",
+   "Comment est calculé le salaire si je prends mes fonctions après la rentrée ?",
+   "Comment la date de début du salaire est-elle déterminée ?",
+   "À partir de quand le personnel administratif est-il payé ?"
+  ],
+  "keywords": [
+   "début du salaire",
+   "date de début du salaire",
+   "durée du contrat",
+   "date de prise de fonctions",
+   "nouveau classement"
+  ],
+  "a": "L'enseignant qui prend ses fonctions avant le début des cours est rémunéré à compter du premier jour de la durée de son contrat ; celui qui prend ses fonctions après le début des cours (y compris le jour même du début des cours) est rémunéré à compter de sa date effective de prise de fonctions.\n1. Les assistants d'enseignement, le personnel administratif et les ouvriers sont rémunérés à compter de leur date effective de prise de fonctions.\n2. Lorsqu'un reclassement est demandé en raison de l'obtention d'une nouvelle qualification, le nouveau salaire est versé à compter de la date de la décision de reclassement.\nFondement : Règlement de fixation des salaires du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工敘薪辦法), article 10.\nPour le contact, veuillez consulter ci-dessous.",
+  "contact": "Enseignants des facultés des lettres, des langues étrangères et des sciences, du Bureau d'éducation physique et du Centre d'enseignement général : Service du personnel, 1re section, agent 陳語婕 (poste 5047) ; enseignants des facultés de droit, de commerce et de gestion des mégadonnées : Service du personnel, 1re section, chargé(e) de mission 錢承楨 (poste 5049) ; personnel administratif et ouvrier : Service du personnel, 1re section, chargé(e) de mission 盧佩君 (poste 5050)"
+ },
+ "C05": {
+  "q": "Quelles sont les conditions de l'avancement annuel d'échelon des enseignants ? Dans quels cas l'avancement est-il exclu ?",
+  "alts": [
+   "Quand un enseignant avance-t-il d'échelon ?",
+   "Règle d'avancement d'un échelon d'ancienneté",
+   "Un échec à l'évaluation empêche-t-il l'avancement ?",
+   "Peut-on avancer l'année du congé sabbatique ?",
+   "Augmentation de salaire à l'ancienneté des enseignants"
+  ],
+  "keywords": [
+   "avancement d'échelon",
+   "avancement",
+   "salaire d'ancienneté",
+   "une année académique complète",
+   "évaluation des enseignants",
+   "pas d'avancement"
+  ],
+  "a": "L'enseignant qui a accompli une année académique complète de service à l'Université (d'août d'une année à juillet de l'année suivante) avance d'un échelon de salaire de base (salaire d'ancienneté), jusqu'au dernier échelon d'ancienneté du niveau du poste auquel il est nommé.\nL'avancement n'est pas accordé dans les cas suivants :\n1. L'enseignant a été reclassé à un échelon supérieur en cours d'année académique.\n2. L'enseignant n'a pas satisfait à l'évaluation des enseignants.\n3. Le Comité d'évaluation des enseignants a décidé de ne pas accorder l'avancement.\n4. Une violation de l'éthique académique a été établie après vérification.\nLes périodes de congé sans solde et de congé sabbatique ne sont pas comptées ; l'enseignant qui prend un semestre de congé sabbatique sur deux années académiques différentes peut cumuler l'ancienneté d'enseignement restante et avancer d'échelon l'année académique suivant la fin du congé sabbatique.\nFondement : Règlement de fixation des salaires du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工敘薪辦法), article 11.\nContact : Service du personnel, 1re section, agent 陳語婕 (poste 5047).",
+  "contact": "Service du personnel, 1re section, agent 陳語婕 (poste 5047)"
+ },
+ "C06": {
+  "q": "Comment le personnel administratif, les assistants d'enseignement et les ouvriers avancent-ils d'échelon ?",
+  "alts": [
+   "Comment le personnel administratif est-il augmenté ?",
+   "Sur quelle base le personnel avance-t-il d'échelon ?",
+   "Règle d'avancement des assistants d'enseignement",
+   "Avancement de salaire des ouvriers"
+  ],
+  "keywords": [
+   "avancement du personnel administratif",
+   "avancement des assistants d'enseignement",
+   "ouvriers",
+   "évaluation des résultats de service",
+   "avancement de salaire"
+  ],
+  "a": "L'avancement d'échelon du personnel administratif, des assistants d'enseignement et des ouvriers s'effectue conformément au « Règlement d'évaluation des résultats de service du personnel administratif et ouvrier de l'Université Soochow » (東吳大學職工服務成績考核辦法) ; il diffère de celui des enseignants, qui avancent automatiquement par année académique.\n1. Le personnel administratif nouvellement recruté est en principe classé selon son diplôme ; une ancienneté équivalente peut donner droit à un échelon supplémentaire par année académique complète, dans la limite du dernier échelon d'ancienneté du poste actuel.\n2. Lorsque le personnel administratif ou les ouvriers obtiennent un diplôme supérieur et que l'échelon actuel n'atteint pas celui correspondant au nouveau diplôme, un reclassement peut être effectué.\nLe détail des catégories d'évaluation et de l'avancement ne figure pas dans ce règlement ; veuillez le confirmer auprès du service responsable.\nFondement : Règlement de fixation des salaires du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工敘薪辦法), articles 6 et 8, article 11, alinéa 3.\nContact : Service du personnel, 1re section, chargé(e) de mission 盧佩君 (poste 5050).",
+  "contact": "Service du personnel, 1re section, chargé(e) de mission 盧佩君 (poste 5050)"
+ },
+ "C07": {
+  "q": "Comment l'échelon est-il reclassé après une promotion ou l'obtention d'un diplôme supérieur ?",
+  "alts": [
+   "Comment le salaire est-il ajusté après une promotion ?",
+   "Un doctorat obtenu permet-il un reclassement ?",
+   "Le changement de poste du personnel administratif fait-il baisser l'échelon ?",
+   "Salaire initial après promotion et changement de nomination"
+  ],
+  "keywords": [
+   "promotion",
+   "reclassement",
+   "nouvelle nomination",
+   "diplôme supérieur",
+   "nouveau salaire",
+   "changement de poste"
+  ],
+  "a": "Lorsque des enseignants ou des assistants d'enseignement sont nommés à un nouveau poste à la suite d'une promotion ou de l'obtention d'un diplôme supérieur et que leur échelon actuel n'atteint pas l'échelon le plus bas du nouveau poste, ils peuvent être classés à partir de l'échelon le plus bas du nouveau poste.\n1. Lorsque le personnel administratif ou les ouvriers obtiennent un diplôme supérieur et que l'échelon actuel n'atteint pas celui correspondant au nouveau diplôme, un reclassement peut être effectué.\n2. Lorsque le personnel administratif change de poste et que son échelon actuel est supérieur au dernier échelon d'ancienneté du nouveau poste, il peut conserver son échelon actuel.\n3. Le reclassement prend effet à compter de la date de la décision de reclassement.\nFondement : Règlement de fixation des salaires du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工敘薪辦法), articles 8 et 10.\nPour le contact, veuillez consulter ci-dessous.",
+  "contact": "Enseignants des facultés des lettres, des langues étrangères et des sciences, du Bureau d'éducation physique et du Centre d'enseignement général : Service du personnel, 1re section, agent 陳語婕 (poste 5047) ; enseignants des facultés de droit, de commerce et de gestion des mégadonnées : Service du personnel, 1re section, chargé(e) de mission 錢承楨 (poste 5049) ; personnel administratif et ouvrier : Service du personnel, 1re section, chargé(e) de mission 盧佩君 (poste 5050)"
+ },
+ "C08": {
+  "q": "Quels éléments composent le salaire mensuel des enseignants de l'Université ? Quel est le montant de la prime de recherche académique ?",
+  "alts": [
+   "De quoi se compose le salaire d'un enseignant ?",
+   "Montant de l'indemnité de recherche académique",
+   "Comment la prime de recherche académique est-elle calculée ?",
+   "Le salaire de base et l'indemnité de recherche sont-ils alignés sur le public ?",
+   "Combien un professeur perçoit-il par mois en indemnité de recherche ?"
+  ],
+  "keywords": [
+   "structure salariale",
+   "salaire de base",
+   "prime de recherche académique",
+   "indemnité de recherche",
+   "prime de fonction de direction",
+   "barème public",
+   "rémunération"
+  ],
+  "a": "Le salaire mensuel d'un enseignant titulaire à temps plein se compose principalement du salaire de base (salaire d'ancienneté) et de la prime de recherche académique ; ceux qui exercent une fonction administrative perçoivent en outre une prime de fonction de direction.\n1. Le salaire de base et la prime de recherche académique sont alignés sur le barème des enseignants de même niveau et de même catégorie dans les établissements publics.\n2. Conformément à la loi sur la rémunération des enseignants et en référence au barème des établissements publics, l'Université a établi les « Normes de rémunération et de primes d'évaluation du personnel enseignant et administratif de l'Université Soochow » (東吳大學教職員工薪給及考核獎金標準), mises en œuvre après approbation du président.\n3. Les montants effectifs de la prime de recherche académique par grade ne figurent pas dans les règlements recueillis dans la présente base de connaissances ; veuillez vous référer à votre bulletin de paie ou contacter le service responsable.\nFondement : Règlement de fixation des salaires du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工敘薪辦法), articles 2 et 12 ; Manuel des enseignants de l'année académique 2026 (ROC 115), I, 1.\nContact : Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042)"
+ },
+ "C09": {
+  "q": "Comment consulter le bulletin de paie mensuel et le détail de la rémunération horaire d'enseignement ?",
+  "alts": [
+   "Où voir son bulletin de paie ?",
+   "Comment imprimer le détail du salaire ?",
+   "Consulter le détail de la rémunération horaire",
+   "Où consulter sa fiche de paie ?",
+   "Consulter son salaire en ligne"
+  ],
+  "keywords": [
+   "bulletin de paie",
+   "détail du salaire",
+   "détail de la rémunération horaire",
+   "système d'information de l'Université",
+   "ZGH000",
+   "consultation et impression"
+  ],
+  "a": "Chaque collègue peut consulter et imprimer en ligne son bulletin de paie mensuel et sa rémunération horaire d'enseignement, selon les étapes suivantes :\n1. Accédez au système d'information de l'Université (eportal.scu.edu.tw) ou à la rubrique « Consultation des données personnelles » du site du Service du personnel.\n2. Connectez-vous avec votre code du personnel et votre mot de passe.\n3. Cliquez sur « Personnel : consultation des salaires et des rémunérations horaires », puis sur « Traitement des salaires et rémunérations horaires ».\n4. Cliquez sur « ZGH000 Consultation des revenus : salaires et rémunérations horaires ».\n5. Saisissez l'année et le mois, cliquez sur Rechercher, puis sur « Salaire du personnel enseignant et administratif » ou « Rémunération horaire des enseignants ».\nFondement : FAQ du Service du personnel, « Comment obtenir le détail mensuel du salaire et de la rémunération horaire des enseignants ».\nPour les questions de salaire, veuillez contacter le Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042) ; pour les questions de rémunération horaire, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042) ; rémunération horaire : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C10": {
+  "q": "Comment la prime de fonction de direction est-elle calculée ? Combien vaut un point ?",
+  "alts": [
+   "Combien vaut un point de prime de direction ?",
+   "Combien de prime perçoit-on pour une fonction de direction ?",
+   "Comment l'indemnité de direction est-elle calculée ?",
+   "Barème de la prime administrative"
+  ],
+  "keywords": [
+   "prime de fonction de direction",
+   "prime de direction",
+   "points",
+   "3 000 yuans",
+   "fonction administrative cumulée",
+   "tableau des normes"
+  ],
+  "a": "La prime de fonction de direction est calculée en points ; chaque point vaut 3 000 nouveaux dollars de Taïwan (TWD), versés au prorata du nombre de jours effectifs de nomination.\n1. Les points de chaque fonction figurent dans le « Tableau des normes de prime de fonction de direction de l'Université Soochow » (東吳大學主管職務加給標準表), modifié le 4 décembre 2026 (ROC 115).\n2. Les responsables des bureaux préparatoires perçoivent la prime au même niveau que les responsables d'unités de rang équivalent.\n3. Des règles de points supplémentaires s'appliquent à ceux qui occupent simultanément deux fonctions ou plus.\nFondement : Tableau des normes de prime de fonction de direction de l'Université Soochow, notes 1, 3 et 4.\nContact : Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042)"
+ },
+ "C11": {
+  "q": "Quelle est la prime de direction des responsables d'unités administratives de premier niveau ?",
+  "alts": [
+   "Points de prime du président et des vice-présidents",
+   "Prime du doyen des études",
+   "Prime des directeurs de service",
+   "Prime des directeurs de bibliothèque, de bureau ou de centre",
+   "Prime du directeur du Centre d'enseignement général",
+   "Prime des responsables de classe ou directeurs exécutifs du département de formation continue"
+  ],
+  "keywords": [
+   "prime de direction",
+   "président",
+   "vice-président",
+   "doyen des études",
+   "responsable de premier niveau",
+   "Centre d'enseignement général",
+   "points",
+   "formation continue",
+   "directeur exécutif"
+  ],
+  "a": "Selon le tableau des normes, les points de prime de direction des responsables d'unités administratives sont les suivants (3 000 TWD par point) :\n1. Président : 30 points (90 000 TWD).\n2. Vice-président : 18 points (54 000 TWD).\n3. Doyen des études, doyen des affaires étudiantes, doyen des services généraux, doyen de la recherche et du développement, doyen des ressources sociales, doyen des échanges académiques et secrétaire général : 13 points (39 000 TWD).\n4. Responsables de premier niveau des bibliothèques, bureaux, départements et centres : 11 points (33 000 TWD).\n5. Directeur du Centre d'enseignement général : 7 points (21 000 TWD).\n6. Responsables de classe du département de formation continue : 3 à 6 points ; directeurs exécutifs des comités de pilotage ou centres d'exploitation : 3 points.\nFondement : Tableau des normes de prime de fonction de direction de l'Université Soochow (東吳大學主管職務加給標準表), I, unités administratives ; note 1.\nContact : Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042)"
+ },
+ "C12": {
+  "q": "Comment la prime de direction des responsables d'unités de second niveau est-elle calculée ?",
+  "alts": [
+   "Combien perçoit un chef de section ?",
+   "La prime de second niveau dépend-elle des effectifs ?",
+   "Combien de points pour un chef de section ?",
+   "Prime de la personne qui assiste à la gestion d'une unité de second niveau"
+  ],
+  "keywords": [
+   "responsable d'unité de second niveau",
+   "chef de section",
+   "prime de direction",
+   "effectif",
+   "assistant de gestion",
+   "points"
+  ],
+  "a": "La prime de direction d'un responsable d'unité de second niveau est de 5 points (15 000 TWD) au minimum et augmente selon le nombre d'agents administratifs de l'unité (hors responsable) :\n1. 10 à 19 personnes : 6 points ; 20 à 29 personnes : 7 points ; 30 personnes et plus : 8 points.\n2. Sont comptés uniquement le personnel administratif titulaire à temps plein, les assistants administratifs, les ouvriers et les officiers instructeurs ; deux membres du personnel administratif à temps partiel comptent pour une personne, et quatre conseillers d'orientation à temps partiel comptent pour une personne.\n3. Lorsqu'une personne doit assister à la gestion, elle est rémunérée par prélèvement sur les points du responsable, qui en conserve au moins 5 ; le reste est réaffecté à la personne qui assiste par tranches de 0,5 point.\nFondement : Tableau des normes de prime de fonction de direction de l'Université Soochow (東吳大學主管職務加給標準表), I, unités administratives (note sur les responsables d'unités de second niveau).\nContact : Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042)"
+ },
+ "C13": {
+  "q": "Quelle est la prime de direction des doyens de faculté, directeurs de département et autres responsables d'unités d'enseignement ?",
+  "alts": [
+   "Combien de points pour un directeur de département ?",
+   "Prime de direction d'un doyen de faculté",
+   "La prime est-elle plus élevée si le département a des programmes de master et de doctorat ?",
+   "Prime d'un vice-doyen",
+   "Prime d'un directeur de programme diplômant"
+  ],
+  "keywords": [
+   "directeur de département",
+   "doyen de faculté",
+   "vice-doyen",
+   "directeur adjoint de département",
+   "programme diplômant",
+   "prime de direction",
+   "unité d'enseignement"
+  ],
+  "a": "Les points de prime de direction des responsables d'unités d'enseignement sont les suivants (3 000 TWD par point) :\n1. Doyen de faculté : 13 points pour une faculté de 6 départements ou plus ; 11 points pour une faculté de 5 départements ou moins.\n2. Vice-doyen de faculté : 9 points ; directeur de département : 9 points (y compris la classe de licence de formation continue en commerce et le Centre de formation des enseignants). 2 points supplémentaires si le département compte des programmes de master ou de doctorat, et 2 points supplémentaires s'il compte une classe de licence de formation continue.\n3. Directeur adjoint de département : 5 points ; directeur du Centre d'enseignement des langues : 5 points.\n4. Directeurs du master professionnel en droit, du programme EMBA de gestion pour cadres en activité et du programme international de commerce et de gestion : 7 points.\n5. Directeur de programme diplômant (y compris les classes créées au niveau de la faculté) : 3 points.\nFondement : Tableau des normes de prime de fonction de direction de l'Université Soochow (東吳大學主管職務加給標準表), II, unités d'enseignement.\nContact : Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042)"
+ },
+ "C14": {
+  "q": "Comment la prime de direction est-elle calculée en cas de cumul de deux fonctions de direction ?",
+  "alts": [
+   "Comment calculer la prime pour deux fonctions de direction ?",
+   "Prime en cas de cumul de plusieurs fonctions",
+   "Un responsable de premier niveau qui exerce aussi une fonction de second niveau obtient-il des points supplémentaires ?",
+   "Points supplémentaires pour deux fonctions ou plus"
+  ],
+  "keywords": [
+   "cumul",
+   "deux fonctions ou plus",
+   "prime de direction",
+   "points supplémentaires",
+   "responsable de premier niveau",
+   "points"
+  ],
+  "a": "Le responsable qui dirige simultanément deux unités administratives de premier niveau ou plus perçoit 5 points supplémentaires ; les autres responsables d'unité qui exercent simultanément deux fonctions ou plus perçoivent 2 points supplémentaires.\n1. Toutefois, le responsable d'une unité administrative de premier niveau qui dirige aussi une unité de second niveau qui en dépend ne perçoit pas de points supplémentaires.\n2. Chaque point vaut 3 000 TWD, versés au prorata du nombre de jours effectifs de nomination.\nFondement : Tableau des normes de prime de fonction de direction de l'Université Soochow (東吳大學主管職務加給標準表), notes 2 et 4.\nContact : Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042)"
+ },
+ "C15": {
+  "q": "La prime de direction est-elle suspendue pendant le congé d'un enseignant qui exerce une fonction de direction ?",
+  "alts": [
+   "À qui va la prime lors d'un long congé du responsable ?",
+   "Un intérimaire peut-il percevoir la prime de direction ?",
+   "Prime de direction lors d'un congé d'un mois",
+   "Prime de direction du suppléant"
+  ],
+  "keywords": [
+   "prime de direction",
+   "congé",
+   "suppléant",
+   "un mois consécutif",
+   "transfert"
+  ],
+  "a": "Lorsqu'un enseignant qui exerce une fonction de direction est en congé et ne peut assumer cette fonction pendant un mois consécutif, sa prime de direction est versée à son suppléant.\nCette règle ne s'applique pas aux congés officiels, aux congés pour mission officielle ni aux congés pour accident du travail.\nFondement : FAQ du Service du personnel, « Points à noter pour les congés des enseignants », point 4.\nContact : Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042) ; pour les congés : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042) ; congés : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C16": {
+  "q": "Qu'est-ce que la prime d'excellence ? Combien vaut un point ?",
+  "alts": [
+   "Comment demander la prime d'excellence ?",
+   "Le prix de recherche d'excellence du NSTC donne-t-il droit à une prime ?",
+   "Le prix d'excellence en enseignement donne-t-il droit à une augmentation ?",
+   "Prime d'excellence du salaire flexible"
+  ],
+  "keywords": [
+   "prime d'excellence",
+   "salaire flexible",
+   "prix de recherche d'excellence",
+   "prix d'excellence en enseignement",
+   "points",
+   "10 000 yuans"
+  ],
+  "a": "Les enseignants titulaires à temps plein de l'effectif régulier qui ont obtenu des résultats académiques concrets et remarquables peuvent, sur recommandation du directeur de département et après examen par les comités d'évaluation des trois niveaux, bénéficier d'une prime d'excellence, dont chaque point vaut 10 000 TWD. Par exemple :\n1. Membre de l'Academia Sinica : 12 points par mois ; titulaire d'une chaire nationale du ministère de l'Éducation : 10 points ; Prix académique du ministère de l'Éducation : 8 points ; Prix de recherche d'excellence du Conseil national de la science et de la technologie (NSTC) : 4 points.\n2. Prix d'excellence en enseignement de l'Université et responsable de projet d'excellence de l'année dans le programme de recherche sur la pratique de l'enseignement du ministère de l'Éducation, au total 3 fois : 3 points par mois.\n3. Prix d'excellence en enseignement et prix d'enseignement de qualité de l'Université, au total 3 fois : 1 point par mois.\nFondement : Manuel des enseignants de l'année académique 2026 (ROC 115), I, 5, récompenses d'excellence ; Règlement d'application du salaire flexible pour les enseignants d'excellence de l'Université Soochow (東吳大學績優教師彈性薪資實施辦法).\nContact : Service du personnel, 1re section, chargé(e) de mission 錢承楨 (poste 5049).",
+  "contact": "Service du personnel, 1re section, chargé(e) de mission 錢承楨 (poste 5049)"
+ },
+ "C17": {
+  "q": "Quel est le nombre d'heures d'enseignement hebdomadaires de base d'un enseignant titulaire à temps plein ?",
+  "alts": [
+   "Combien d'heures un professeur doit-il enseigner ?",
+   "Heures de base d'un professeur associé",
+   "Règle sur les heures d'enseignement de base",
+   "Combien de cours par semaine pour un professeur assistant ?",
+   "Heures de base d'un chargé de cours"
+  ],
+  "keywords": [
+   "heures de base",
+   "heures d'enseignement de base",
+   "professeur",
+   "professeur associé",
+   "professeur assistant",
+   "chargé de cours"
+  ],
+  "a": "Pour l'enseignant titulaire à temps plein sans fonction administrative, le nombre d'heures d'enseignement hebdomadaires de base est le suivant :\n1. Professeur : 8 heures.\n2. Professeur associé : 9 heures.\n3. Professeur assistant : 9 heures.\n4. Chargé de cours : 10 heures.\nLes heures de base ne comprennent pas les heures des classes de licence de formation continue, des masters pour cadres en activité, du programme international de commerce et de gestion, du département de formation continue et des autres cours donnant déjà lieu à une rémunération horaire.\nFondement : Règlement de calcul des heures d'enseignement et de la rémunération horaire des enseignants de l'Université Soochow (東吳大學教師授課鐘點及鐘點費計算辦法), article 3.\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C18": {
+  "q": "De combien d'heures l'enseignant titulaire à temps plein qui exerce une fonction administrative peut-il être déchargé ?",
+  "alts": [
+   "De combien d'heures un directeur de département est-il déchargé ?",
+   "Décharge d'heures pour les responsables",
+   "Heures de décharge pour une fonction administrative",
+   "Décharge d'un vice-doyen",
+   "De combien d'heures un chef de section est-il déchargé ?"
+  ],
+  "keywords": [
+   "décharge",
+   "fonction administrative",
+   "directeur de département",
+   "vice-président",
+   "responsable de service",
+   "heures de base"
+  ],
+  "a": "L'enseignant titulaire à temps plein qui exerce une fonction administrative bénéficie des décharges hebdomadaires suivantes sur les heures de base :\n1. Vice-président, responsable de service : 6 heures.\n2. Responsables des facultés, bureaux, bibliothèques, départements et centres : 4 heures.\n3. Vice-doyen de faculté : 3 heures.\n4. Directeur de département doté d'un programme de doctorat ou de master : 4 heures ; sans tel programme : 2 heures.\n5. Directeur adjoint de département, responsable d'unité administrative de second niveau, directeur de programme diplômant, de classe créée au niveau de la faculté ou du programme international de commerce et de gestion, directeur exécutif d'une unité gérée par délégation hors de l'Université : 2 heures chacun.\nEn cas de cumul de deux fonctions administratives ou plus, c'est la décharge la plus élevée qui s'applique.\nFondement : Règlement de calcul des heures d'enseignement et de la rémunération horaire des enseignants de l'Université Soochow (東吳大學教師授課鐘點及鐘點費計算辦法), article 4.\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C19": {
+  "q": "Comment les heures supplémentaires sont-elles rémunérées ? Quel est le maximum d'heures payées ?",
+  "alts": [
+   "Plafond des heures d'enseignement supplémentaires",
+   "Combien d'heures supplémentaires au maximum ?",
+   "Les cours supplémentaires sont-ils payés ?",
+   "Comment la moyenne des heures supplémentaires est-elle calculée ?",
+   "Moyenne des heures supplémentaires sur les deux semestres"
+  ],
+  "keywords": [
+   "heures supplémentaires",
+   "heures en excédent",
+   "rémunération des heures supplémentaires",
+   "plafond",
+   "moyenne des deux semestres",
+   "quatre heures"
+  ],
+  "a": "Le nombre d'heures d'enseignement de l'enseignant titulaire à temps plein est calculé en moyenne sur les deux semestres ; lorsqu'il dépasse les heures de base (les heures de base après décharge pour ceux qui exercent une fonction administrative), une rémunération pour heures supplémentaires peut être versée.\n1. Les heures supplémentaires, en moyenne sur les deux semestres, sont plafonnées à 4 heures ; au-delà, aucune rémunération horaire n'est versée.\n2. La rémunération des heures supplémentaires est versée selon les heures effectivement programmées, sur la base de 18 semaines par semestre.\nFondement : Règlement de calcul des heures d'enseignement et de la rémunération horaire des enseignants de l'Université Soochow (東吳大學教師授課鐘點及鐘點費計算辦法), articles 3, 4 et 6 ; Manuel des enseignants de l'année académique 2026 (ROC 115), I, 2.\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C20": {
+  "q": "Quels sont les taux de rémunération horaire des enseignants selon leur grade ?",
+  "alts": [
+   "Combien rapporte une heure à un professeur ?",
+   "Barème de la rémunération horaire",
+   "Combien est payé un enseignant vacataire par heure ?",
+   "Taux de rémunération horaire de soirée",
+   "Rémunération horaire d'un professeur assistant"
+  ],
+  "keywords": [
+   "taux horaire",
+   "rémunération horaire",
+   "journée",
+   "soirée",
+   "professeur",
+   "professeur associé",
+   "professeur assistant",
+   "chargé de cours"
+  ],
+  "a": "La rémunération horaire des enseignants de l'Université est alignée sur le barème des universités publiques ; les taux horaires actuels par grade sont les suivants :\n1. Professeur : 1 070 TWD en journée, 1 115 TWD en soirée.\n2. Professeur associé : 920 TWD en journée, 955 TWD en soirée.\n3. Professeur assistant : 855 TWD en journée, 900 TWD en soirée.\n4. Chargé de cours : 780 TWD en journée, 830 TWD en soirée.\nFondement : Règlement de calcul des heures d'enseignement et de la rémunération horaire des enseignants de l'Université Soochow (東吳大學教師授課鐘點及鐘點費計算辦法), article 2 ; FAQ du Service du personnel, « Quels sont les taux de rémunération horaire par grade » (publiée le 7 octobre 2025 (ROC 114)).\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C21": {
+  "q": "Quand la rémunération horaire est-elle versée ? Combien de versements par semestre ?",
+  "alts": [
+   "Quand les heures supplémentaires sont-elles payées ?",
+   "Date de paiement de la rémunération des vacataires",
+   "Quel jour la rémunération horaire est-elle virée ?",
+   "En combien de versements la rémunération horaire est-elle payée par semestre ?"
+  ],
+  "keywords": [
+   "rémunération horaire",
+   "date de paiement",
+   "virement",
+   "18 semaines",
+   "enseignant vacataire",
+   "heures supplémentaires"
+  ],
+  "a": "La rémunération horaire des enseignants vacataires et la rémunération des heures supplémentaires des enseignants titulaires à temps plein sont versées en 5 fois par semestre, pour un total de 18 semaines.\n1. Premier semestre : 31 octobre, 5 novembre, 5 décembre, 5 janvier, 1er février.\n2. Second semestre : 31 mars, 5 avril, 5 mai, 5 juin, 1er juillet.\n3. Les 4 premiers versements couvrent chacun 4 semaines, le 5e couvre 2 semaines.\nLes cotisations d'assurance sont prélevées lors de chaque versement (par exemple, le 31 octobre sont prélevées les cotisations d'août et de septembre).\nFondement : FAQ du Service du personnel, « Dates de versement de la rémunération horaire et nombre de mois couverts » ; Règlement de calcul des heures d'enseignement et de la rémunération horaire des enseignants de l'Université Soochow (東吳大學教師授課鐘點及鐘點費計算辦法), article 6.\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C22": {
+  "q": "La rémunération horaire augmente-t-elle quand le nombre d'étudiants inscrits est élevé ?",
+  "alts": [
+   "Majoration pour grande classe",
+   "Rémunération horaire au-delà de 70 étudiants",
+   "Comment la prime de grande classe est-elle calculée ?",
+   "Y a-t-il une prime quand il y a beaucoup d'étudiants ?"
+  ],
+  "keywords": [
+   "grande classe",
+   "prime de grande classe",
+   "soixante-dix étudiants",
+   "augmentation de la rémunération horaire",
+   "un pour cent"
+  ],
+  "a": "Oui. Lorsque le nombre d'étudiants d'un cours dépasse 70, la rémunération horaire augmente d'un pour cent par étudiant supplémentaire.\nCette rémunération est versée en une fois avant la fin de chaque semestre.\nFondement : Règlement de calcul des heures d'enseignement et de la rémunération horaire des enseignants de l'Université Soochow (東吳大學教師授課鐘點及鐘點費計算辦法), article 7.\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C23": {
+  "q": "Comment la rémunération horaire des cours d'été est-elle calculée ?",
+  "alts": [
+   "Rémunération des cours de rattrapage d'été",
+   "Majoration pour les cours d'été",
+   "Taux horaire des cours d'été"
+  ],
+  "keywords": [
+   "cours d'été",
+   "rattrapage d'été",
+   "rémunération horaire",
+   "dix pour cent",
+   "taux de journée",
+   "département de formation continue"
+  ],
+  "a": "La rémunération horaire des enseignants pour les cours d'été est versée au taux de journée correspondant au grade de l'enseignant, majoré de dix pour cent, sauf cas particulier approuvé à titre exceptionnel.\nLa rémunération horaire du département de formation continue, des masters pour cadres en activité et du programme international de commerce et de gestion est fixée séparément.\nFondement : Règlement de calcul des heures d'enseignement et de la rémunération horaire des enseignants de l'Université Soochow (東吳大學教師授課鐘點及鐘點費計算辦法), article 8.\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C24": {
+  "q": "Comment l'indemnité spéciale d'enseignement des masters pour cadres en activité est-elle versée ?",
+  "alts": [
+   "Indemnité spéciale des masters en emploi",
+   "Rémunération horaire des masters pour cadres en activité",
+   "Montant de l'indemnité des masters en activité",
+   "Master en activité avec plus de 20 inscrits"
+  ],
+  "keywords": [
+   "master pour cadres en activité",
+   "master en emploi",
+   "indemnité spéciale",
+   "rémunération horaire de soirée",
+   "par crédit"
+  ],
+  "a": "La rémunération horaire des enseignants des masters pour cadres en activité est calculée au taux de soirée, et une indemnité spéciale est versée en plus.\n1. Une indemnité spéciale de 10 000 TWD par crédit et par semestre est versée en sus, dans la limite de 60 000 TWD.\n2. Lorsque le nombre d'inscrits à un cours dépasse 20, 1 000 TWD supplémentaires par crédit et par semestre sont versés pour chaque inscrit au-delà de 20.\n3. Elle est versée lors du dernier paiement de la rémunération horaire de chaque semestre.\n4. Les heures cumulées pour compléter les heures de base ne donnent plus lieu à rémunération horaire ni à indemnité spéciale.\nFondement : FAQ du Service du personnel, « Principes de versement de l'indemnité spéciale des masters pour cadres en activité » ; Règlement de calcul des heures d'enseignement et de la rémunération horaire des enseignants de l'Université Soochow (東吳大學教師授課鐘點及鐘點費計算辦法), articles 5 et 8.\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C25": {
+  "q": "Que faire lorsque l'enseignant titulaire à temps plein n'atteint pas ses heures d'enseignement de base ?",
+  "alts": [
+   "Que faire s'il manque des heures ?",
+   "Heures de base non effectuées",
+   "Peut-on enseigner ailleurs si les heures de base sont insuffisantes ?",
+   "Heures d'enseignement inférieures aux heures de base"
+  ],
+  "keywords": [
+   "heures de base insuffisantes",
+   "compléter les heures",
+   "cumul",
+   "compensation",
+   "enseignement extérieur"
+  ],
+  "a": "Il convient d'abord de cumuler les heures d'enseignement des classes de licence de formation continue, des masters pour cadres en activité et du programme international de commerce et de gestion ; les heures ainsi cumulées ne donnent plus lieu à rémunération horaire ni à indemnité spéciale.\n1. Si, après cumul, les heures de base ne sont toujours pas atteintes, le manque doit être compensé au cours d'autres années académiques.\n2. Tant que ce manque n'est pas compensé, l'enseignant ne peut pas donner de cours ni occuper de poste à l'extérieur de l'Université.\n3. Chaque département doit organiser l'enseignement de manière que les enseignants titulaires à temps plein effectuent leurs heures de base.\nFondement : Règlement de calcul des heures d'enseignement et de la rémunération horaire des enseignants de l'Université Soochow (東吳大學教師授課鐘點及鐘點費計算辦法), article 5.\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C26": {
+  "q": "Le nombre d'heures d'enseignement par semestre des enseignants vacataires est-il soumis à un minimum et à un maximum ?",
+  "alts": [
+   "Combien d'heures un vacataire peut-il enseigner au maximum ?",
+   "Combien d'heures au minimum pour un vacataire ?",
+   "Plafond de 12 heures pour les vacataires",
+   "Les heures des masters en activité sont-elles comprises ?"
+  ],
+  "keywords": [
+   "enseignant vacataire",
+   "heures d'enseignement",
+   "plafond",
+   "douze heures",
+   "deux heures"
+  ],
+  "a": "Oui. Sauf cas particulier, le nombre d'heures d'enseignement hebdomadaires d'un enseignant vacataire est d'au moins 2 heures et ne peut dépasser 12 heures ; les heures au-delà ne donnent pas lieu à rémunération horaire.\nCes heures comprennent celles des classes de licence de formation continue, des masters pour cadres en activité et du programme international de commerce et de gestion.\nFondement : Règlement de calcul des heures d'enseignement et de la rémunération horaire des enseignants de l'Université Soochow (東吳大學教師授課鐘點及鐘點費計算辦法), article 11.\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C27": {
+  "q": "Peut-on percevoir une rémunération horaire en revenant enseigner pendant un congé sans solde ou un congé sabbatique ?",
+  "alts": [
+   "Y a-t-il une rémunération si je reviens enseigner pendant mon congé sabbatique ?",
+   "En congé sans solde, peut-on enseigner et être payé ?",
+   "Rémunération horaire en congé payé",
+   "Plafond d'enseignement du président"
+  ],
+  "keywords": [
+   "congé sans solde",
+   "congé sabbatique",
+   "congé payé",
+   "retour pour enseigner",
+   "rémunération horaire",
+   "enseignement du président"
+  ],
+  "a": "Cela dépend du type de congé :\n1. L'enseignant en congé sans solde qui revient enseigner à l'Université peut percevoir une rémunération horaire distincte.\n2. L'enseignant en congé sabbatique ou en congé payé qui revient enseigner à l'Université ne perçoit pas de rémunération horaire distincte.\nPar ailleurs, l'enseignement du président est limité à 4 heures.\nFondement : Règlement de calcul des heures d'enseignement et de la rémunération horaire des enseignants de l'Université Soochow (東吳大學教師授課鐘點及鐘點費計算辦法), articles 9 et 10.\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C28": {
+  "q": "Lorsqu'un enseignant titulaire à temps plein se fait remplacer, qui paie la rémunération du remplaçant ?",
+  "alts": [
+   "Qui paie le remplaçant quand je prends un congé ?",
+   "L'Université prend-elle en charge les frais de remplacement ?",
+   "Rémunération du remplacement pendant un congé pour mission officielle",
+   "Coût du remplacement pendant un congé de maternité",
+   "Sur quel grade la rémunération du remplaçant est-elle fondée ?"
+  ],
+  "keywords": [
+   "remplacement",
+   "rémunération du remplaçant",
+   "congé",
+   "congé pour mission officielle",
+   "congé de maternité",
+   "heures supplémentaires"
+  ],
+  "a": "En principe, l'enseignant en congé s'en charge lui-même ; toutefois, pour certains types de congé, le remplacement est payé par l'Université.\n1. En cas de congé pour mission officielle (hors exécution d'un projet de recherche), de congé pour accident du travail, de congé de maternité, de congé prénatal, de congé pour examens prénatals et de paternité, de congé de mariage et de congé pour les fêtes et cérémonies des peuples autochtones, la rémunération du remplacement est payée par l'Université, après déduction des heures supplémentaires hebdomadaires de l'enseignant en congé.\n2. La rémunération du remplaçant est versée selon son grade ; s'il n'est pas enseignant de l'Université, il doit joindre un justificatif de qualification d'enseignant.\n3. Les cas de rattrapage ou de remplacement doivent être signalés par le département à la Direction des études pour enregistrement.\nFondement : Manuel des enseignants de l'année académique 2026 (ROC 115), I, 4, congés ; FAQ du Service du personnel, « Règles sur le remplacement des enseignants ».\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C29": {
+  "q": "Un enseignant vacataire en congé peut-il se faire remplacer ? Qui paie le remplacement ?",
+  "alts": [
+   "Comment gérer les cours d'un vacataire en congé ?",
+   "Rémunération du rattrapage d'un vacataire",
+   "Remplacement d'un vacataire en congé de maternité"
+  ],
+  "keywords": [
+   "enseignant vacataire",
+   "remplacement",
+   "rattrapage",
+   "congé de maternité",
+   "rémunération horaire"
+  ],
+  "a": "En principe, l'enseignant vacataire doit rattraper lui-même ses cours ; le remplacement par une autre personne n'est possible que pour certains types de congé.\n1. Pour le congé de maternité, le congé maladie demandé pour préserver la grossesse, le congé prénatal, le congé pour examens prénatals et de paternité, les cours concernés peuvent être organisés avec l'aide du département, ou l'enseignant peut, avec l'accord du directeur du département, faire assurer lui-même le remplacement par une personne qualifiée comme enseignant.\n2. Pour les autres types de congé, l'enseignant doit rattraper lui-même ; si cela est impossible en raison de circonstances particulières, un remplacement peut être autorisé par une demande spéciale approuvée par le président.\n3. La rémunération horaire du remplacement et du rattrapage des enseignants vacataires est versée par l'Université.\nFondement : Manuel des enseignants de l'année académique 2026 (ROC 115), I, 4, congés ; Règlement sur les congés des enseignants vacataires de l'Université Soochow (東吳大學兼任教師請假辦法).\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C30": {
+  "q": "L'invitation d'un universitaire extérieur à donner une conférence en cours affecte-t-elle la rémunération horaire de l'enseignant ?",
+  "alts": [
+   "Faut-il déduire la rémunération horaire quand on invite un intervenant extérieur ?",
+   "Rémunération horaire d'un intervenant extérieur",
+   "Comment compte une conférence d'un professionnel invité ?",
+   "Déduction de la rémunération horaire pour l'invitation d'un expert"
+  ],
+  "keywords": [
+   "intervenant extérieur",
+   "universitaire extérieur",
+   "conférence",
+   "retenue",
+   "rémunération horaire"
+  ],
+  "a": "Elle est traitée au prorata des heures de conférence de l'intervenant extérieur :\n1. Si les heures de conférence dépassent la moitié des heures de cours prévues, l'enseignant perçoit la moitié de la rémunération horaire pour cette matière.\n2. Si elles n'atteignent pas la moitié, la rémunération est versée au prorata des heures effectivement enseignées.\n3. L'enseignant titulaire à temps plein sans heures supplémentaires n'a pas de rémunération horaire à déduire.\n4. Les heures d'enseignement par crédit et par semestre sont comptées à raison de 16 heures ; si l'autorisation est accordée après le premier versement de la rémunération horaire du semestre, le décompte est effectué lors du dernier versement de fin de semestre.\nFondement : FAQ du Service du personnel, « Principes de versement de la rémunération horaire lorsqu'un enseignant invite des universitaires ou experts extérieurs à donner une conférence ou un exposé dans sa matière ».\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C31": {
+  "q": "Un professeur assistant nouvellement recruté peut-il demander une décharge d'heures d'enseignement ?",
+  "alts": [
+   "Décharge pour un professeur assistant à la première nomination",
+   "Décharge de recherche",
+   "Un nouvel enseignant peut-il enseigner 2 heures de moins ?",
+   "Décharge pour renforcer la recherche académique"
+  ],
+  "keywords": [
+   "décharge",
+   "professeur assistant",
+   "enseignant sous contrat de projet",
+   "recherche académique",
+   "première nomination",
+   "section des affaires de recherche"
+  ],
+  "a": "Oui. Les professeurs assistants et les enseignants sous contrat de projet nommés à compter du 1er août 2025 (ROC 114) peuvent, au cours de leurs 3 premières années, demander chaque année, pour l'année académique suivante, une décharge de 2 heures hebdomadaires sur les heures d'enseignement de base.\n1. Celui qui souhaite la décharge dès la première année de sa nomination peut faire déposer par son département, fin août (premier semestre) ou fin janvier (second semestre), le « Formulaire de demande pour affaires de recherche » à la Section des affaires de recherche.\n2. À partir de la deuxième année, les demandes sont reçues chaque année en octobre ; veuillez suivre les annonces de la Direction de la recherche et du développement.\n3. Pendant la période de décharge, l'enseignant doit assurer au moins un cours ; les personnes nommées plus tôt relèvent d'une autre version du règlement.\nFondement : Manuel des enseignants de l'année académique 2026 (ROC 115), III, 3, décharge d'heures d'enseignement ; Règlement de décharge d'heures d'enseignement pour renforcer la recherche académique des enseignants de l'Université Soochow (東吳大學提升教師學術研究減授授課時數辦法).\nCe point est traité par la Section des affaires de recherche de la Direction de la recherche et du développement, 林洺瀠 (poste 5223) ; pour le calcul des heures, veuillez contacter le Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Section des affaires de recherche, Direction de la recherche et du développement, 林洺瀠 (poste 5223) ; calcul des heures : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C32": {
+  "q": "Quel est le montant de la prime de fin d'année ? Quand est-elle versée ?",
+  "alts": [
+   "Combien de mois de prime de fin d'année ?",
+   "Quand la prime de fin d'année est-elle virée ?",
+   "Date de versement de la prime de fin d'année",
+   "Combien de mois de prime de fin d'année à l'Université ?",
+   "Comment la prime de fin d'année est-elle calculée ?",
+   "Combien de mois la prime de fin d'année représente-t-elle ?",
+   "Montant de la prime de fin d'année"
+  ],
+  "keywords": [
+   "prime de fin d'année",
+   "prime annuelle",
+   "un mois et demi",
+   "dix jours avant la veille du Nouvel An",
+   "barème de versement"
+  ],
+  "a": "Les agents en poste avant le 31 janvier de l'année concernée perçoivent 1,5 mois de salaire, versés dix jours avant la veille du Nouvel An lunaire.\n1. Le salaire de référence est celui du 1er décembre.\n2. Le salaire comprend le salaire de base, la prime de recherche académique (enseignants), la prime professionnelle (personnel administratif et ouvrier), la prime de fonction de direction et les indemnités salariales du personnel administratif et ouvrier.\n3. Sont concernés les enseignants et le personnel titulaires à temps plein encore en poste le 1er décembre de l'année concernée, ainsi que ceux qui, dans l'année, ont pris leur retraite, sont décédés en cours de fonctions ou ont été licenciés pour une cause autre que l'inaptitude.\nFondement : Règlement sur la prime de travail de fin d'année du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工年終工作獎金辦法), articles 1 à 3.\nContact : Service du personnel, 1re section, agent 陳語婕 (poste 5047).",
+  "contact": "Service du personnel, 1re section, agent 陳語婕 (poste 5047)"
+ },
+ "C33": {
+  "q": "Comment la prime de fin d'année est-elle calculée en cas de prise de fonctions en cours d'année ou de congé sans solde ?",
+  "alts": [
+   "Comment la prime est-elle calculée pour un nouvel agent ?",
+   "Proportion de la prime pour une arrivée en cours d'année",
+   "Prime de fin d'année pendant un congé sans solde",
+   "Prime et jours fractionnaires",
+   "Prime de fin d'année l'année de la retraite"
+  ],
+  "keywords": [
+   "prime de fin d'année",
+   "au prorata",
+   "prise de fonctions",
+   "congé sans solde",
+   "jours fractionnaires",
+   "retraite"
+  ],
+  "a": "Elle est versée au prorata du nombre de mois effectivement travaillés dans l'année.\n1. Pour ceux qui prennent leurs fonctions après le 1er février, la prime est versée au prorata des mois effectivement travaillés ; les jours fractionnaires de chaque mois sont additionnés, 30 jours comptant pour un mois, et le reliquat inférieur à 30 jours compte pour un mois.\n2. Pour les agents en congé sans solde, la prime est versée au prorata des mois effectivement travaillés dans l'année.\n3. Pour ceux qui ont pris leur retraite, sont décédés en cours de fonctions ou ont été licenciés pour une cause autre que l'inaptitude dans l'année, le salaire de référence est celui du dernier mois rémunéré ; les jours fractionnaires de service liés aux formalités de retraite ne sont pas payés.\n4. Les enseignants en congé sabbatique ou en congé payé perçoivent la prime selon le barème des enseignants titulaires à temps plein.\nFondement : Règlement sur la prime de travail de fin d'année du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工年終工作獎金辦法), articles 3 à 5.\nContact : Service du personnel, 1re section, agent 陳語婕 (poste 5047).",
+  "contact": "Service du personnel, 1re section, agent 陳語婕 (poste 5047)"
+ },
+ "C34": {
+  "q": "La prime de fin d'année du personnel administratif est-elle réduite en cas de blâme ou d'évaluation de catégorie C ?",
+  "alts": [
+   "Un blâme entraîne-t-il une retenue sur la prime ?",
+   "Prime de fin d'année en cas d'évaluation de catégorie C",
+   "Y a-t-il une prime en cas d'absence injustifiée ?",
+   "Prime d'un enseignant en infraction à la loi sur les enseignants"
+  ],
+  "keywords": [
+   "prime de fin d'année",
+   "blâme",
+   "évaluation C",
+   "absence injustifiée",
+   "réduction",
+   "suspension"
+  ],
+  "a": "Oui. Le personnel administratif et ouvrier qui, dans l'année, a reçu un blâme, a été absent sans justification ou a obtenu la catégorie C à l'évaluation, perçoit la prime selon les principes suivants :\n1. Un blâme cumulé après compensation avec les mérites : deux tiers de la prime.\n2. Deux blâmes cumulés : un tiers.\n3. Trois blâmes cumulés, un blâme majeur ou une absence injustifiée enregistrée : aucune prime pour l'année.\n4. Catégorie C à l'évaluation sans blâme ni absence injustifiée : aucune prime.\nL'enseignant qui a enfreint la réglementation relative à la loi sur les enseignants sans atteindre le seuil du licenciement, du non-renouvellement ou de la suspension, et dont le cas a été examiné par les comités d'évaluation des trois niveaux, voit sa prime réduite ou supprimée selon la décision rendue.\nFondement : Règlement sur la prime de travail de fin d'année du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工年終工作獎金辦法), articles 6 et 7.\nContact : Service du personnel, 1re section, agent 陳語婕 (poste 5047) ; pour l'évaluation du personnel administratif et ouvrier : Service du personnel, 1re section, chargé(e) de mission 盧佩君 (poste 5050).",
+  "contact": "Service du personnel, 1re section, agent 陳語婕 (poste 5047) ; évaluation du personnel administratif et ouvrier : Service du personnel, 1re section, chargé(e) de mission 盧佩君 (poste 5050)"
+ },
+ "C35": {
+  "q": "Les enseignants invités et le personnel de projet ont-ils droit à la prime de fin d'année ?",
+  "alts": [
+   "Prime de fin d'année d'un professeur invité",
+   "Prime d'un assistant de projet à temps plein",
+   "Un professeur invité à la première nomination a-t-il une prime ?"
+  ],
+  "keywords": [
+   "enseignant invité",
+   "professeur invité",
+   "personnel de projet",
+   "prime de fin d'année",
+   "prime de travail de fin d'année",
+   "règlement d'engagement contractuel"
+  ],
+  "a": "Les enseignants invités à la première nomination ne perçoivent pas la prime de travail de fin d'année ; ceux dont le contrat est renouvelé la perçoivent selon les règles applicables aux enseignants titulaires à temps plein.\nLa prime de travail de fin d'année du personnel de projet est régie par le « Règlement d'engagement du personnel de projet de l'Université Soochow » (東吳大學計畫人員約用辦法) et ne relève pas du présent règlement.\nFondement : Règlement sur la prime de travail de fin d'année du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工年終工作獎金辦法), article 1, alinéa 2, et article 8.\nContact : pour les enseignants invités, Service du personnel, 1re section, agent 陳語婕 (poste 5047) ; pour le personnel de projet, Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045).",
+  "contact": "Service du personnel, 1re section, agent 陳語婕 (poste 5047) ; personnel de projet : Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045)"
+ },
+ "C36": {
+  "q": "Quel est le barème des frais de déplacement pour les missions à l'intérieur du pays ?",
+  "alts": [
+   "Plafond de l'hébergement en mission",
+   "Combien d'indemnité de repas et de frais divers en mission ?",
+   "Comment déclarer les frais de transport d'une mission intérieure ?",
+   "Peut-on se faire rembourser l'essence si l'on conduit en mission ?",
+   "Barème des frais de déplacement"
+  ],
+  "keywords": [
+   "mission intérieure",
+   "frais de déplacement",
+   "hébergement",
+   "repas et frais divers",
+   "frais de transport",
+   "Tzu-Chiang"
+  ],
+  "a": "Les frais de déplacement des missions à l'intérieur du pays sont versés aux taux suivants :\n1. Hébergement : sans distinction de grade, remboursement des frais réels sur justificatif, dans la limite de 2 000 TWD par jour.\n2. Repas et frais divers : 400 TWD par jour lorsque l'itinéraire de mission, trajets aller-retour compris, dépasse 8 heures, et 200 TWD pour 8 heures ou moins ; si le retour a lieu après minuit, un jour supplémentaire peut être versé.\n3. Transport : que l'on voyage en train, en autocar ou avec un véhicule personnel, le remboursement est fait au tarif du train Tzu-Chiang de l'Administration des chemins de fer de Taïwan sur le même trajet ; en cas de contrainte de temps ou lorsque cela réduit les frais d'hébergement, un vol intérieur ou le train à grande vitesse peut être utilisé.\nFondement : Normes de versement des frais de mission, d'heures supplémentaires et de service de garde du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員出差、加班、值勤支給標準), partie missions.\nContact : Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045).",
+  "contact": "Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045)"
+ },
+ "C37": {
+  "q": "Quelle est la différence entre « sortie officielle » et « mission » ? Peut-on déclarer un taxi ?",
+  "alts": [
+   "Une démarche officielle dans la ville de Taipei est-elle une mission ?",
+   "Peut-on prendre un taxi lors d'une sortie officielle ?",
+   "Frais de déplacement d'une démarche à New Taipei",
+   "Quels frais déclarer pour une sortie officielle ?"
+  ],
+  "keywords": [
+   "sortie officielle",
+   "mission",
+   "congé pour mission officielle",
+   "taxi",
+   "ville de Taipei",
+   "ville de New Taipei"
+  ],
+  "a": "Les déplacements pour affaires officielles dans la ville de Taipei et la ville de New Taipei sont des « sorties officielles » ; ceux effectués dans les autres villes et comtés sont des « missions ».\n1. Une mission donne droit au remboursement des frais de transport, d'hébergement, de repas et frais divers.\n2. Pour une sortie officielle, seuls les frais de transports en commun ou de stationnement peuvent être remboursés sur justificatifs ; le taxi n'est autorisé que si l'urgence de l'affaire le justifie et avec l'approbation du responsable de l'unité.\n3. Lorsque l'unité organisatrice fournit gratuitement l'hébergement et le transport, seuls les repas et frais divers peuvent être demandés.\nFondement : Normes de versement des frais de mission, d'heures supplémentaires et de service de garde du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員出差、加班、值勤支給標準), missions, II, règles de demande.\nContact : Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045).",
+  "contact": "Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045)"
+ },
+ "C38": {
+  "q": "Quelles sont les règles sur les heures supplémentaires du personnel administratif ? Peuvent-elles être converties en repos compensateur ?",
+  "alts": [
+   "Comment demander des heures supplémentaires ?",
+   "Délai du repos compensateur",
+   "Combien d'heures supplémentaires au maximum par mois ?",
+   "Plafond des heures supplémentaires les jours fériés",
+   "Comment les heures supplémentaires sont-elles payées ?"
+  ],
+  "keywords": [
+   "heures supplémentaires",
+   "repos compensateur",
+   "formulaire de demande d'heures supplémentaires",
+   "46 heures",
+   "plafond d'heures"
+  ],
+  "a": "Le personnel administratif qui, sur instruction de son responsable, traite des affaires officielles en dehors des heures de travail est considéré comme effectuant des heures supplémentaires, qui peuvent ensuite être compensées par un repos ; ce repos doit être pris dans l'année suivant la date des heures supplémentaires (sauf cas particulier approuvé à titre exceptionnel).\n1. Il faut remplir au préalable un formulaire de demande d'heures supplémentaires, approuvé par le responsable de l'unité.\n2. Les jours ouvrés, les heures sont comptées au-delà de 8 heures cumulées, dans la limite de 4 heures ; les jours non ouvrés, la limite est de 8 heures.\n3. Le décompte est mensuel, par unité d'une heure, toute fraction dépassant une demi-heure comptant pour 1 heure ; le total mensuel ne peut dépasser 46 heures, et le nombre de jours de travail par semaine ne peut dépasser 6 jours consécutifs.\nLes normes de versement ne prévoient pas de taux de rémunération des heures supplémentaires ; pour connaître les modalités de paiement, veuillez contacter le service responsable.\nFondement : Normes de versement des frais de mission, d'heures supplémentaires et de service de garde du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員出差、加班、值勤支給標準), heures supplémentaires.\nContact : Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045) ; pour la gestion des présences : Service du personnel, 1re section, chargé(e) de mission 盧佩君 (poste 5050).",
+  "contact": "Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045) ; présences : Service du personnel, 1re section, chargé(e) de mission 盧佩君 (poste 5050)"
+ },
+ "C39": {
+  "q": "Les personnes percevant une prime de direction peuvent-elles déclarer des heures supplémentaires ? Peut-on compenser une mission un jour non ouvré ? Quel est le montant de l'indemnité de garde ?",
+  "alts": [
+   "Un responsable peut-il demander des heures supplémentaires ?",
+   "Repos compensateur pour une mission le week-end",
+   "Peut-on encore déclarer des heures supplémentaires avec une indemnité de nuit ?",
+   "Les missions à l'étranger donnent-elles droit aux heures supplémentaires ?",
+   "Combien est payé un poste de garde de sécurité du campus ?"
+  ],
+  "keywords": [
+   "prime de direction",
+   "heures supplémentaires",
+   "repos compensateur",
+   "jour non ouvré",
+   "mission à l'étranger",
+   "indemnité de travail spécial",
+   "garde de sécurité du campus",
+   "1 500 yuans"
+  ],
+  "a": "Celui qui perçoit déjà une prime de direction, ou une indemnité de travail spécial ou de nuit pour une tâche particulière, ne peut plus déclarer d'heures supplémentaires par une demande distincte pour la même tâche.\n1. Le personnel administratif envoyé en mission un jour non ouvré peut, outre les frais de mission, demander un repos compensateur.\n2. Les jours non ouvrés sont déterminés selon le calendrier de l'Université ; lorsque l'unité établit un tableau de service distinct, celui-ci s'applique.\n3. Les missions officielles à l'étranger ne donnent pas droit à la rémunération des heures supplémentaires.\n4. Le service de garde de sécurité du campus donne droit à 1 500 TWD par poste de garde.\nFondement : Normes de versement des frais de mission, d'heures supplémentaires et de service de garde du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員出差、加班、值勤支給標準), heures supplémentaires, 5 à 7, et garde de sécurité du campus ; Règlement sur les missions à l'étranger du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員國外出差規則), article 3.\nContact : Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045).",
+  "contact": "Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045)"
+ },
+ "C40": {
+  "q": "Quels frais peut-on déclarer pour une mission à l'étranger ?",
+  "alts": [
+   "Frais de déplacement pour un colloque à l'étranger",
+   "Règles des missions à l'étranger",
+   "Peut-on voyager en classe affaires à l'étranger ?",
+   "Quelles pièces joindre au billet d'avion pour une mission à l'étranger ?"
+  ],
+  "keywords": [
+   "mission à l'étranger",
+   "frais de transport",
+   "frais de séjour",
+   "frais de bureau",
+   "classe économique",
+   "billet d'avion",
+   "carte d'embarquement"
+  ],
+  "a": "Les frais de mission à l'étranger se répartissent en trois catégories : frais de transport, frais de séjour ou indemnité de mission à l'étranger, et frais de bureau.\n1. Transport : avion, bateau, transport terrestre public de longue distance et trajets aller-retour vers l'aéroport ; sauf le président, qui peut voyager en classe affaires, la classe économique est la règle.\n2. Pour le remboursement d'un billet d'avion, il faut joindre le talon du billet ou le billet électronique, le talon de la carte d'embarquement (ou une copie du passeport, ou un justificatif de vol) et un justificatif d'achat ou un reçu d'encaissement pour compte.\n3. Les frais de séjour sont versés selon le « Tableau des montants journaliers de frais de séjour des personnes envoyées en mission dans les différentes régions à l'étranger par les organes du gouvernement central » du Yuan exécutif.\n4. Les frais de bureau comprennent les frais de passeport, de visa et autres formalités, d'assurance, d'inscription ou de participation, les cadeaux, frais de représentation et frais divers, remboursés au réel sur justificatifs.\nSi l'organisme qui finance ou commande la mission prévoit d'autres règles, elles s'appliquent.\nFondement : Règlement sur les missions à l'étranger du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員國外出差規則), articles 1 et 2.\nContact : Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045).",
+  "contact": "Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045)"
+ },
+ "C41": {
+  "q": "Comment les frais de séjour d'une mission à l'étranger sont-ils calculés ? Que faire si l'organisateur fournit repas et logement ?",
+  "alts": [
+   "Montants journaliers pour les missions à l'étranger",
+   "De combien les frais de séjour sont-ils réduits si repas et logement sont fournis ?",
+   "Quel jour utiliser pour le taux de change d'une mission à l'étranger ?",
+   "Frais de séjour lorsqu'on traverse deux régions",
+   "Frais de séjour dans une région non listée"
+  ],
+  "keywords": [
+   "frais de séjour",
+   "montant journalier",
+   "repas et logement fournis",
+   "taux de change",
+   "Banque de Taïwan",
+   "mission à l'étranger"
+  ],
+  "a": "Pour une mission individuelle, les frais sont versés selon le tableau des montants journaliers du Yuan exécutif ; lorsque repas et logement sont pris en charge par ailleurs, ils sont réduits proportionnellement.\n1. Repas et logement fournis : 10 % sont versés ; logement fourni sans repas : 40 % ; repas fournis sans logement : 70 %.\n2. Lorsque les repas fournis sont inférieurs à trois, les repas du matin, du midi et du soir manquants sont compensés respectivement à hauteur de 6 %, 12 % et 12 % du montant journalier.\n3. Si l'on traverse deux régions ou plus dans la même journée, la région de la nuitée de ce jour prévaut ; pour une région non listée dans le tableau, on se réfère à la région la plus proche.\n4. Le jour de départ et le jour de retour comptent ensemble pour un jour ; le remboursement s'effectue au taux de vente au comptant du dollar américain de la Banque de Taïwan de la veille du départ, ou au taux de change effectif si la devise a été achetée au préalable.\nFondement : Règlement sur les missions à l'étranger du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員國外出差規則), article 2, point 2.\nContact : Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045).",
+  "contact": "Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045)"
+ },
+ "C42": {
+  "q": "Comment déclarer les frais de séjour lorsqu'on emmène des étudiants à l'étranger ou lors d'une mission de groupe de deux personnes ou plus ?",
+  "alts": [
+   "Indemnité de mission de groupe",
+   "Financement pour emmener des étudiants à l'étranger",
+   "Frais de séjour de deux enseignants voyageant ensemble",
+   "Indemnité de mission à l'étranger de 1 500"
+  ],
+  "keywords": [
+   "mission de groupe",
+   "indemnité de mission à l'étranger",
+   "emmener des étudiants à l'étranger",
+   "frais réels",
+   "1 500 yuans"
+  ],
+  "a": "Pour les missions de groupe (2 personnes ou plus, y compris 2 enseignants ou agents ou plus accompagnant des étudiants à l'étranger), que l'on soit chef de délégation ou membre, les frais de repas et d'hébergement sont remboursés au réel et aucun frais de séjour distinct n'est versé.\n1. Pour la partie officielle de l'itinéraire (hors détours touristiques), une indemnité de mission à l'étranger de 1 500 TWD par jour peut être perçue, couvrant les courts trajets en transports en commun sur place et les autres frais de la vie courante.\n2. Lorsqu'un seul enseignant ou agent accompagne des étudiants à l'étranger, la mission est considérée comme individuelle et les frais sont versés selon le tableau des montants journaliers.\nFondement : Règlement sur les missions à l'étranger du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員國外出差規則), article 2, point 2, sous-points 5 et 6.\nContact : Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045).",
+  "contact": "Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045)"
+ },
+ "C43": {
+  "q": "L'Université verse-t-elle une aide aux obsèques en cas de décès en cours de fonctions d'un enseignant ou agent ?",
+  "alts": [
+   "Frais funéraires pour un collègue décédé",
+   "Combien de mois d'aide aux obsèques en cas de décès en fonctions ?",
+   "Qui peut percevoir l'aide aux obsèques ?",
+   "Comment le montant du salaire pour les obsèques est-il calculé ?"
+  ],
+  "keywords": [
+   "aide aux obsèques",
+   "frais funéraires",
+   "décès en fonctions",
+   "héritier",
+   "montant du salaire"
+  ],
+  "a": "Oui. En cas de décès en cours de fonctions d'un enseignant ou agent titulaire à temps plein de l'effectif régulier, une aide aux obsèques est versée selon l'ancienneté :\n1. Moins de 2 ans : 1 mois de salaire.\n2. De 2 ans à moins de 5 ans : 2 mois.\n3. De 5 ans à moins de 10 ans : 3 mois.\n4. 10 ans et plus : 4 mois.\nLe salaire de référence est celui du mois du décès, comprenant le salaire de base, la prime de recherche académique des enseignants ou la prime professionnelle du personnel administratif et ouvrier, et la prime de direction. L'aide est perçue par les héritiers selon l'ordre prévu par le Code civil, ou, en l'absence d'héritier, par la personne qui a organisé les obsèques.\nFondement : Règlement sur l'aide aux obsèques du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工喪葬補助辦法), articles 2 à 5.\nContact : Service du personnel, 2e section, agent 王上綿 (poste 5043).",
+  "contact": "Service du personnel, 2e section, agent 王上綿 (poste 5043)"
+ },
+ "C44": {
+  "q": "Les enseignants et agents dont les enfants étudient à l'Université peuvent-ils demander une aide aux frais de scolarité ?",
+  "alts": [
+   "Réduction des frais de scolarité pour les enfants à l'Université Soochow",
+   "Condition de résultats pour l'aide aux frais de scolarité des enfants",
+   "Aide pour les enfants en master ou doctorat",
+   "Récompense pour les enfants étudiant à l'Université"
+  ],
+  "keywords": [
+   "enfants",
+   "aide aux frais de scolarité",
+   "frais par crédit",
+   "études à l'Université",
+   "résultats",
+   "quatre-vingts pour cent"
+  ],
+  "a": "Oui. Lorsque les enfants d'un enseignant ou agent titulaire à temps plein de l'effectif régulier étudient à l'Université et que leurs résultats remplissent les conditions suivantes, une aide couvrant la totalité des frais de scolarité ou 80 % des frais par crédit peut être demandée :\n1. Licence ou licence de formation continue : moyenne des résultats d'au moins 70 points ou classement dans les 50 % supérieurs de la classe.\n2. Master, doctorat ou master pour cadres en activité : moyenne des résultats d'au moins 75 points ou classement dans les 50 % supérieurs de la classe.\n3. Le demandeur ne doit avoir aucun manquement à son contrat (règlement de travail) enregistré ; la demande est impossible pendant une suspension.\n4. La demande doit être déposée au plus tard à la fin du semestre suivant le semestre d'études concerné.\nLe formulaire de demande est à télécharger sur le site du Service du personnel, rubrique « Téléchargement de formulaires », catégorie protection sociale.\nFondement : Règlement de récompense des études à l'Université du personnel enseignant et administratif et de leurs enfants (東吳大學教職員工暨其子女就讀本校獎勵辦法), articles 2, 3, 5 et 6.\nContact : Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045).",
+  "contact": "Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045)"
+ },
+ "C45": {
+  "q": "Les enseignants et agents qui étudient eux-mêmes à l'Université peuvent-ils obtenir une aide aux frais de scolarité ?",
+  "alts": [
+   "Aide aux frais d'un master pour cadres en activité pour le personnel",
+   "Un enseignant étudiant à Soochow peut-il obtenir une réduction ?",
+   "Récompense pour les études personnelles à l'Université",
+   "Aide aux frais par crédit pour la formation du personnel",
+   "Peut-on demander une aide si l'on bénéficie d'une autre exonération ?"
+  ],
+  "keywords": [
+   "études personnelles",
+   "formation en cours d'emploi",
+   "aide aux frais de scolarité",
+   "frais par crédit",
+   "évaluation de catégorie A"
+  ],
+  "a": "Oui. Lorsque les enseignants et agents titulaires à temps plein de l'effectif régulier étudient eux-mêmes à l'Université et que leurs résultats remplissent les conditions suivantes, une aide couvrant la totalité des frais de scolarité ou 80 % des frais par crédit peut être demandée :\n1. Licence, licence de formation continue ou cours à crédits de niveau licence : moyenne des résultats d'au moins 75 points.\n2. Master, doctorat, master pour cadres en activité ou cours à crédits de niveau master : moyenne des résultats d'au moins 80 points.\n3. Pour le personnel administratif et ouvrier, la dernière évaluation doit être de catégorie A, et le responsable de l'unité doit confirmer que les études n'ont pas affecté le travail.\n4. La demande doit être déposée au plus tard à la fin du semestre suivant le semestre d'études concerné.\n5. Celui qui a déjà obtenu une exonération d'un autre organisme ne peut pas cumuler la demande ; si ce montant est inférieur à l'aide de l'Université, il peut demander la différence ; tout trop-perçu doit être restitué.\nFondement : Règlement de récompense des études à l'Université du personnel enseignant et administratif et de leurs enfants (東吳大學教職員工暨其子女就讀本校獎勵辦法), articles 2 à 4 et 7.\nContact : Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045).",
+  "contact": "Service du personnel, 1re section, chargé(e) de mission 游艷麗 (poste 5045)"
+ },
+ "C46": {
+  "q": "Quels avantages le Comité de protection sociale du personnel enseignant et administratif propose-t-il ?",
+  "alts": [
+   "Quelles aides le comité de protection sociale accorde-t-il ?",
+   "Liste des avantages sociaux du personnel de l'Université",
+   "Contenu du règlement de protection sociale",
+   "Quels sont les avantages sociaux ?"
+  ],
+  "keywords": [
+   "comité de protection sociale",
+   "avantages sociaux",
+   "examen médical",
+   "aide aux clubs",
+   "voyages et activités"
+  ],
+  "a": "Les avantages sociaux du personnel enseignant et administratif titulaire à temps plein de l'Université sont les suivants :\n1. Aide pour les examens de santé.\n2. Condoléances en cas de sinistre majeur et de maladie ou blessure grave.\n3. Aide en cas de licenciement et aide à la retraite.\n4. Subvention aux clubs du personnel enseignant et administratif.\n5. Voyages, activités et autres.\nLe site du Service du personnel comporte aussi des rubriques sur les offres du comité, l'adhésion entreprise au train à grande vitesse et les informations sur les clubs.\nFondement : Règlement de protection sociale du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工福利辦法), articles 2 et 4 ; site du Service du personnel, « Avantages sociaux ».\nContact : Service du personnel, 2e section, agent 王上綿 (poste 5043).",
+  "contact": "Service du personnel, 2e section, agent 王上綿 (poste 5043)"
+ },
+ "C47": {
+  "q": "Quels sont les montants des aides et des indemnités de condoléances du comité de protection sociale ?",
+  "alts": [
+   "Montant de l'indemnité en cas de maladie ou blessure grave",
+   "Indemnité en cas de catastrophe naturelle",
+   "Combien d'aide à la retraite par année ?",
+   "Aide en cas de licenciement pour maladie",
+   "Montant de la subvention aux clubs",
+   "L'Université verse-t-elle une aide à la retraite en plus ?"
+  ],
+  "keywords": [
+   "indemnité de condoléances",
+   "sinistre majeur",
+   "maladie ou blessure grave",
+   "aide à la retraite",
+   "aide en cas de licenciement",
+   "subvention aux clubs",
+   "licenciement pour maladie"
+  ],
+  "a": "Les montants prévus par le règlement de protection sociale sont les suivants :\n1. Aide pour l'examen de santé : 1 500 TWD au maximum par année académique.\n2. Condoléances en cas de sinistre majeur (incendie, inondation, typhon, séisme) : 50 000 TWD au maximum.\n3. Condoléances en cas de maladie ou blessure grave : visite de la présidente ou du président du comité, avec une somme de 3 000 à 10 000 TWD selon la gravité.\n4. Aide en cas de licenciement pour maladie : un mois de plein salaire au moment du licenciement.\n5. Aide à la retraite : 2 000 TWD pour chaque année complète d'ancienneté à l'Université.\n6. Subvention aux clubs : 2 000 TWD par club et par semestre.\nEn cas de déficit ou d'excédent du fonds, des ajustements peuvent être décidés avec l'accord d'au moins deux tiers de l'ensemble des membres du comité. La procédure de demande suit le règlement d'application du règlement de protection sociale.\nFondement : Règlement de protection sociale du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工福利辦法), articles 5 et 8.\nContact : Service du personnel, 2e section, agent 王上綿 (poste 5043).",
+  "contact": "Service du personnel, 2e section, agent 王上綿 (poste 5043)"
+ },
+ "C48": {
+  "q": "L'Université accorde-t-elle une aide si l'on passe un bilan de santé à l'hôpital de son propre chef ?",
+  "alts": [
+   "Comment demander l'aide pour le bilan de santé ?",
+   "Combien peut-on déclarer pour un bilan de santé à ses frais ?",
+   "Aide pour l'examen de santé de 1 500",
+   "Conditions de l'aide pour le bilan de santé du personnel"
+  ],
+  "keywords": [
+   "aide pour le bilan de santé",
+   "examen de santé",
+   "1 500 yuans",
+   "reçu",
+   "loi sur la sécurité et la santé au travail"
+  ],
+  "a": "Oui. Le personnel enseignant et administratif qui a passé et terminé l'examen de santé organisé par l'Université conformément à la loi sur la sécurité et la santé au travail, et qui passe en outre un bilan de santé dans un établissement médical agréé, peut demander chaque année académique, sur présentation du reçu, une aide d'au plus 1 500 TWD.\nFondement : Règlement de protection sociale du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工福利辦法), article 5, point 1.\nContact : Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052) ; pour le versement de l'aide du comité : Service du personnel, 2e section, agent 王上綿 (poste 5043).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052) ; comité de protection sociale : Service du personnel, 2e section, agent 王上綿 (poste 5043)"
+ },
+ "C49": {
+  "q": "Quels examens médicaux les nouveaux enseignants et agents doivent-ils passer ? Peut-on en être dispensé ?",
+  "alts": [
+   "Faut-il passer un examen médical à l'arrivée ?",
+   "Contenu de l'examen médical des nouveaux agents",
+   "Un bilan de santé antérieur peut-il être utilisé ?",
+   "Délai de l'examen médical"
+  ],
+  "keywords": [
+   "examen médical",
+   "nouvel agent",
+   "bilan de santé",
+   "dispense",
+   "radiographie thoracique"
+  ],
+  "a": "Les nouveaux enseignants et agents doivent remettre un rapport d'examen médical lors de leur engagement ; il comprend l'enquête sur les antécédents médicaux, la taille, le poids, le tour de taille, la vue, l'audition, la tension artérielle, l'examen physique, la radiographie thoracique, l'analyse d'urine, ainsi que les analyses de sang et de biochimie sanguine.\nCelui dont le dernier bilan de santé ne remonte pas à plus que les délais suivants peut, sur présentation d'un justificatif, être dispensé de l'examen médical général :\n1. Personnes de 65 ans révolus : une fois par an.\n2. De 40 ans à moins de 65 ans : une fois tous les trois ans.\n3. Moins de 40 ans : une fois tous les cinq ans.\nVeuillez utiliser le « Formulaire de confirmation des examens médicaux généraux (spéciaux) des nouveaux agents de l'Université Soochow » (東吳大學新進人員一般（特殊）體格檢查項目確認表).\nFondement : site du Service du personnel, « Contenu et explications de l'examen médical ».\nContact : Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052)"
+ },
+ "C50": {
+  "q": "Quelles garanties l'assurance de groupe de l'Université prévoit-elle dans la partie prise en charge par l'Université ?",
+  "alts": [
+   "Que couvre l'assurance de groupe prise en charge ?",
+   "Quelles assurances l'Université a-t-elle souscrites pour nous ?",
+   "Quelle compagnie d'assurance pour l'assurance de groupe ?",
+   "Capitaux assurés de l'assurance de groupe prise en charge"
+  ],
+  "keywords": [
+   "assurance de groupe",
+   "partie prise en charge",
+   "Cathay Life",
+   "assurance vie temporaire",
+   "assurance maladies graves"
+  ],
+  "a": "Depuis le 1er août 2025 (ROC 114), l'Université gère l'assurance de groupe en partenariat avec Cathay Life ; dans la partie prise en charge, l'Université paie la prime (465 TWD par personne et par mois) pour les enseignants et agents titulaires à temps plein en poste.\nLes garanties de la partie prise en charge sont les suivantes :\n1. Assurance vie temporaire : 800 000 TWD.\n2. Assurance maladies graves : 200 000 TWD.\n3. Assurance dommages corporels spécifiques : 1 000 000 TWD.\n4. Assurance frais médicaux en cas d'accident : 10 000 TWD.\n5. Assurance hospitalisation forfaitaire et assurance santé cancer : indemnité journalière.\nFondement : site du Service du personnel, « Assurance de groupe ».\nContact : Service du personnel, 2e section, agent 王上綿 (poste 5043).",
+  "contact": "Service du personnel, 2e section, agent 王上綿 (poste 5043)"
+ },
+ "C51": {
+  "q": "Peut-on souscrire à ses frais l'assurance de groupe pour des membres de sa famille ?",
+  "alts": [
+   "Formule d'assurance de groupe à la charge de l'assuré",
+   "Ajouter mes parents à l'assurance de groupe",
+   "Mon conjoint peut-il être couvert par l'assurance de groupe de l'Université ?",
+   "Les retraités peuvent-ils adhérer à l'assurance de groupe ?",
+   "Comment la prime personnelle est-elle prélevée ?"
+  ],
+  "keywords": [
+   "assurance de groupe",
+   "formule à la charge de l'assuré",
+   "ayants droit",
+   "adhésion",
+   "retraité",
+   "prélèvement sur le salaire"
+  ],
+  "a": "Oui. La formule à la charge de l'assuré s'adresse aux enseignants et agents titulaires à temps plein de l'Université (retraités compris) et à leurs ayants droit (parents, conjoint, enfants).\n1. La prime est prélevée sur le salaire mensuel.\n2. L'assurance vie temporaire et l'assurance maladies graves peuvent être souscrites jusqu'à 70 ans, les autres garanties jusqu'à 80 ans.\n3. Pour les capitaux, les tarifs et la déclaration de santé, veuillez télécharger sur le site du Service du personnel, rubrique « Téléchargement de formulaires », catégorie assurance de groupe, la « Notice de la formule à la charge de l'assuré de l'assurance de groupe et déclaration de santé pour l'adhésion » (團體保險自費案簡明書暨加保健康告知聲明書).\nFondement : site du Service du personnel, « Assurance de groupe ».\nContact : Service du personnel, 2e section, agent 王上綿 (poste 5043).",
+  "contact": "Service du personnel, 2e section, agent 王上綿 (poste 5043)"
+ },
+ "C52": {
+  "q": "Comment demander l'indemnisation de l'assurance de groupe ? Quelles pièces faut-il ?",
+  "alts": [
+   "Procédure d'indemnisation de l'assurance de groupe",
+   "Comment demander l'assurance de groupe en cas d'hospitalisation ?",
+   "Pièces pour l'indemnisation des frais médicaux en cas d'accident",
+   "Délai de versement de l'indemnisation de l'assurance de groupe",
+   "Que joindre pour une fracture ?"
+  ],
+  "keywords": [
+   "indemnisation de l'assurance de groupe",
+   "formulaire de demande d'indemnisation",
+   "certificat médical",
+   "reçu",
+   "radiographie",
+   "rapport anatomopathologique"
+  ],
+  "a": "Veuillez remplir, signer et apposer votre sceau sur le formulaire de demande d'indemnisation de l'assurance de groupe, puis le remettre au Service du personnel avec le certificat médical et les reçus des frais ; la compagnie d'assurance vire l'indemnité sur le compte indiqué par l'assuré dans les 15 jours.\n1. Indemnité de frais médicaux en cas d'accident : formulaire de demande, certificat médical (si vous avez consulté deux établissements ou plus, joindre les originaux de chacun), relevé détaillé des soins et originaux et copies des reçus.\n2. Indemnité forfaitaire d'hospitalisation : formulaire de demande, certificat médical.\n3. En cas de fracture accidentelle, joindre les radiographies ou un disque ; pour un premier cancer, joindre le rapport anatomopathologique.\nLe formulaire est à télécharger sur le site du Service du personnel, rubrique « Téléchargement de formulaires », catégorie assurance de groupe.\nFondement : site du Service du personnel, « Assurance de groupe », III et IV.\nContact : Service du personnel, 2e section, agent 王上綿 (poste 5043).",
+  "contact": "Service du personnel, 2e section, agent 王上綿 (poste 5043)"
+ },
+ "C53": {
+  "q": "Quelles sont les prestations de l'assurance des fonctionnaires et enseignants (公保) ?",
+  "alts": [
+   "Prestations de l'assurance des fonctionnaires et enseignants",
+   "Que peut-on percevoir de l'assurance 公保 ?",
+   "Prestation de vieillesse de l'assurance 公保",
+   "Prestation de maternité de l'assurance 公保"
+  ],
+  "keywords": [
+   "assurance 公保",
+   "assurance des fonctionnaires et enseignants",
+   "prestation de vieillesse",
+   "prestation d'invalidité",
+   "prestation de décès",
+   "prestation de maternité"
+  ],
+  "a": "Les prestations de l'assurance 公保 comprennent les prestations de vieillesse, d'invalidité, de décès et de maternité, ainsi que l'indemnité de congé parental sans solde et l'indemnité d'obsèques des ayants droit.\n1. Le droit de réclamer s'éteint si on ne l'exerce pas dans les 10 ans suivant la date à laquelle la prestation pouvait être demandée.\n2. Celui qui a cotisé 30 ans doit toujours payer la part à sa charge des cotisations de l'assurance 公保 et de l'Assurance maladie nationale.\nFondement : FAQ du Service du personnel (assurances 公保, Assurance du travail, Assurance maladie nationale), « Quelles sont les prestations de l'assurance 公保 », etc.\nPour les affaires d'assurance 公保 du personnel de l'effectif régulier, contact : Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042)"
+ },
+ "C54": {
+  "q": "Comment la prestation de vieillesse de l'assurance 公保 est-elle calculée ?",
+  "alts": [
+   "Combien de mois de prestation de vieillesse 公保 ?",
+   "Comment l'ancienneté 公保 est-elle comptée pour la prestation de vieillesse ?",
+   "Peut-on percevoir la prestation de vieillesse en quittant son poste avec retrait de l'assurance ?",
+   "Maximum de 36 mois pour l'assurance 公保"
+  ],
+  "keywords": [
+   "assurance 公保",
+   "prestation de vieillesse",
+   "1,2 mois",
+   "36 mois",
+   "départ avec retrait de l'assurance",
+   "ancienneté d'assurance"
+  ],
+  "a": "Pour l'assurance 公保, chaque année complète d'ancienneté d'assurance donne droit à 1,2 mois de prestation, dans la limite de 36 mois ; les mois incomplets d'une année sont versés au prorata.\n1. Les années avant et après la modification de la loi sont additionnées : les anciennes normes s'appliquent avant la modification, les nouvelles après, le total restant plafonné à 36 mois.\n2. Celui qui a cotisé 15 ans et a 55 ans révolus, et qui quitte son poste avec retrait de l'assurance, peut aussi la demander ; le « départ avec retrait de l'assurance » désigne un départ pour une cause autre que la retraite ou le licenciement (démission, révocation, destitution) sans nouvelle adhésion dans les 30 jours, hors suspension de contrat, mise en disponibilité ou congé sans solde.\n3. Le versement unique peut se faire par virement direct, avec une copie de la page de couverture du livret bancaire de l'intéressé.\nFondement : FAQ du Service du personnel, « Comment la prestation de vieillesse de l'assurance 公保 est-elle calculée », etc.\nContact : Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042)"
+ },
+ "C55": {
+  "q": "Comment demander l'indemnité d'obsèques des ayants droit de l'assurance 公保 ? Combien de mois peut-on percevoir ?",
+  "alts": [
+   "Aide 公保 au décès d'un parent",
+   "Prestation de décès d'un ayant droit de l'assurance 公保",
+   "Pièces pour l'indemnité d'obsèques d'un ayant droit",
+   "Indemnité 公保 au décès d'un enfant"
+  ],
+  "keywords": [
+   "assurance 公保",
+   "indemnité d'obsèques des ayants droit",
+   "parents",
+   "conjoint",
+   "enfants",
+   "traitement assuré"
+  ],
+  "a": "Au décès des parents, du conjoint ou d'un enfant de moins de 25 ans dont la naissance a été enregistrée, l'assuré de l'assurance 公保 peut demander l'indemnité d'obsèques des ayants droit.\n1. Parents ou conjoint : 3 mois ; enfant de 12 ans à moins de 25 ans : 2 mois ; enfant de moins de 12 ans : 1 mois, calculés sur le traitement (salaire) assuré du mois du décès de l'ayant droit.\n2. Il faut joindre le formulaire de demande de prestation en espèces, un reçu (pour un virement direct, une copie de la page de couverture du livret bancaire), l'acte de décès, un extrait du registre d'état civil portant enregistrement du décès de l'ayant droit et un extrait du registre du foyer actuel de l'assuré.\n3. Lorsque des membres de la famille du même ayant droit sont tous assurés, ils doivent convenir qu'une seule personne présente la demande, avec une déclaration sur l'honneur.\nFondement : FAQ du Service du personnel, questions sur l'indemnité d'obsèques des ayants droit de l'assurance 公保.\nContact : Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042)"
+ },
+ "C56": {
+  "q": "Comment les prestations de décès et d'invalidité de l'assurance 公保 sont-elles calculées ?",
+  "alts": [
+   "Combien de mois de prestation de décès 公保 ?",
+   "Prestation d'invalidité 公保",
+   "Rente de survivants 公保",
+   "Ordre des bénéficiaires de la prestation de décès 公保"
+  ],
+  "keywords": [
+   "assurance 公保",
+   "prestation de décès",
+   "prestation d'invalidité",
+   "rente de survivants",
+   "bénéficiaire"
+  ],
+  "a": "Selon les règles de l'assurance 公保 rassemblées par le Service du personnel :\n1. Prestation unique de décès : décès par maladie ou accident, 30 mois ; 36 mois pour 20 ans de cotisation ou plus ; décès en service, 36 mois. Le conjoint perçoit la moitié, le reste est réparti à parts égales selon l'ordre suivant : enfants, parents, grands-parents, frères et sœurs.\n2. Rente de survivants : sur la moyenne du traitement (salaire) assuré des dix dernières années, 0,75 % par année complète, jusqu'à 26,25 %.\n3. Prestation d'invalidité : calculée sur la moyenne du traitement (salaire) assuré des 6 mois précédant le mois où l'invalidité permanente est établie ; invalidité totale en service, 36 mois, semi-invalidité, 18 mois, invalidité partielle, 8 mois ; pour une cause accidentelle ou une maladie, respectivement 30, 15 et 6 mois.\nCelui qui a déjà perçu la prestation de vieillesse voit déduire de la prestation de décès les mois ou l'ancienneté déjà indemnisés.\nFondement : FAQ du Service du personnel (prestation de décès et prestation d'invalidité de l'assurance 公保).\nContact : Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042)"
+ },
+ "C57": {
+  "q": "Quels membres de ma famille puis-je inscrire à l'Assurance maladie nationale ?",
+  "alts": [
+   "Conditions pour être ayant droit de l'assurance maladie",
+   "Mes parents peuvent-ils dépendre de mon assurance maladie ?",
+   "Jusqu'à quel âge les enfants peuvent-ils dépendre de l'assurance maladie ?",
+   "Un conjoint qui travaille peut-il dépendre de moi ?",
+   "Où s'assurer lorsqu'on enseigne dans plusieurs établissements ?"
+  ],
+  "keywords": [
+   "assurance maladie",
+   "ayants droit",
+   "dépendre",
+   "conjoint",
+   "parents",
+   "enfants"
+  ],
+  "a": "Les ayants droit pouvant être inscrits comme dépendants sont les suivants :\n1. Le conjoint sans profession.\n2. Les ascendants en ligne directe sans profession (par exemple les parents).\n3. Les descendants en ligne directe jusqu'au deuxième degré : de moins de 20 ans et sans profession, ou de 20 ans révolus sans capacité de gagner leur vie, ou encore aux études et sans profession.\nL'enseignant vacataire d'un établissement privé sans autre profession et remplissant les conditions d'ayant droit peut aussi être inscrit comme dépendant d'un proche qui travaille, ou demander son inscription dans l'établissement où il enseigne.\nFondement : FAQ du Service du personnel, « Quels membres de ma famille puis-je inscrire à l'assurance maladie », « Comment s'assurer lorsqu'on enseigne en même temps dans plusieurs établissements privés ».\nPour le personnel de l'effectif régulier, veuillez contacter Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042) ; pour le personnel hors effectif, Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042) ; personnel hors effectif : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C58": {
+  "q": "Comment inscrire, transférer ou suspendre l'assurance maladie des ayants droit ?",
+  "alts": [
+   "Transfert de l'assurance maladie d'un ayant droit",
+   "Formulaire d'adhésion et de retrait de l'assurance maladie",
+   "Transférer l'assurance maladie de ma famille vers l'Université",
+   "Peut-on suspendre l'assurance maladie en partant à l'étranger ?"
+  ],
+  "keywords": [
+   "assurance maladie",
+   "inscription d'un ayant droit",
+   "transfert",
+   "suspension",
+   "reprise",
+   "formulaire de demande"
+  ],
+  "a": "Veuillez télécharger sur le site du Service du personnel le « Formulaire de demande d'adhésion et de retrait (suspension et reprise) de l'Assurance maladie nationale pour les ayants droit » (眷屬全民健康保險加、退保（停、復保）申請表), le remplir et le remettre au Service du personnel. Il existe un formulaire pour les enseignants et agents titulaires à temps plein et un pour les enseignants vacataires.\nCelui qui prévoit de quitter le pays pour 6 mois ou plus peut choisir de suspendre ou de poursuivre son assurance :\n1. Pendant la suspension, aucune cotisation n'est due ; la reprise se fait au retour à Taïwan ; en cas de retour avant 6 mois, les cotisations de la période de suspension doivent être payées.\n2. Celui qui poursuit son assurance paie les cotisations chaque mois ; en cas d'urgence médicale à l'étranger, il peut demander le remboursement des frais sur présentation de justificatifs.\nFondement : FAQ du Service du personnel, « Comment inscrire ou transférer l'assurance maladie d'un ayant droit », « Peut-on ne pas être assuré ni cotiser à l'assurance maladie en quittant temporairement Taïwan ».\nPour le personnel de l'effectif régulier, veuillez contacter Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042) ; pour les enseignants vacataires et le personnel hors effectif, Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042) ; vacataires et hors effectif : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C59": {
+  "q": "Comment la cotisation d'assurance maladie des ayants droit est-elle calculée ? Un grand nombre d'ayants droit augmente-t-il la charge de l'Université ?",
+  "alts": [
+   "Plafond du nombre d'ayants droit",
+   "Comment calculer la cotisation des ayants droit ?",
+   "Cotisation avec plus de trois personnes à charge",
+   "L'employeur paie-t-il plus quand il y a beaucoup d'ayants droit ?"
+  ],
+  "keywords": [
+   "cotisation d'assurance maladie",
+   "nombre d'ayants droit",
+   "trois personnes",
+   "cotisation des ayants droit",
+   "part de l'employeur"
+  ],
+  "a": "La cotisation des ayants droit est la même que celle de l'assuré, et au-delà de trois ayants droit, on compte trois personnes.\n1. Par exemple, si l'assuré paie lui-même 455 TWD par mois et inscrit son père, sa mère et 2 enfants, la cotisation n'est demandée que pour 3 ayants droit au maximum : 455 TWD plus 455 TWD multipliés par 3, soit 1 820 TWD par mois au total.\n2. Que l'agent ait ou non des ayants droit, et quel qu'en soit le nombre, la cotisation à la charge de l'employeur ne change pas.\n(455 TWD est un exemple donné dans la FAQ ; le montant réel dépend du montant d'assurance de chacun.)\nFondement : FAQ du Service du personnel, « Comment le nombre d'ayants droit cotisant est-il calculé », « Un grand nombre d'ayants droit augmente-t-il la cotisation de l'employeur ».\nContact : Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042)"
+ },
+ "C60": {
+  "q": "À qui s'adresser pour les questions de cotisation complémentaire d'assurance maladie ?",
+  "alts": [
+   "Comment la cotisation complémentaire est-elle prélevée ?",
+   "La rémunération horaire est-elle soumise à la cotisation complémentaire ?",
+   "Cotisation complémentaire de la deuxième génération de l'assurance maladie",
+   "Cotisation complémentaire sur les primes"
+  ],
+  "keywords": [
+   "cotisation complémentaire",
+   "assurance maladie de deuxième génération",
+   "assurance maladie",
+   "retenue",
+   "prime",
+   "revenu d'un second emploi"
+  ],
+  "a": "La cotisation complémentaire d'assurance maladie est traitée par le Service du personnel, 2e section, chargé(e) de mission 謝明秀.\nLes règlements et pages recueillis dans la présente base de connaissances n'indiquent ni le taux, ni le seuil de prélèvement, ni les revenus soumis à la cotisation complémentaire ; veuillez contacter directement la personne responsable ou consulter les annonces de l'Administration nationale de l'assurance maladie du ministère de la Santé et des Affaires sociales.\nFondement : composition et attributions du Service du personnel (2e section, chargé(e) de mission 謝明秀 : cotisation complémentaire d'assurance maladie).\nContact : Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052)"
+ },
+ "C61": {
+  "q": "À qui s'adresser pour l'Assurance du travail, l'Assurance maladie et la Pension du travail du personnel hors effectif, du personnel de projet et des étudiants salariés ?",
+  "alts": [
+   "Assurance du travail d'un assistant de projet",
+   "Qui gère l'Assurance du travail des enseignants vacataires ?",
+   "Assurance du travail des étudiants salariés",
+   "Assurance maladie du personnel hors effectif",
+   "Un travailleur à temps partiel en roulement peut-il être assuré uniquement les jours travaillés ?"
+  ],
+  "keywords": [
+   "Assurance du travail",
+   "hors effectif",
+   "personnel de projet",
+   "étudiant salarié",
+   "Pension du travail",
+   "travail en roulement"
+  ],
+  "a": "Selon la catégorie de personnel, le dossier est traité par des responsables différents :\n1. Personnel hors effectif (y compris enseignants vacataires et personnel sous contrat) : Assurance du travail, Assurance maladie et pension du travail : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).\n2. Étudiants salariés et assistants étudiants : Assurance du travail et Pension du travail : Service du personnel, 2e section, agent 藺以雯 (poste 5051).\n3. Assurance 公保 et Assurance maladie du personnel de l'effectif régulier : Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042).\nPar ailleurs, selon le communiqué du ministère du Travail du 29 août 2025 (ROC 114), les travailleurs à temps partiel en horaires en roulement doivent rester assurés en continu et ne peuvent être déclarés à l'adhésion et au retrait seulement les jours travaillés.\nFondement : composition et attributions du Service du personnel ; FAQ du Service du personnel, « Le personnel à temps partiel en roulement peut-il n'être assuré à l'Assurance du travail et à la Pension du travail que les jours travaillés ».",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046) ; étudiants salariés : Service du personnel, 2e section, agent 藺以雯 (poste 5051)"
+ },
+ "C62": {
+  "q": "Quelles sont les prestations de l'Assurance du travail ? Comment demander la prestation de maternité ?",
+  "alts": [
+   "Que peut-on percevoir de l'Assurance du travail ?",
+   "Montant de la prestation de maternité de l'Assurance du travail",
+   "Durée d'assurance requise pour la maternité",
+   "Prestation de maladie et de blessure de l'Assurance du travail"
+  ],
+  "keywords": [
+   "Assurance du travail",
+   "prestation de maternité",
+   "prestation de maladie et de blessure",
+   "prestation d'invalidité",
+   "prestation de vieillesse",
+   "prestation de décès d'un membre de la famille"
+  ],
+  "a": "Les prestations de l'Assurance du travail comprennent les prestations de maternité, de décès d'un membre de la famille, de maladie et de blessure, d'invalidité, de décès de l'assuré et de vieillesse.\nPrestation de maternité :\n1. Conditions : l'assurée accouche après 280 jours d'adhésion, ou accouche prématurément après 181 jours.\n2. Montant : 30 jours versés en une fois, calculés sur la moyenne du salaire mensuel assuré des 6 mois précédant le mois de l'accouchement ou de l'accouchement prématuré.\n3. Il faut présenter le formulaire de demande de prestation de maternité, le reçu de paiement en espèces, et l'original de l'acte de naissance ou un extrait du registre d'état civil indiquant le nom de la mère et la date de naissance du nourrisson.\nFondement : FAQ du Service du personnel (Assurance du travail). Les règles de prestation sont celles des dernières annonces de l'Agence de l'assurance du travail du ministère du Travail.\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C63": {
+  "q": "Quelles sont les conditions pour percevoir la prestation de vieillesse de l'Assurance du travail ?",
+  "alts": [
+   "À quel âge la rente de vieillesse de l'Assurance du travail ?",
+   "Versement unique de l'Assurance du travail",
+   "Comment la rente de l'Assurance du travail est-elle calculée ?",
+   "Moins de 15 ans d'ancienneté à l'Assurance du travail"
+  ],
+  "keywords": [
+   "Assurance du travail",
+   "rente de vieillesse",
+   "capital de vieillesse",
+   "versement unique",
+   "62 ans",
+   "15 ans"
+  ],
+  "a": "Selon les règles de l'Agence de l'assurance du travail rassemblées par le Service du personnel :\n1. Rente de vieillesse : 62 ans révolus, 15 ans au total d'ancienneté d'assurance et départ avec retrait de l'assurance ; le montant est le plus favorable entre « moyenne du salaire mensuel assuré × ancienneté × 0,775 % + 3 000 TWD » et « moyenne du salaire mensuel assuré × ancienneté × 1,55 % ».\n2. Capital de vieillesse : 62 ans révolus, moins de 15 ans d'ancienneté et départ avec retrait de l'assurance ; 1 mois pour chaque année complète.\n3. Celui qui avait une ancienneté à l'Assurance du travail avant le 1er janvier 2009 (ROC 98) peut, s'il remplit les conditions, choisir de demander la prestation de vieillesse en une seule fois ; une fois la décision rendue, le choix ne peut plus être modifié.\nPour les conditions détaillées, se référer au site de l'Agence de l'assurance du travail du ministère du Travail.\nFondement : FAQ du Service du personnel, « Conditions, normes et démarches de la prestation de vieillesse de l'Assurance du travail ».\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C64": {
+  "q": "Quel régime de retraite s'applique actuellement aux enseignants et agents titulaires à temps plein de l'effectif régulier ?",
+  "alts": [
+   "Régime de retraite des écoles privées",
+   "Le règlement de retraite de Soochow s'applique-t-il encore ?",
+   "Qu'est-ce que le fonds de retraite et de pension ?",
+   "Loi sur la retraite des écoles privées",
+   "Comment ma pension est-elle calculée ?"
+  ],
+  "keywords": [
+   "fonds de retraite et de pension",
+   "loi sur la retraite des écoles privées",
+   "régime de retraite",
+   "effectif régulier",
+   "fonds",
+   "ancienne ancienneté"
+  ],
+  "a": "Depuis le 1er janvier 2010 (ROC 99), la retraite, la pension de décès, le départ et le licenciement des enseignants et agents titulaires à temps plein de l'effectif régulier relèvent de la « Loi sur la retraite, l'indemnisation, le départ et le licenciement des enseignants et agents des personnes morales scolaires et de leurs écoles privées » (學校法人及其所屬私立學校教職員退休撫卹離職資遣條例), c'est-à-dire du régime du fonds de retraite et de pension (退撫儲金).\n1. Le « Règlement de retraite, de pension et de licenciement du personnel enseignant et ouvrier » (教職工退休撫卹資遣辦法) de l'Université est un ancien règlement révisé en 1998 (ROC 87), que le manuel des enseignants déclare applicable jusqu'au 31 décembre 2009 (ROC 98) ; son mode de calcul des bases ne doit pas être considéré comme la norme actuelle.\n2. Le fonds de retraite et de pension est géré par le Comité de gestion du fonds de retraite et de pension des écoles privées.\nPour le calcul des prestations de retraite individuelles (y compris la part de l'ancienne ancienneté), veuillez le faire confirmer cas par cas auprès du service responsable.\nFondement : Manuel des enseignants de l'année académique 2026 (ROC 115), IV, protection sociale (répertoire des règlements) ; Règlement sur les cotisations supplémentaires au fonds de retraite, de pension, de départ et de licenciement du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員退休撫卹離職資遣儲金增額提撥金辦法), article 1.\nPour les cotisations au fonds et les prestations de départ, veuillez contacter Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052) ; pour les formalités de retraite, de pension et de licenciement, Service du personnel, 2e section, agent 王上綿 (poste 5043).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052) ; retraite : Service du personnel, 2e section, agent 王上綿 (poste 5043)"
+ },
+ "C65": {
+  "q": "Qu'est-ce que la cotisation supplémentaire au fonds de retraite et de pension ? Comment la demander ?",
+  "alts": [
+   "Comment demander la cotisation supplémentaire ?",
+   "Cotiser volontairement davantage pour la retraite",
+   "Délai de demande de la cotisation supplémentaire",
+   "La cotisation supplémentaire est-elle fiscalement avantageuse ?",
+   "Plafond de la cotisation supplémentaire"
+  ],
+  "keywords": [
+   "cotisation supplémentaire",
+   "fonds de retraite et de pension",
+   "investissement autonome",
+   "délai de demande",
+   "exonération",
+   "salaire net"
+  ],
+  "a": "La cotisation supplémentaire est une cotisation additionnelle, en plus de la cotisation légale, versée par l'Université et par l'agent selon sa volonté, sur le « compte spécial individuel de cotisation supplémentaire au fonds de retraite et de pension ».\n1. Bénéficiaires : enseignants et agents titulaires à temps plein de l'effectif régulier, qualifiés et rémunérés ; la cotisation personnelle est plafonnée au salaire net mensuel et prélevée sur le salaire mensuel.\n2. Demande : toute nouvelle demande ou modification doit être présentée au Service du personnel avant le 10 janvier et avant le 10 juillet de chaque année, et prend effet le mois suivant ; les nouveaux agents ne sont pas soumis à cette limite.\n3. La cotisation personnelle, dans la limite du montant de la cotisation légale personnelle, n'est pas comptée dans le revenu salarial imposable de l'année.\n4. Son utilisation suit l'investissement autonome du fonds ; les gains et pertes sont à la charge de l'agent, sans rendement minimum garanti au taux du dépôt à terme de deux ans.\nFondement : Règlement sur les cotisations supplémentaires au fonds de retraite, de pension, de départ et de licenciement du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員退休撫卹離職資遣儲金增額提撥金辦法), articles 3, 4, 6 et 9.\nContact : Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052)"
+ },
+ "C66": {
+  "q": "Quand les sommes de la cotisation supplémentaire peuvent-elles être récupérées ?",
+  "alts": [
+   "Que devient la cotisation supplémentaire au départ ?",
+   "Clôture du compte spécial de cotisation supplémentaire",
+   "Percevoir la cotisation supplémentaire à la retraite"
+  ],
+  "keywords": [
+   "cotisation supplémentaire",
+   "récupération",
+   "clôture",
+   "départ",
+   "retraite"
+  ],
+  "a": "Le retrait des sommes de la cotisation supplémentaire s'effectue selon la loi sur la retraite des écoles privées.\nLorsque l'enseignant ou l'agent prend sa retraite, bénéficie d'une pension, quitte son poste, est licencié ou cesse de cotiser pour toute autre cause, l'Université transmet au Comité de gestion du fonds de retraite et de pension des écoles privées la liste de restitution et les coordonnées bancaires, et l'établissement financier mandaté procède à la clôture du compte spécial.\nFondement : Règlement sur les cotisations supplémentaires au fonds de retraite, de pension, de départ et de licenciement du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員退休撫卹離職資遣儲金增額提撥金辦法), articles 5 et 8.\nContact : Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052)"
+ },
+ "C67": {
+  "q": "Que faire si j'ai oublié mon identifiant ou mon mot de passe de la plateforme d'investissement autonome du fonds de retraite ? Où consulter ?",
+  "alts": [
+   "Connexion à la plateforme d'investissement autonome",
+   "Relevé du fonds de retraite et de pension",
+   "Supports d'investissement du fonds de retraite",
+   "Fonds à horizon cible",
+   "Consultation du fonds de retraite des écoles privées"
+  ],
+  "keywords": [
+   "plateforme d'investissement autonome",
+   "fonds de retraite et de pension",
+   "identifiant et mot de passe",
+   "fonds à horizon cible",
+   "relevé",
+   "CTBC"
+  ],
+  "a": "La plateforme d'investissement autonome du fonds de retraite des écoles privées a été construite par CTBC Bank ; les explications sur la connexion, la composition des supports d'investissement, les fonds à horizon cible et l'ajustement des positions sont rassemblées dans la rubrique « Espace fonds de retraite et de pension » du site du Service du personnel.\n1. L'évaluation du profil de risque et le choix des investissements s'effectuent en ligne sur la plateforme d'investissement autonome.\n2. L'espace comprend aussi des liens vers le site officiel du Comité de gestion du fonds de retraite des écoles privées, son compte LINE officiel et des courtes vidéos de sensibilisation.\nEn cas d'oubli de l'identifiant ou du mot de passe, veuillez d'abord consulter les « Explications de connexion à la plateforme » de l'espace ; si le problème persiste, contactez le service responsable.\nFondement : site du Service du personnel, « Espace fonds de retraite et de pension ».\nContact : Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052)"
+ },
+ "C68": {
+  "q": "Le fonds de retraite et de pension peut-il être perçu par versements échelonnés ?",
+  "alts": [
+   "Versements échelonnés du fonds de retraite",
+   "Percevoir le fonds par mois",
+   "Comment demander le versement échelonné ?",
+   "La pension peut-elle être versée mensuellement ?"
+  ],
+  "keywords": [
+   "versement échelonné",
+   "fonds de retraite et de pension",
+   "versement mensuel",
+   "réinvestissement",
+   "retraite"
+  ],
+  "a": "Oui. Le fonds de retraite des écoles privées prévoit un régime de versements échelonnés ; depuis juillet 2025 (ROC 114), le versement semestriel est remplacé par un « versement mensuel, la date de versement étant avant la fin de chaque mois ».\nLe plan de mise en œuvre, le guide des démarches et le formulaire de demande de versement échelonné (réinvestissement) sont à télécharger dans l'espace des versements échelonnés de l'« Espace fonds de retraite et de pension » du site du Service du personnel.\nFondement : site du Service du personnel, « Espace fonds de retraite et de pension », espace des versements échelonnés.\nContact : Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052)"
+ },
+ "C69": {
+  "q": "Le personnel hors effectif peut-il cotiser volontairement à la Pension du travail ?",
+  "alts": [
+   "Cotisation volontaire de 6 % à la Pension du travail",
+   "Cotisation volontaire des enseignants vacataires",
+   "La cotisation volontaire à la Pension du travail est-elle fiscalement avantageuse ?",
+   "Combien de fois par an peut-on modifier la cotisation volontaire ?",
+   "Cotisation volontaire d'un assistant de projet"
+  ],
+  "keywords": [
+   "Pension du travail",
+   "cotisation volontaire",
+   "6 %",
+   "hors effectif",
+   "avantage fiscal"
+  ],
+  "a": "Oui. Les enseignants titulaires et vacataires hors effectif, le personnel administratif sous contrat (assistants d'enseignement), les ouvriers et le personnel de projet, de nationalité taïwanaise, conjoints étrangers ou étrangers titulaires d'un permis de résidence permanente, peuvent cotiser volontairement à la Pension du travail.\n1. Le taux de cotisation est flexible dans la limite de 6 % du salaire mensuel de cotisation ; il est versé sur le compte de retraite individuel de l'Agence de l'assurance du travail et prélevé sur le salaire.\n2. Le montant de la cotisation volontaire n'est pas compté dans le revenu salarial imposable de l'année.\n3. Le taux de cotisation peut être ajusté au plus 2 fois par an.\n4. Lors de la demande de versement, un rendement garanti au moins égal au taux du dépôt à terme de 2 ans est assuré.\nLe formulaire est la « Demande de cotisation (ou d'arrêt de cotisation) volontaire individuelle à la Pension du travail de l'Université Soochow » (東吳大學個人自願提（停）繳勞工退休金申請表).\nFondement : site du Service du personnel, « Espace Pension du travail » ; Loi sur la pension du travail, article 7.\nContact : Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046).",
+  "contact": "Service du personnel, 2e section, chargé(e) de mission 李芳如 (poste 5046)"
+ },
+ "C70": {
+  "q": "Quel régime de retraite s'applique aux ouvriers de l'effectif régulier ?",
+  "alts": [
+   "Pension des ouvriers",
+   "Retraite des ouvriers techniciens",
+   "Réserve pour pension des travailleurs",
+   "Comité de contrôle de la réserve pour pension de l'ancien régime"
+  ],
+  "keywords": [
+   "ouvrier",
+   "loi sur les normes du travail",
+   "réserve pour pension des travailleurs",
+   "comité de contrôle",
+   "ancien régime"
+  ],
+  "a": "Les ouvriers techniciens et ouvriers ordinaires de l'effectif régulier de l'Université relèvent de la loi sur les normes du travail ; leur pension est financée par la réserve pour pension des travailleurs, placée sous le contrôle d'un comité de contrôle de la réserve pour pension des travailleurs.\n1. Le comité compte 7 membres, dont les représentants des travailleurs ne sont pas moins des deux tiers ; la présidence est assurée par le doyen des services généraux.\n2. Lors du départ à la retraite d'un travailleur, le Service du personnel et le Service de la comptabilité calculent le montant de la prestation de retraite selon les règles ; après approbation du président, le paiement est effectué avec la signature du président et du vice-président du comité.\nFondement : Règlement de mise en place du comité de contrôle de la réserve pour pension des travailleurs de l'Université Soochow (東吳大學勞工退休準備金監督委員會設置辦法), articles 2, 5 et 10.\nContact : Service du personnel, 2e section, agent 王上綿 (poste 5043).",
+  "contact": "Service du personnel, 2e section, agent 王上綿 (poste 5043)"
+ },
+ "C71": {
+  "q": "À quelles conditions un enseignant ou agent peut-il demander sa retraite ?",
+  "alts": [
+   "À quel âge peut-on prendre sa retraite ?",
+   "Conditions de la retraite volontaire",
+   "Peut-on prendre sa retraite après 25 ans de service ?",
+   "Conditions de retraite des enseignants",
+   "Âge de retraite du personnel administratif"
+  ],
+  "keywords": [
+   "conditions de retraite",
+   "retraite volontaire",
+   "retraite à l'âge limite",
+   "soixante ans",
+   "vingt-cinq ans",
+   "soixante-cinq ans"
+  ],
+  "a": "Selon la FAQ du Service du personnel :\n1. Retraite volontaire : 60 ans révolus, ou 25 ans de service. Pour les fonctions soumises à des exigences physiques, l'âge peut être abaissé, mais pas en dessous de 55 ans.\n2. Retraite obligatoire : 65 ans révolus, ou aliénation mentale ou invalidité physique rendant impossible l'exercice des fonctions.\n3. Lorsque l'enseignant atteint l'âge limite, que l'Université a encore besoin de lui et qu'il le souhaite, une prolongation de service peut être demandée selon les règles.\nLes prestations de retraite actuelles du personnel de l'effectif régulier relèvent de la loi sur la retraite des écoles privées ; veuillez d'abord faire confirmer par le service responsable ces conditions et les règles qui vous sont réellement applicables.\nFondement : FAQ du Service du personnel, « Comment demander la retraite et quand présenter la demande » ; Règlement de retraite, de pension et de licenciement du personnel enseignant et ouvrier de l'Université Soochow (東吳大學教職工退休撫卹資遣辦法), articles 5 et 6 (ancien règlement).\nContact : Service du personnel, 2e section, agent 王上綿 (poste 5043).",
+  "contact": "Service du personnel, 2e section, agent 王上綿 (poste 5043)"
+ },
+ "C72": {
+  "q": "Quand faut-il présenter la demande de retraite ? Comment la date d'effet est-elle fixée ?",
+  "alts": [
+   "Combien de temps à l'avance faut-il demander la retraite ?",
+   "Date d'effet de la retraite à l'âge limite",
+   "Retraite au 1er février ou au 1er août",
+   "Procédure de demande de retraite"
+  ],
+  "keywords": [
+   "demande de retraite",
+   "date d'effet",
+   "quatre mois avant",
+   "1er août",
+   "1er février",
+   "comité du fonds des écoles privées"
+  ],
+  "a": "Celui qui demande sa retraite volontaire doit la présenter personnellement quatre mois avant la date d'effet et la faire approuver par une demande écrite.\n1. Pour l'enseignant atteignant l'âge de la retraite entre le 1er août et le 31 janvier de l'année suivante, la date d'effet est le 1er février de l'année suivante ; entre le 1er février et le 31 juillet, la date d'effet est le 1er août.\n2. Pour les personnes atteignant l'âge limite, le Service du personnel informe de lui-même, par courrier, le responsable de l'unité et l'intéressé quatre mois avant la date d'effet.\n3. Lorsque la retraite est confirmée, le Service du personnel prépare les pièces à remplir ; après approbation, il les transmet par courrier officiel au Comité du fonds de retraite des écoles privées trois mois avant la date d'effet afin de demander les prestations de retraite.\nFondement : FAQ du Service du personnel, « Comment demander la retraite et quand présenter la demande ».\nContact : Service du personnel, 2e section, agent 王上綿 (poste 5043) ; pour les prestations du fonds de retraite : Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052).",
+  "contact": "Service du personnel, 2e section, agent 王上綿 (poste 5043) ; prestations du fonds : Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052)"
+ },
+ "C73": {
+  "q": "Quelles sont les conditions de départ à la retraite des ouvriers ?",
+  "alts": [
+   "À quel âge les ouvriers prennent-ils leur retraite ?",
+   "Départ volontaire d'un ouvrier",
+   "Âge de départ obligatoire des ouvriers",
+   "Conditions de retraite d'un ouvrier technicien"
+  ],
+  "keywords": [
+   "ouvrier",
+   "départ à la retraite",
+   "départ volontaire",
+   "départ d'office",
+   "soixante-cinq ans"
+  ],
+  "a": "Selon la FAQ du Service du personnel :\n1. Départ volontaire : 15 ans de service et 55 ans révolus ; 25 ans de service ; ou 10 ans de service et 60 ans révolus.\n2. Départ d'office (l'intéressé ne peut demander de prolongation) : 65 ans révolus, ou incapacité de travailler en raison d'une invalidité physique ou d'une aliénation mentale.\nLes conditions de départ des ouvriers prévues par l'ancien règlement de 1998 (ROC 87) de l'Université diffèrent de celles-ci ; veuillez vous en tenir aux règles actuelles confirmées par le service responsable.\nFondement : FAQ du Service du personnel, « Comment demander la retraite et quand présenter la demande » ; Règlement de mise en place du comité de contrôle de la réserve pour pension des travailleurs de l'Université Soochow (東吳大學勞工退休準備金監督委員會設置辦法), article 2.\nContact : Service du personnel, 2e section, agent 王上綿 (poste 5043).",
+  "contact": "Service du personnel, 2e section, agent 王上綿 (poste 5043)"
+ },
+ "C74": {
+  "q": "Quelles prestations les ayants droit peuvent-ils demander en cas de décès en cours de fonctions d'un enseignant ou agent ?",
+  "alts": [
+   "Comment demander la pension de décès ?",
+   "Pension de décès aux ayants droit d'un collègue",
+   "Pension en cas de décès en fonctions",
+   "Ordre des ayants droit pour la pension"
+  ],
+  "keywords": [
+   "pension de décès",
+   "ayants droit",
+   "décès en fonctions",
+   "aide aux obsèques",
+   "indemnisation de l'assurance de groupe",
+   "prestation de décès 公保"
+  ],
+  "a": "En cas de décès en cours de fonctions, les ayants droit peuvent prétendre aux prestations suivantes, à vérifier une à une :\n1. Pension de décès (prestation de pension du fonds de retraite) : les enseignants et agents de l'effectif régulier relèvent de la loi sur la retraite des écoles privées, et le Service du personnel aide à déposer la demande auprès du Comité de gestion du fonds de retraite des écoles privées.\n2. Aide aux obsèques de l'Université : de 1 à 4 mois de salaire selon l'ancienneté.\n3. Prestation de décès de l'assurance 公保 (effectif régulier) ou prestation de décès de l'assuré de l'Assurance du travail.\n4. Indemnisation de l'assurance vie de l'assurance de groupe.\nLe calcul des bases de pension de l'ancien règlement de 1998 (ROC 87) de l'Université n'est plus la norme actuelle ; pour les prestations dans un cas individuel, veuillez les faire confirmer par le service responsable.\nFondement : Règlement sur l'aide aux obsèques du personnel enseignant et administratif de l'Université Soochow (東吳大學教職員工喪葬補助辦法), article 3 ; FAQ du Service du personnel (prestation de décès de l'assurance 公保) ; site du Service du personnel, « Assurance de groupe ».\nPour la pension et l'aide aux obsèques, veuillez contacter Service du personnel, 2e section, agent 王上綿 (poste 5043) ; pour les prestations du fonds, Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052) ; pour l'assurance 公保, Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042).",
+  "contact": "Service du personnel, 2e section, agent 王上綿 (poste 5043) ; fonds : Service du personnel, 2e section, chargé(e) de mission 謝明秀 (poste 5052) ; assurance 公保 : Service du personnel, 2e section, chargé(e) de mission 劉育汝 (poste 5042)"
+ },
+ "C75": {
+  "q": "À qui s'adresser pour l'assurance de groupe, les salaires, la rémunération horaire et autres affaires du personnel ?",
+  "alts": [
+   "Qui gère les salaires au Service du personnel ?",
+   "Qui contacter pour la rémunération horaire ?",
+   "Interlocuteur de l'assurance de groupe",
+   "Responsable du fonds de retraite et de pension",
+   "Qui contacter pour les examens de santé ?"
+  ],
+  "keywords": [
+   "responsable",
+   "poste",
+   "Service du personnel 2e section",
+   "interlocuteur",
+   "salaire",
+   "assurance"
+  ],
+  "a": "La répartition des tâches de la 2e section du Service du personnel est la suivante :\n1. Salaires du personnel enseignant et administratif, assurances 公保 et maladie de l'effectif régulier : chargé(e) de mission 劉育汝 (poste 5042).\n2. Rémunération horaire des enseignants, congés des enseignants vacataires, Assurance du travail, Assurance maladie et Pension du travail du personnel hors effectif : chargé(e) de mission 李芳如 (poste 5046).\n3. Cotisations au fonds de retraite et de pension, cotisation complémentaire d'assurance maladie, examens de santé : chargé(e) de mission 謝明秀 (poste 5052).\n4. Retraite, pension et licenciement, assurance de groupe, comité de protection sociale : agent 王上綿 (poste 5043).\n5. Salaires des étudiants salariés, Assurance du travail et Pension du travail : agent 藺以雯 (poste 5051).\nLe contrôle des frais de déplacement et d'heures supplémentaires ainsi que les exonérations de frais de scolarité relèvent de la 1re section, chargé(e) de mission 游艷麗 (poste 5045).\nFondement : composition et attributions du Service du personnel.",
+  "contact": "Service du personnel, 2e section, chef de section 黃麗芬 (poste 5044)"
+ }
+}

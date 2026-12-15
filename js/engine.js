@@ -62,7 +62,7 @@
   }
   // 英文簡易詞幹：leaves→leave、policies→policy
   function stem(t) {
-    if (!/^[a-z]{4,}$/.test(t)) return t;
+    if (!/^[a-zà-ÿ]{4,}$/.test(t)) return t;
     const R = [[/ibilit(y|ies)$/, 'ib'], [/ible$/, 'ib'], [/abilit(y|ies)$/, 'ab'], [/able$/, 'ab'], [/ies$/, 'y'],
       [/ments?$/, ''], [/ations?$/, 'at'], [/ing$/, ''], [/ed$/, ''], [/(?<!s)s$/, '']];
     for (const [re, rep] of R) { if (re.test(t)) { const u = t.replace(re, rep); if (u.length >= 3) return u; } }
@@ -75,6 +75,10 @@
     'what', 'how', 'many', 'much', 'the', 'a', 'an', 'is', 'are', 'am', 'do', 'doe', 'does', 'can', 'could', 'i', 'my', 'me', 'of', 'for', 'to',
     'in', 'on', 'at', 'be', 'when', 'should', 'will', 'would', 'get', 'about', 'please', 'there', 'any', 'and', 'or', 'if', 'it', 'this', 'that',
     'with', 'which', 'who', 'where', 'have', 'has', 'need', 'want', 'know', 'long', 'often', 'take', 'soochow', 'university', 'rule', 'regulation',
+    // Français
+    'le', 'la', 'les', 'des', 'du', 'de', 'un', 'une', 'est', 'sont', 'que', 'qui', 'quoi', 'quel', 'quelle', 'quels', 'quelles',
+    'combien', 'comment', 'pour', 'pas', 'je', 'mon', 'ma', 'mes', 'et', 'ou', 'au', 'aux', 'il', 'elle', 'peut', 'puis', 'dois', 'faut',
+    'sur', 'par', 'avec', 'dans', 'ce', 'cette', 'ces', 'y', 'l', 'd', 'j', 'qu', 'n', 's', 'quand', 'faire', 'ai', 'avoir', 'être', 'université',
     // 日本語
     'です', 'ます', 'すか', 'くだ', 'ださ', 'さい', 'につ', 'つい', 'いて', 'どう', 'すれ', 'れば', 'でき', 'きま', 'たい', 'には', 'のは', 'ので',
     'でし', 'しょ', 'ょう', 'うか', 'とは', 'ませ', 'せん', 'なり', 'りま', 'あり', 'ある', 'いま', 'する', 'れま', 'よう',

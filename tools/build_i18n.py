@@ -22,7 +22,7 @@ stamp_path = os.path.join(I18N, 'src_hash.json')
 old = json.load(open(stamp_path)) if os.path.exists(stamp_path) else src_hash
 
 bad = False
-for lang in ('en', 'ja', 'ko'):
+for lang in ('en', 'ja', 'ko', 'fr'):
     d = os.path.join(I18N, lang)
     qa = {}
     for c in 'ABCDEF':
