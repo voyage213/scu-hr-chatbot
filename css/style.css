@@ -297,3 +297,6 @@ mark{background:#d8f3ee;padding:0 1px;border-radius:3px}
 /* Aya 調矮（Ori 的 1.7 倍）、Ori 調瘦 */
 .aya img{height:calc(var(--ori-h) * 1.7)}
 .ori img{transform:scaleX(.84);transform-origin:50% 100%}
+
+/* Ori 再縮小（Aya 維持原大小） */
+.ori img{height:calc(var(--ori-h) * .8)}
